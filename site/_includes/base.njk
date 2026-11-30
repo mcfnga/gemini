@@ -6,6 +6,9 @@
 <title>{% if title %}{{ title }} · {% endif %}{{ config.title }}</title>
 <meta name="description" content="{{ description or config.subtitle }}">
 <link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 {% if canonicalJson %}<link rel="alternate" type="application/json" href="{{ canonicalJson }}">{% endif %}
 </head>
 <body>
@@ -14,8 +17,11 @@
 <header class="masthead">
   <div class="wrap">
     <a class="brand" href="/">
-      <span class="brand-kicker">Gemini G.E.L.</span>
-      <span class="brand-title">Catalogue Raisonné</span>
+      <img class="brand-mark" src="/assets/logo.png" alt="" width="52" height="52">
+      <span class="brand-text">
+        <span class="brand-kicker">Gemini G.E.L.</span>
+        <span class="brand-title">Catalogue Raisonné</span>
+      </span>
     </a>
     <nav aria-label="Main">
       <a href="/artists/"{% if section == "artists" %} aria-current="page"{% endif %}>Artists</a>

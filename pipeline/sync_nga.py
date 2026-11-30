@@ -22,7 +22,7 @@ import pandas as pd
 
 GEMINI_CONSTITUENT = 297
 CR_CITATION = "Gemini G.E.L. Online Catalogue"
-OBJ_URL = "https://www.nga.gov/collection/art-object-page.{}.html"
+OBJ_URL = "https://www.nga.gov/accession/{}"
 OBJ_COLS = ["objectid", "accessionnum", "title", "displaydate", "beginyear", "endyear",
             "medium", "dimensions", "inscription", "markings", "attribution", "creditline",
             "classification", "subclassification", "parentid", "isvirtual", "portfolio",
@@ -97,7 +97,7 @@ def main():
             rec["cr_citation_unparsed"] = cr[oid]["raw"]
         rec["gemini_roles"] = list(roles.get(oid, []))
         rec["impression_type"] = impression_type(rec["title"])
-        rec["nga_url"] = OBJ_URL.format(oid)
+        rec["nga_url"] = OBJ_URL.format(rec["accessionnum"])
         if oid in first_img.index:
             i = first_img.loc[oid]
             rec["image"] = {"iiif": i.iiifurl, "thumb": i.iiifthumburl,

@@ -2,7 +2,7 @@ import { HtmlBasePlugin } from "@11ty/eleventy";
 
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin); // rewrites absolute links for PATH_PREFIX (GitHub Pages project sites)
-  eleventyConfig.addPassthroughCopy({ "site/assets": "assets" });
+  eleventyConfig.addPassthroughCopy({ "site/assets": "assets", "site/favicon.ico": "favicon.ico" });
   eleventyConfig.addWatchTarget("data/");
   eleventyConfig.addFilter("commas", (n) => Number(n).toLocaleString("en-US"));
   eleventyConfig.addFilter("json",(v) => JSON.stringify(v, null, 1));

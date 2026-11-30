@@ -29,7 +29,9 @@ code { font-family: var(--mono); font-size: 0.85em; }
 
 .masthead { border-bottom: 1px solid var(--rule); background: #fff; }
 .masthead .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 76px; flex-wrap: wrap; }
-.brand { text-decoration: none; color: var(--ink); display: flex; flex-direction: column; line-height: 1.1; padding: 12px 0; }
+.brand { text-decoration: none; color: var(--ink); display: flex; align-items: center; gap: 14px; line-height: 1.1; padding: 12px 0; }
+.brand-mark { width: 52px; height: 52px; flex: none; }
+.brand-text { display: flex; flex-direction: column; }
 .brand-kicker { font: 600 0.75rem/1 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
 .brand-title { font: 1.5rem/1.2 var(--serif); margin-top: 4px; }
 nav[aria-label="Main"] { display: flex; gap: 22px; flex-wrap: wrap; }
