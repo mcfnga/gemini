@@ -63,7 +63,8 @@ export default function () {
           dimensions: r.dimensions || p?.dimensions || null,
           fromNga: !r.specifications && !!p,
         },
-        image: p?.image || null,
+        image: p?.image || nga.impressions.find((o) => o.image)?.image || nga.objects.find((o) => o.image)?.image || null,
+        imageObject: [p, ...nga.impressions, ...nga.objects].find((o) => o?.image) || null,
       };
     })
     .sort((a, b) => catSort(a.catnum, b.catnum));
@@ -97,7 +98,8 @@ export default function () {
   const candidates = config.showCandidates
     ? readYamlDir(path.join(ROOT, "data/works/candidates")).map((r) => {
         const n = linkNga(r, byCr, byAcc);
-        return { ...r, nga: n, image: n.primary?.image || null,
+        const io = [n.primary, ...n.objects].find((o) => o?.image) || null;
+        return { ...r, nga: n, image: io?.image || null, imageObject: io,
                  id: `nga-${slugify(r.nga_accession?.[0] || r._file)}`,
                  url: `/additions/nga-${slugify(r.nga_accession?.[0] || r._file)}/` };
       }).sort((a, b) => (a.dates?.publication || "").localeCompare(b.dates?.publication || "") || a.artist.localeCompare(b.artist))

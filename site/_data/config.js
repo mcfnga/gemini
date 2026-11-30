@@ -4,11 +4,12 @@ export default {
   subtitle: "Prints and edition sculpture, 1966–2007, and later editions in the National Gallery of Art",
   edition: "Experimental edition",
 
-  // Images: the works are in copyright (artists / ARS / Gemini G.E.L.).
-  //   "none"     – no images; each entry links to its NGA collection page (default, safe for a public experiment)
-  //   "nga-iiif" – show NGA's own rights-restricted IIIF images, capped at the size NGA allows (maxpixels).
-  //                Turn on only after NGA rights & reproductions approve this use on this site.
-  images: process.env.SITE_IMAGES || "none",
+  // Images: the works are in copyright (artists / ARS / Gemini G.E.L.). Gemini G.E.L. and NGA have
+  // approved showing NGA's IIIF images on this site at up to 900 pixels (30 Nov 2026).
+  //   "nga-iiif" – NGA's IIIF images, never larger than imageMaxPixels or NGA's own maxpixels (default)
+  //   "none"     – no images; each entry links to its NGA collection page
+  images: process.env.SITE_IMAGES || "nga-iiif",
+  imageMaxPixels: 900,
 
   // Show Gemini editions from the NGA collection that are not yet catalogued (status: candidate).
   showCandidates: true,

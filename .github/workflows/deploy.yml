@@ -31,7 +31,7 @@ jobs:
         env:
           # Project sites live under /<repo>/; a custom domain sets base_path to ""
           PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
-          SITE_IMAGES: ${{ vars.SITE_IMAGES || 'none' }}
+          SITE_IMAGES: ${{ vars.SITE_IMAGES || 'nga-iiif' }}
       - uses: actions/upload-pages-artifact@v3
         with: { path: _site }
   deploy:

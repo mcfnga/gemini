@@ -19,8 +19,10 @@ eleventyComputed:
 <article class="entry" data-pagefind-body>
   <div class="entry-media">
     {% if config.images == "nga-iiif" and w.image %}
-      <figure><img src="{{ w.image | iiif(800) }}" alt="{{ w.image.alt or (w.artist + ', ' + w.title) }}" loading="lazy">
-        <figcaption>{{ w.copyright_line or "© the artist and Gemini G.E.L." }}</figcaption></figure>
+      <figure>
+        <a href="{{ w.imageObject.nga_url }}"><img src="{{ w.image | iiif(config.imageMaxPixels) }}" alt="{{ w.image.alt or (w.artist + ', ' + w.title) }}" fetchpriority="high"></a>
+        <figcaption>{{ w.copyright_line or "© the artist and Gemini G.E.L." }}<br>Image: National Gallery of Art, Washington{% if w.imageObject.accessionnum not in (w.nga_accession or []) and w.imageObject.impression_type %} ({{ w.imageObject.impression_type }}, {{ w.imageObject.accessionnum }}){% endif %}</figcaption>
+      </figure>
     {% else %}
       <div class="no-image">
         <span class="catnum-large">{{ w.catnum }}</span>

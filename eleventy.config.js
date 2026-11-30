@@ -6,7 +6,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addWatchTarget("data/");
   eleventyConfig.addFilter("commas", (n) => Number(n).toLocaleString("en-US"));
   eleventyConfig.addFilter("json",(v) => JSON.stringify(v, null, 1));
-  eleventyConfig.addFilter("iiif", (img, box = 800) => {
+  // IIIF URL fitting the image inside box×box, never above NGA's maxpixels for that image
+  eleventyConfig.addFilter("iiif", (img, box = 900) => {
     if (!img) return null;
     const max = Math.min(box, img.maxpixels || box);
     return `${img.iiif}/full/!${max},${max}/0/default.jpg`;

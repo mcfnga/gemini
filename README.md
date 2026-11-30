@@ -87,9 +87,9 @@ npx http-server _site  # or any static server
 
 ## Settings (`site/_data/config.js`)
 
-- `images`: `"none"` (default) or `"nga-iiif"`. With `"nga-iiif"` the site shows NGA's own
-  rights-restricted IIIF images, capped at NGA's `maxpixels` size. Turn this on only after rights &
-  reproductions approve this use. It can also be set per deploy with the repository variable `SITE_IMAGES`.
+- `images`: `"nga-iiif"` (default) shows NGA's IIIF images, never larger than `imageMaxPixels` (900)
+  or NGA's own `maxpixels` for the image. Gemini G.E.L. and NGA approved this use at 900 pixels
+  (30 Nov 2026). `"none"` hides images. Can also be set per deploy with the repository variable `SITE_IMAGES`.
 - `showCandidates`, `showDrafts`: hide work-in-progress before a public launch.
 
 ## Moving to nga.gov later

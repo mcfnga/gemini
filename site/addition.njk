@@ -13,7 +13,7 @@ eleventyComputed:
 <p class="draft-note">Not yet catalogued. This record comes from the NGA collection data and is awaiting curatorial review.</p>
 <article class="entry" data-pagefind-body>
   <div class="entry-media">
-    {% if config.images == "nga-iiif" and c.image %}<figure><img src="{{ c.image | iiif(800) }}" alt="{{ c.image.alt or c.title }}" loading="lazy"></figure>
+    {% if config.images == "nga-iiif" and c.image %}<figure><a href="{{ c.imageObject.nga_url }}"><img src="{{ c.image | iiif(config.imageMaxPixels) }}" alt="{{ c.image.alt or c.title }}" fetchpriority="high"></a><figcaption>© the artist and Gemini G.E.L.<br>Image: National Gallery of Art, Washington</figcaption></figure>
     {% else %}<div class="no-image"><span class="catnum-large">—</span>{% if c.nga.primary %}<a href="{{ c.nga.primary.nga_url }}">View on nga.gov</a>{% endif %}</div>{% endif %}
   </div>
   <div class="entry-body">

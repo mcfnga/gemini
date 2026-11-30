@@ -22,5 +22,5 @@ permalink: /about/
 <p>Every entry lives at <code>/works/&lt;catalogue number&gt;/</code>. Catalogue numbers are never reused. Every change to an entry is recorded in the project's version history, so any earlier state of the catalogue can be recovered and cited.</p>
 
 <h2>Status</h2>
-<p>This is an experimental edition. Of {{ catalogue.stats.works | commas }} entries, {{ catalogue.stats.reviewed }} have been reviewed; the rest are marked as drafts. Images are {% if config.images == "none" %}not shown in this edition while reproduction rights are confirmed; each entry links to the Gallery's collection page instead{% else %}the Gallery's own collection images, shown at the size the Gallery permits{% endif %}.</p>
+<p>This is an experimental edition. Of {{ catalogue.stats.works | commas }} entries, {{ catalogue.stats.reviewed }} have been reviewed; the rest are marked as drafts. Images are {% if config.images == "none" %}not shown in this edition; each entry links to the Gallery's collection page instead{% else %}the National Gallery of Art's collection images, shown at up to {{ config.imageMaxPixels }} pixels with the permission of Gemini G.E.L. and the National Gallery of Art. All works are in copyright{% endif %}.</p>
 </article>
