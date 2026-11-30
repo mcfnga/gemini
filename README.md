@@ -47,8 +47,9 @@ files still at `draft-pdf`.
 
 ## One-time step: recover the archived records
 
-Archive-It is reachable from a normal network, and the scripts run at about one request every two
-seconds. 2,325 records take roughly 1.5–2 hours; the static pages take a few minutes.
+Archive-It is reachable from a normal network. The script makes one request every four seconds and
+waits out rate limits, so 2,325 records take roughly 3 hours; the static pages take a few minutes.
+If it stops, run the same command again: it skips what is already downloaded.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate

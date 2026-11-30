@@ -1,7 +1,7 @@
 """Download the archived Gemini G.E.L. catalogue from Archive-It (collection 22902).
 
 Run this on a machine that can reach wayback.archive-it.org. It is polite
-(one request at a time, a pause between requests, backs off on rate limits)
+(one request at a time, 4 s between requests, waits out rate limits)
 and resumable: files already in the cache are skipped, so you can stop and
 restart at any point.
 
@@ -44,7 +44,10 @@ class Fetcher:
         self.s.headers["User-Agent"] = UA.replace("set GEMINI_CONTACT", contact or "unset")
         self.delay = delay
 
-    def get(self, url, binary=False, tries=6):
+    def get(self, url, binary=False, tries=20):
+        """Polite GET. Waits `delay` before every request; on a rate limit or server
+        error it honours Retry-After, else backs off (up to 15 min) and keeps trying.
+        Returns None after `tries` failures so the caller can log it and move on."""
         wait = self.delay
         for attempt in range(tries):
             time.sleep(wait)
@@ -57,15 +60,21 @@ class Fetcher:
             limited = r.status_code == 429 or (
                 not binary and "Rate limit reached" in r.text[:2000])
             if limited or r.status_code >= 500:
-                wait = min(wait * 2 + 30, 600)
-                print(f"  rate limited / {r.status_code}; sleeping {wait:.0f}s", file=sys.stderr)
+                retry_after = r.headers.get("Retry-After", "")
+                wait = (int(retry_after) + 5 if retry_after.isdigit()
+                        else min(wait * 2 + 30, 900))
+                print(f"  {time.strftime('%H:%M')} rate limited / HTTP {r.status_code}; "
+                      f"waiting {wait:.0f}s (attempt {attempt + 1}/{tries})", file=sys.stderr)
                 continue
             return r
-        raise RuntimeError(f"gave up on {url}")
+        print(f"  gave up on {url} for now; rerun later to retry it", file=sys.stderr)
+        return None
 
 
 def cdx(f, prefix):
     r = f.get(f"{CDX}?url={prefix}&matchType=prefix&filter=statuscode:200&collapse=urlkey")
+    if r is None:
+        sys.exit("Archive-It index unavailable (rate limited); try again later.")
     return [line.split(" ")[2] for line in r.text.strip().splitlines() if line.strip()]
 
 
@@ -83,6 +92,8 @@ def cmd_records(f, a):
     for n, r in enumerate(todo, 1):
         pos = int(r["position"])
         resp = f.get(RAW.format(url=RECORD.format(skip=pos)))
+        if resp is None:
+            continue  # rate limited for too long; picked up on the next run
         if resp.status_code != 200 or "Catalogue Number" not in resp.text:
             print(f"  [{pos}] {r['catnum']}: HTTP {resp.status_code}, no record found", file=sys.stderr)
             (CACHE / "missing.txt").open("a").write(f"{pos}\t{r['catnum']}\t{resp.status_code}\n")
@@ -101,16 +112,16 @@ def cmd_static(f, a):
         if out.exists():
             continue
         r = f.get(RAW.format(url=u))
-        if r.status_code == 200:
+        if r is not None and r.status_code == 200:
             save(out, r.content)
         else:
-            print(f"  {u}: HTTP {r.status_code}", file=sys.stderr)
+            print(f"  {u}: {'gave up' if r is None else f'HTTP {r.status_code}'}", file=sys.stderr)
     # Site furniture referenced by the static pages (photos on the home page, essay figures)
     for u in sorted(set(cdx(f, "https://www.nga.gov/gemini/images/"))):
         out = CACHE / "static" / "images" / Path(urlparse(u).path).name
         if not out.exists() and "?" not in u:
             r = f.get(RAW.format(url=u), binary=True)
-            if r.status_code == 200:
+            if r is not None and r.status_code == 200:
                 save(out, r.content)
 
 
@@ -121,7 +132,7 @@ def cmd_images(f, a):
         out = Path("cache/images") / f"size{a.size}" / Path(urlparse(u).path).name
         if not out.exists():
             r = f.get(RAW.format(url=u), binary=True)
-            if r.status_code == 200:
+            if r is not None and r.status_code == 200:
                 save(out, r.content)
 
 
@@ -144,7 +155,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=["records", "static", "images", "check"])
     ap.add_argument("--index", default="data/source/pdf_index.csv")
-    ap.add_argument("--delay", type=float, default=2.0, help="seconds between requests (default 2)")
+    ap.add_argument("--delay", type=float, default=4.0, help="seconds between requests (default 4)")
     ap.add_argument("--size", default="3", choices=["1", "3", "6"], help="image size folder")
     ap.add_argument("--contact", default="", help="email to put in the User-Agent")
     a = ap.parse_args()
