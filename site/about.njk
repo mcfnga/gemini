@@ -1,0 +1,26 @@
+---
+layout: base.njk
+title: About this edition
+permalink: /about/
+---
+<article class="prose">
+<h1>About this edition</h1>
+
+<h2>The original catalogue</h2>
+<p>The National Gallery of Art launched the Gemini G.E.L. Online Catalogue Raisonné in 2001, its first online catalogue raisonné, and published a second edition in 2011. The site ran on a database-driven search application. At the end of 2024 the Gallery took it offline for technical reasons, and the National Gallery of Art Archives preserved it in the Gallery's Archive-It web collection, with a PDF index to the archived records (April 2025).</p>
+
+<h2>How this edition is built</h2>
+<p>This edition is a static website generated from plain data files, so it has no database or server application to maintain. It is assembled from three sources:</p>
+<ol>
+  <li><strong>The 2025 archive index (PDF).</strong> The checklist of {{ catalogue.stats.works | commas }} catalogue numbers, titles, artists and publication years, in original catalogue order.</li>
+  <li><strong>The archived site (Archive-It, collection 22902).</strong> The full Gemini documentation for each edition (work and sequence numbers, specifications, colours, paper, edition and impressions, collaborators and printers), plus the essay, guide, glossaries and credits.</li>
+  <li><strong>The National Gallery of Art open data (CC0).</strong> Accession numbers, credit lines, and the proofs and impressions held in the Gemini G.E.L. Archive. These are refreshed automatically from the Gallery's collection data.</li>
+</ol>
+<p>Fields from the archived catalogue are curated by hand and change only through reviewed edits. Fields from the Gallery's collection data update automatically. Where an entry shows a value marked <span class="src">NGA</span>, the archived Gemini documentation has not yet been imported and the Gallery's collection record is shown instead.</p>
+
+<h2>Stable addresses and versions</h2>
+<p>Every entry lives at <code>/works/&lt;catalogue number&gt;/</code>. Catalogue numbers are never reused. Every change to an entry is recorded in the project's version history, so any earlier state of the catalogue can be recovered and cited.</p>
+
+<h2>Status</h2>
+<p>This is an experimental edition. Of {{ catalogue.stats.works | commas }} entries, {{ catalogue.stats.reviewed }} have been reviewed; the rest are marked as drafts. Images are {% if config.images == "none" %}not shown in this edition while reproduction rights are confirmed; each entry links to the Gallery's collection page instead{% else %}the Gallery's own collection images, shown at the size the Gallery permits{% endif %}.</p>
+</article>

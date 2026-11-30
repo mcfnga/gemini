@@ -1,0 +1,15 @@
+---
+layout: base.njk
+title: Chronology
+section: chronology
+permalink: /chronology/
+---
+<h1>Chronology</h1>
+<p class="lede">Editions by year of publication.</p>
+<nav class="year-jump" aria-label="Years">{% for y in catalogue.years %}<a href="#y{{ y.year }}">{{ y.year }}</a>{% endfor %}</nav>
+{% for y in catalogue.years %}
+<section id="y{{ y.year }}">
+  <h2>{{ y.year }} <span class="muted small">{{ y.works.length }}</span></h2>
+  {% include "worklist.njk" %}
+</section>
+{% endfor %}

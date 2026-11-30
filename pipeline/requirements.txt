@@ -1,0 +1,8 @@
+pypdf>=5
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5
+markdownify>=0.13
+pandas>=2.2
+PyYAML>=6
+pytest>=8

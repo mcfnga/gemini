@@ -1,0 +1,15 @@
+{% set list = a.works if a else y.works %}
+<table class="worklist">
+  <thead><tr><th>No.</th><th>Title</th>{% if not a %}<th>Artist</th>{% endif %}<th>Published</th><th>NGA</th></tr></thead>
+  <tbody>
+  {% for w in list %}
+    <tr{% if w.isDraft %} class="is-draft"{% endif %}>
+      <td class="num"><a href="{{ w.url }}">{{ w.catnum }}</a></td>
+      <td><a href="{{ w.url }}">{{ w.title }}</a>{% if w.series %} <span class="muted">· {{ w.series }}</span>{% endif %}</td>
+      {% if not a %}<td><a href="{{ w.artistUrl }}">{{ w.artist }}</a></td>{% endif %}
+      <td>{{ w.year }}</td>
+      <td>{% if w.nga.objects.length %}<span title="{{ w.nga.objects.length }} NGA objects">{{ w.nga.objects.length }}</span>{% else %}<span class="muted">—</span>{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>

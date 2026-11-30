@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Essays & guide
+section: texts
+permalink: /texts/
+---
+<h1>Essays &amp; guide</h1>
+{% if catalogue.texts.length %}
+<ul class="text-list">
+{% for t in catalogue.texts %}
+  <li><a href="{{ t.url }}">{{ t.title }}</a>{% if t.status == "needs-review" %} <span class="src">draft</span>{% endif %}</li>
+{% endfor %}
+</ul>
+{% else %}
+<p class="lede">The catalogue's essay, user guide, glossary, glossary of impressions and credits are being recovered from the 2024 archive of the original site. They will appear here once imported and reviewed.</p>
+{% endif %}

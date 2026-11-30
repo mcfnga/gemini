@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} · {% endif %}{{ config.title }}</title>
+<meta name="description" content="{{ description or config.subtitle }}">
+<link rel="stylesheet" href="/assets/style.css">
+{% if canonicalJson %}<link rel="alternate" type="application/json" href="{{ canonicalJson }}">{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="banner" role="note">{{ config.edition }} — not an official National Gallery of Art publication yet. Data and texts are under review.</div>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <span class="brand-kicker">Gemini G.E.L.</span>
+      <span class="brand-title">Catalogue Raisonné</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/artists/"{% if section == "artists" %} aria-current="page"{% endif %}>Artists</a>
+      <a href="/chronology/"{% if section == "chronology" %} aria-current="page"{% endif %}>Chronology</a>
+      {% if config.showCandidates %}<a href="/additions/"{% if section == "additions" %} aria-current="page"{% endif %}>Later editions</a>{% endif %}
+      <a href="/texts/"{% if section == "texts" %} aria-current="page"{% endif %}>Essays &amp; guide</a>
+      <a href="/search/" class="nav-search"{% if section == "search" %} aria-current="page"{% endif %}>Search</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+{{ content | safe }}
+</main>
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p><strong>{{ config.title }}</strong> · {{ config.edition }}</p>
+      <p>Catalogue data from the Gemini G.E.L. Online Catalogue Raisonné (National Gallery of Art, 2001–2024; archived by NGA Archives on Archive-It) and the <a href="https://github.com/NationalGalleryOfArt/opendata">NGA open data</a> (CC0).</p>
+    </div>
+    <div>
+      <p><a href="/about/">About this edition</a> · <a href="/data/">Data &amp; downloads</a>{% if config.repo %} · <a href="{{ config.repo }}">Source</a>{% endif %}</p>
+      <p class="muted">Build {{ config.commit }} · {{ config.builtAt }}</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

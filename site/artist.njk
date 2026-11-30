@@ -1,0 +1,15 @@
+---
+layout: base.njk
+section: artists
+pagination:
+  data: catalogue.artists
+  size: 1
+  alias: a
+permalink: "{{ a.url }}"
+eleventyComputed:
+  title: "{{ a.name }}"
+---
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/artists/">Artists</a> / <span>{{ a.name }}</span></nav>
+<h1>{{ a.name }}</h1>
+<p class="lede">Artist number {{ a.no }} · {{ a.works.length }} {{ "edition" if a.works.length == 1 else "editions" }} · {{ a.years }}</p>
+{% include "worklist.njk" %}

@@ -1,0 +1,84 @@
+---
+layout: base.njk
+section: works
+pagination:
+  data: catalogue.works
+  size: 1
+  alias: w
+permalink: "/works/{{ w.catnum }}/"
+eleventyComputed:
+  title: "{{ w.catnum }} {{ w.title }}"
+  description: "{{ w.artist }}, {{ w.title }}, published {{ w.year }}. Gemini G.E.L. catalogue number {{ w.catnum }}."
+---
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/artists/">Artists</a> / <a href="{{ w.artistUrl }}">{{ w.artist }}</a> / <span>{{ w.catnum }}</span></nav>
+
+{% if w.isDraft %}
+<p class="draft-note">Draft entry ({{ w.status }}). {% if w.status == "draft-pdf" %}Only the checklist fields have been imported; the full Gemini documentation for this edition is still to be recovered from the archive.{% else %}Imported from the archived site; not yet reviewed.{% endif %}</p>
+{% endif %}
+
+<article class="entry" data-pagefind-body>
+  <div class="entry-media">
+    {% if config.images == "nga-iiif" and w.image %}
+      <figure><img src="{{ w.image | iiif(800) }}" alt="{{ w.image.alt or (w.artist + ', ' + w.title) }}" loading="lazy">
+        <figcaption>{{ w.copyright_line or "© the artist and Gemini G.E.L." }}</figcaption></figure>
+    {% else %}
+      <div class="no-image">
+        <span class="catnum-large">{{ w.catnum }}</span>
+        {% if w.nga.primary %}<a href="{{ w.nga.primary.nga_url }}">View image and collection record on nga.gov</a>{% else %}<span>No NGA collection record linked</span>{% endif %}
+      </div>
+    {% endif %}
+  </div>
+
+  <div class="entry-body">
+    <p class="eyebrow">Catalogue number <span data-pagefind-meta="catnum">{{ w.catnum }}</span></p>
+    <h1 data-pagefind-meta="title">{{ w.title }}</h1>
+    <p class="entry-artist"><a href="{{ w.artistUrl }}" data-pagefind-filter="artist">{{ w.artist }}</a>{% if w.year %}, <span data-pagefind-filter="year">{{ w.year }}</span>{% endif %}</p>
+    {% if w.series %}<p class="muted">Series: {{ w.series }}</p>{% endif %}
+
+    <dl class="record">
+      <dt>Catalogue number</dt><dd>{{ w.catnum }}</dd>
+      {% if w.series %}<dt>Series</dt><dd>{{ w.series }}</dd>{% endif %}
+      {% if w.dates.start %}<dt>Start date</dt><dd>{{ w.dates.start }}</dd>{% endif %}
+      {% if w.dates.signature %}<dt>Signature date</dt><dd>{{ w.dates.signature }}</dd>{% endif %}
+      {% if w.dates.publication %}<dt>Publication date</dt><dd>{{ w.dates.publication }}</dd>{% endif %}
+      {% if w.gemini.work_number %}<dt>Gemini work number</dt><dd>{{ w.gemini.work_number }}</dd>{% endif %}
+      {% if w.gemini.sequence_number %}<dt>Gemini publication sequence number</dt><dd>{{ w.gemini.sequence_number }}</dd>{% endif %}
+      {% if w.nga_accession and w.nga_accession.length %}<dt>NGA accession number</dt><dd>{{ w.nga_accession | join(", ") }}</dd>{% endif %}
+      {% if w.display.specifications %}<dt>Specifications</dt><dd>{{ w.display.specifications }}{% if w.display.fromNga %} <span class="src" title="From the NGA collection record; Gemini documentation not yet imported">NGA</span>{% endif %}</dd>{% endif %}
+      {% if w.colors_or_sequence %}<dt>Colors or sequence</dt><dd>{{ w.colors_or_sequence }}</dd>{% endif %}
+      {% if w.display.dimensions %}<dt>Dimensions</dt><dd>{{ w.display.dimensions }}{% if not w.dimensions and w.nga.primary %} <span class="src" title="From the NGA collection record">NGA</span>{% endif %}</dd>{% endif %}
+      {% if w.support %}<dt>Support</dt><dd>{{ w.support }}</dd>{% endif %}
+      {% if w.edition %}<dt>Edition</dt><dd>{{ w.edition }} <a class="small" href="/texts/glossimp/">glossary of impressions</a></dd>{% endif %}
+      {% if w.collaboration.supervision %}<dt>Collaboration and supervision</dt><dd>{{ w.collaboration.supervision }}</dd>{% endif %}
+      {% if w.collaboration.processing_proofing %}<dt>Processing and proofing</dt><dd>{{ w.collaboration.processing_proofing }}</dd>{% endif %}
+      {% if w.collaboration.edition_printing %}<dt>Edition printing</dt><dd>{{ w.collaboration.edition_printing }}</dd>{% endif %}
+      {% for k, v in w.extra_fields %}<dt>{{ k | replace("_", " ") | capitalize }}</dt><dd>{{ v }}</dd>{% endfor %}
+    </dl>
+    {% if w.notes %}<p class="note">{{ w.notes }}</p>{% endif %}
+  </div>
+</article>
+
+{% if w.nga.objects.length %}
+<section class="nga-objects">
+  <h2>In the National Gallery of Art</h2>
+  <table>
+    <thead><tr><th>Accession</th><th>Title</th><th>Impression</th><th>Credit line</th></tr></thead>
+    <tbody>
+    {% for o in w.nga.objects %}
+      <tr><td><a href="{{ o.nga_url }}">{{ o.accessionnum }}</a></td><td>{{ o.title }}</td><td>{{ o.impression_type or "edition impression" }}</td><td class="muted">{{ o.creditline }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endif %}
+
+<section class="cite">
+  <h2>Cite this entry</h2>
+  <p>{{ w.artist }}, <em>{{ w.title }}</em>{% if w.year %}, {{ w.year }}{% endif %}. Gemini G.E.L. Catalogue Raisonné, no. {{ w.catnum }}. National Gallery of Art, Washington, {{ config.edition | lower }}.</p>
+  <p class="muted small">Record file: <code>{{ w._file }}</code>{% if config.repo %} · <a href="{{ config.repo }}/blob/main/{{ w._file }}">view</a> · <a href="{{ config.repo }}/commits/main/{{ w._file }}">history</a>{% endif %}{% if w.source.archive_url %} · <a href="{{ w.source.archive_url }}">archived 2024 page</a>{% endif %}</p>
+</section>
+
+<nav class="pager" aria-label="Catalogue order">
+  {% if w.prev %}<a href="/works/{{ w.prev }}/" rel="prev">← {{ w.prev }}</a>{% else %}<span></span>{% endif %}
+  {% if w.next %}<a href="/works/{{ w.next }}/" rel="next">{{ w.next }} →</a>{% endif %}
+</nav>

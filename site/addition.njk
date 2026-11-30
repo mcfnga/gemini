@@ -1,0 +1,31 @@
+---
+layout: base.njk
+section: additions
+pagination:
+  data: catalogue.candidates
+  size: 1
+  alias: c
+permalink: "{{ c.url }}"
+eleventyComputed:
+  title: "{{ c.title }}"
+---
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/additions/">Later editions</a> / <span>{{ c.title }}</span></nav>
+<p class="draft-note">Not yet catalogued. This record comes from the NGA collection data and is awaiting curatorial review.</p>
+<article class="entry" data-pagefind-body>
+  <div class="entry-media">
+    {% if config.images == "nga-iiif" and c.image %}<figure><img src="{{ c.image | iiif(800) }}" alt="{{ c.image.alt or c.title }}" loading="lazy"></figure>
+    {% else %}<div class="no-image"><span class="catnum-large">—</span>{% if c.nga.primary %}<a href="{{ c.nga.primary.nga_url }}">View on nga.gov</a>{% endif %}</div>{% endif %}
+  </div>
+  <div class="entry-body">
+    <p class="eyebrow">Later edition · not yet catalogued</p>
+    <h1 data-pagefind-meta="title">{{ c.title }}</h1>
+    <p class="entry-artist"><span data-pagefind-filter="artist">{{ c.artist }}</span>{% if c.dates.publication %}, <span data-pagefind-filter="year">{{ c.dates.publication }}</span>{% endif %}</p>
+    <dl class="record">
+      <dt>NGA accession number</dt><dd>{{ c.nga_accession | join(", ") }}</dd>
+      {% if c.specifications %}<dt>Medium</dt><dd>{{ c.specifications }} <span class="src">NGA</span></dd>{% endif %}
+      {% if c.dimensions %}<dt>Dimensions</dt><dd>{{ c.dimensions }} <span class="src">NGA</span></dd>{% endif %}
+      {% if c.nga.primary %}<dt>Credit line</dt><dd>{{ c.nga.primary.creditline }}</dd>{% endif %}
+    </dl>
+    <p class="muted small">Record file: <code>{{ c._file }}</code></p>
+  </div>
+</article>

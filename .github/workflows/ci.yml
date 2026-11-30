@@ -1,0 +1,23 @@
+name: Check
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r pipeline/requirements.txt
+      - name: Validate catalogue records
+        run: python pipeline/validate.py
+      - name: Parser tests
+        run: python -m pytest -q pipeline/tests
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Build site
+        run: npm run build

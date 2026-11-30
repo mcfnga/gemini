@@ -1,0 +1,98 @@
+# Gemini G.E.L. Catalogue Raisonné — experimental edition
+
+A rebuild of the National Gallery of Art's Gemini G.E.L. Online Catalogue Raisonné
+(nga.gov/gemini, 2001–2024) as a static site that lives in git and can be updated over time.
+
+- **Stable:** plain data files plus a static site, with no database or server-side search to fail.
+  Every entry has a permanent address, `/works/<catalogue number>/`.
+- **Updatable:** curators and developers edit YAML files through pull requests. Every change is
+  reviewed, validated and kept in the history.
+- **Connected:** NGA collection data (accession numbers, proofs, credit lines) syncs nightly from
+  [NationalGalleryOfArt/opendata](https://github.com/NationalGalleryOfArt/opendata) (CC0).
+
+## Where the data comes from
+
+| Source | What it gives | How it gets here |
+|---|---|---|
+| `data/source/geminigel_index_2025-04.pdf` (NGA Archives, April 2025) | Checklist: 2,325 catalogue numbers, titles, artists, publication years, in original order | `extract_pdf_index.py` → `data/source/pdf_index.csv` (done) |
+| Archived site, Archive-It collection 22902 (captured July–Dec 2024) | Full Gemini documentation for each edition, plus the essays, guide, glossaries and credits | `fetch_archive.py` + `parse_archive.py` (**run locally, see below**) |
+| NGA open data | Accession numbers, proofs and impressions, credit lines, NGA object pages, image references | `sync_nga.py` → `data/nga/objects.json` (nightly) |
+
+## Repository layout
+
+```
+data/
+  works/<catnum>.yaml        ← THE CATALOGUE. One editable file per entry.
+  works/candidates/*.yaml    ← later Gemini editions found in NGA data, awaiting a curator
+  content/*.md               ← essays, guide, glossary, credits (after archive import)
+  nga/objects.json           ← generated nightly; do not edit
+  source/                    ← PDF, crosswalk CSV, parsed archive data (provenance)
+pipeline/                    ← Python import, sync, QA and validation scripts
+site/                        ← Eleventy templates, data loader, CSS
+reports/qa.md                ← gaps and conflicts to resolve
+reports/url_map.csv          ← old catalogue URLs → new paths (for redirects)
+.github/workflows/           ← check (PRs), deploy (main → GitHub Pages), sync-nga (daily)
+```
+
+## Status workflow for an entry
+
+`draft-pdf` → `draft-archive` → `reviewed` → `published` (or `withdrawn`)
+
+- `draft-pdf`: checklist fields only. Specifications and dimensions show NGA's values, marked **NGA**.
+- `draft-archive`: full Gemini documentation imported from the archive, not yet checked.
+- `reviewed` / `published`: edited by a person. **Scripts never overwrite these files.**
+
+Re-running any pipeline step is safe. `seed_works.py` only creates missing files, and only upgrades
+files still at `draft-pdf`.
+
+## One-time step: recover the archived records
+
+Archive-It is reachable from a normal network, and the scripts run at about one request every two
+seconds. 2,325 records take roughly 1.5–2 hours; the static pages take a few minutes.
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r pipeline/requirements.txt
+python pipeline/fetch_archive.py records --contact you@nga.gov   # resumable; Ctrl-C and rerun any time
+python pipeline/fetch_archive.py static
+python pipeline/fetch_archive.py check       # every page's catalogue number vs the PDF
+python pipeline/parse_archive.py             # -> data/source/archive_records.json, data/content/*.md
+python pipeline/seed_works.py                # upgrades draft-pdf entries to draft-archive
+python pipeline/qa_report.py
+git checkout -b import/archive && git add data reports && git commit -m "Import archived catalogue records"
+```
+
+Optional: `fetch_archive.py images --size 3` downloads the archived images (about 2,140 per size)
+into `cache/images/` for internal review. They are git-ignored on purpose; see Images below.
+
+## Everyday editing
+
+1. Create a branch, then edit `data/works/<catnum>.yaml` (or a text in `data/content/`).
+2. Set `status: reviewed` when the entry has been checked.
+3. Open a pull request. The **Check** workflow validates the records, runs the tests and builds the site.
+4. Merge. **Deploy** publishes to GitHub Pages.
+
+**Adding a later edition:** pick a file in `data/works/candidates/`, give it a catalogue number,
+rename it to `<catnum>.yaml`, move it to `data/works/`, add `artist_no` and `sort`, and set its status.
+Editions that are not in NGA's collection can be added the same way by writing a new file.
+
+## Run locally
+
+```bash
+npm install
+npm run build          # Eleventy + Pagefind search index -> _site/
+npx http-server _site  # or any static server
+```
+
+## Settings (`site/_data/config.js`)
+
+- `images`: `"none"` (default) or `"nga-iiif"`. With `"nga-iiif"` the site shows NGA's own
+  rights-restricted IIIF images, capped at NGA's `maxpixels` size. Turn this on only after rights &
+  reproductions approve this use. It can also be set per deploy with the repository variable `SITE_IMAGES`.
+- `showCandidates`, `showDrafts`: hide work-in-progress before a public launch.
+
+## Moving to nga.gov later
+
+The output in `_site/` is plain HTML, CSS, JSON and a client-side search index. It can be hosted
+anywhere, including under nga.gov. Build with `PATH_PREFIX=/gemini/` to serve it from that path, and
+use `reports/url_map.csv` to set up redirects from the old catalogue URLs.

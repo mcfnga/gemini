@@ -1,0 +1,40 @@
+name: Sync NGA open data
+# Pulls the latest NGA collection data and opens a pull request if any Gemini
+# object changed. Curated catalogue fields in data/works/*.yaml are never modified
+# (seed_works.py only adds new candidate files).
+on:
+  schedule:
+    - cron: "37 7 * * *"   # daily, 07:37 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r pipeline/requirements.txt
+      - name: Fetch NGA open data (data folder only)
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/NationalGalleryOfArt/opendata.git /tmp/opendata
+          git -C /tmp/opendata sparse-checkout set data
+          echo "OPENDATA_SHA=$(git -C /tmp/opendata rev-parse --short HEAD)" >> "$GITHUB_ENV"
+      - name: Update generated data
+        run: |
+          python pipeline/sync_nga.py /tmp/opendata/data
+          python pipeline/seed_works.py
+          python pipeline/qa_report.py
+          python pipeline/validate.py
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automated/nga-sync
+          delete-branch: true
+          title: "NGA open data sync (${{ env.OPENDATA_SHA }})"
+          commit-message: "Sync NGA open data ${{ env.OPENDATA_SHA }}"
+          body-path: reports/nga_sync_summary.md
+          labels: data-sync

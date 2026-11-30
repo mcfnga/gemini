@@ -1,0 +1,32 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from parse_archive import parse_record, parse_static, rewrite_link
+
+FIX = Path(__file__).parent / "fixtures"
+
+
+def test_record_fields():
+    r = parse_record((FIX / "record_0000.html").read_text(), 0)
+    f = r["fields"]
+    assert f["catnum"] == "1.1"
+    assert f["nga_accession"] == "1981.5.140"
+    assert f["edition"] == "44 plus 6 AP, TP, RTP, PPII, 3 GEL, 2 CTP, C"
+    assert f["edition_printing"] == "Stuart Henderson assisted by Andrew Vlady"
+    assert r["extra_fields"] == {}
+    assert r["images"] == ["d0001/00011001.jpg"]
+    assert r["copyright_line"].startswith("© 2011 The Josef and Anni Albers Foundation")
+
+
+def test_links():
+    assert rewrite_link("gemini.pl?view=record&catnum=15.8&back=essay10") == "/works/15.8/"
+    assert rewrite_link("essay3.htm#n2") == "/texts/essay3/#n2"
+    assert rewrite_link("https://wayback.archive-it.org/22902/20241219173934/https://www.nga.gov/gemini/glossary.htm") == "/texts/glossary/"
+
+
+def test_static():
+    md = parse_static((FIX / "essay_sample.htm").read_text(), "essay10")
+    assert 'title: "Essay: Art and Technology"' in md
+    assert "## Art and Technology" in md and "|" not in md
+    assert "(/works/15.8/)" in md and "(/texts/essay3/#n2)" in md
+    assert "overview" not in md.split("---", 2)[2] and "Copyright" not in md

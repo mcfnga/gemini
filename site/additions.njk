@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Later editions
+section: additions
+permalink: /additions/
+---
+<h1>Later editions</h1>
+<p class="lede">Gemini G.E.L. editions in the National Gallery of Art's collection that are not in the 1966–2007 catalogue. These records come straight from the Gallery's open data and are awaiting curatorial review and catalogue numbers.</p>
+<table class="worklist">
+  <thead><tr><th>Published</th><th>Artist</th><th>Title</th><th>Accession</th></tr></thead>
+  <tbody>
+  {% for c in catalogue.candidates %}
+    <tr><td>{{ c.dates.publication }}</td><td>{{ c.artist }}</td><td><a href="{{ c.url }}">{{ c.title }}</a></td><td>{{ c.nga_accession | join(", ") }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>

@@ -1,0 +1,41 @@
+---
+layout: base.njk
+---
+<section class="hero">
+  <p class="eyebrow">National Gallery of Art · Gemini G.E.L. Archive</p>
+  <h1>{{ config.title }}</h1>
+  <p class="lede">{{ config.subtitle }}.</p>
+  <form class="hero-search" action="/search/" role="search">
+    <label for="q" class="sr-only">Search the catalogue</label>
+    <input id="q" name="q" type="search" placeholder="Search titles, artists, printers, catalogue numbers…">
+    <button type="submit">Search</button>
+  </form>
+</section>
+
+<section class="stats" aria-label="Catalogue at a glance">
+  <div><span class="num">{{ catalogue.stats.works | commas }}</span><span>catalogued editions</span></div>
+  <div><span class="num">{{ catalogue.stats.artists }}</span><span>artists</span></div>
+  <div><span class="num">{{ catalogue.stats.firstYear }}–{{ catalogue.stats.lastYear }}</span><span>publication years</span></div>
+  <div><span class="num">{{ catalogue.stats.ngaObjects | commas }}</span><span>Gemini objects in the NGA collection</span></div>
+</section>
+
+<section class="two-col">
+  <div>
+    <h2>Browse by artist</h2>
+    <ul class="artist-index">
+    {% for a in catalogue.artists %}
+      <li><a href="{{ a.url }}">{{ a.name }}</a> <span class="muted">{{ a.works.length }}</span></li>
+    {% endfor %}
+    </ul>
+  </div>
+  <div>
+    <h2>About the catalogue</h2>
+    <p>Gemini G.E.L. (Graphic Editions Limited), the Los Angeles print and sculpture workshop founded in 1966, has given the National Gallery of Art an example of nearly every edition it publishes. The Gallery's online catalogue raisonné, launched in 2001 and expanded in 2011, documented the editions published from 1966 onward. It was taken offline at the end of 2024.</p>
+    <p>This edition rebuilds the catalogue as a static, versioned site. Each entry keeps its original catalogue number and gains a permanent address, links to the corresponding objects in the National Gallery's collection, and a public record of every change.</p>
+    <p><a href="/about/">How this edition was made →</a></p>
+    {% if config.showCandidates and catalogue.stats.candidates %}
+    <h2>Later editions</h2>
+    <p>{{ catalogue.stats.candidates }} Gemini editions in the National Gallery's collection fall outside the original catalogue. They are listed for curatorial review under <a href="/additions/">Later editions</a>.</p>
+    {% endif %}
+  </div>
+</section>

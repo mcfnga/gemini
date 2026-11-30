@@ -1,0 +1,17 @@
+---
+layout: base.njk
+section: texts
+pagination:
+  data: catalogue.texts
+  size: 1
+  alias: t
+permalink: "{{ t.url }}"
+eleventyComputed:
+  title: "{{ t.title }}"
+---
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/texts/">Essays &amp; guide</a> / <span>{{ t.title }}</span></nav>
+{% if t.status == "needs-review" %}<p class="draft-note">Imported automatically from the archived site; formatting and links not yet reviewed.</p>{% endif %}
+<article class="prose" data-pagefind-body>
+<h1 data-pagefind-meta="title">{{ t.title }}</h1>
+{{ t.html | safe }}
+</article>

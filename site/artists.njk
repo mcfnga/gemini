@@ -1,0 +1,13 @@
+---
+layout: base.njk
+title: Artists
+section: artists
+permalink: /artists/
+---
+<h1>Artists</h1>
+<p class="lede">{{ catalogue.artists.length }} artists, listed alphabetically. The number before each name is the artist number used in the catalogue numbers.</p>
+<ul class="artist-table">
+{% for a in catalogue.artists %}
+  <li><span class="muted">{{ a.no }}</span> <a href="{{ a.url }}">{{ a.name }}</a> <span class="muted">{{ a.works.length }} {{ "edition" if a.works.length == 1 else "editions" }} · {{ a.years }}</span></li>
+{% endfor %}
+</ul>
