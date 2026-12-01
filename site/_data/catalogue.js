@@ -2,7 +2,7 @@
 // and merges them into the structures the templates use. Nothing here writes to data/.
 import fs from "node:fs";
 import path from "node:path";
-import yaml from "js-yaml";
+import { load as loadYaml } from "js-yaml"; // named import: works with js-yaml 4 and 5
 import MarkdownIt from "markdown-it";
 import config from "./config.js";
 
@@ -12,7 +12,7 @@ const md = new MarkdownIt({ html: true, linkify: false, typographer: true });
 const readYamlDir = (dir) =>
   fs.existsSync(dir)
     ? fs.readdirSync(dir).filter((f) => f.endsWith(".yaml")).sort()
-        .map((f) => ({ ...yaml.load(fs.readFileSync(path.join(dir, f), "utf8")), _file: path.relative(ROOT, path.join(dir, f)) }))
+        .map((f) => ({ ...loadYaml(fs.readFileSync(path.join(dir, f), "utf8")), _file: path.relative(ROOT, path.join(dir, f)) }))
     : [];
 
 
@@ -143,7 +143,7 @@ export default function () {
     ? fs.readdirSync(textDir).filter((f) => f.endsWith(".md")).sort().map((f) => {
         const raw = fs.readFileSync(path.join(textDir, f), "utf8");
         const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
-        const front = m ? yaml.load(m[1]) : {};
+        const front = m ? loadYaml(m[1]) : {};
         const slug = f.replace(/\.md$/, "");
         const body = (m ? m[2] : raw).replace(OLD_ARTWORK_IMG, (all, alt, catnum) => {
           const w = workByCat.get(catnum);
