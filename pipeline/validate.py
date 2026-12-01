@@ -10,9 +10,11 @@ from pathlib import Path
 
 import yaml
 
-STATUSES = {"draft-pdf", "draft-archive", "reviewed", "published", "withdrawn"}
+STATUSES = {"draft-pdf", "draft-archive", "as-published", "reviewed", "published", "withdrawn"}
 CANDIDATE_STATUSES = {"candidate", "rejected"}
 CATNUM = re.compile(r"^\d+(\.\d+)+$")
+# The site renders catalogue text as HTML. Nothing in the data may carry active content.
+UNSAFE = re.compile(r"<\s*(script|iframe|object|embed|form|style|link|meta)\b|\bon[a-z]+\s*=\s*[\"']|javascript:", re.I)
 
 
 def main():
@@ -47,6 +49,10 @@ def main():
         if w.get("status") not in CANDIDATE_STATUSES:
             errors.append(f"{p}: candidates must have status candidate or rejected "
                           "(to accept one, give it a catnum and move it to data/works/)")
+    for p in sorted(Path("data/content").glob("*.md")) + sorted(Path("data/works").rglob("*.yaml")):
+        m = UNSAFE.search(p.read_text(encoding="utf-8"))
+        if m:
+            errors.append(f"{p}: contains active content ({m.group(0)!r}); remove it")
     for e in errors:
         print(e)
     print(f"{len(seen)} records checked, {len(errors)} problems")

@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://api.nga.gov; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{% if title %}{{ title }} · {% endif %}{{ config.title }}</title>
 <meta name="description" content="{{ description or config.subtitle }}">
 <link rel="stylesheet" href="/assets/style.css">
@@ -13,14 +15,14 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="banner" role="note">{{ config.edition }} — not an official National Gallery of Art publication yet. Data and texts are under review.</div>
+{% if config.banner %}<div class="banner" role="note">{{ config.banner }}</div>{% endif %}
 <header class="masthead">
   <div class="wrap">
     <a class="brand" href="/">
-      <img class="brand-mark" src="/assets/logo.png" alt="" width="52" height="52">
+      <img class="brand-mark" src="{{ config.brand.logo }}" alt="" width="52" height="52">
       <span class="brand-text">
-        <span class="brand-kicker">Gemini G.E.L.</span>
-        <span class="brand-title">Catalogue Raisonné</span>
+        <span class="brand-kicker">{{ config.brand.kicker }}</span>
+        <span class="brand-title">{{ config.brand.name }}</span>
       </span>
     </a>
     <nav aria-label="Main">
@@ -39,7 +41,7 @@
   <div class="wrap footer-grid">
     <div>
       <p><strong>{{ config.title }}</strong> · {{ config.edition }}</p>
-      <p>Catalogue data from the Gemini G.E.L. Online Catalogue Raisonné (National Gallery of Art, 2001–2024; archived by NGA Archives on Archive-It) and the <a href="https://github.com/NationalGalleryOfArt/opendata">NGA open data</a> (CC0).</p>
+      <p>{{ config.footerSources | safe }}</p>
     </div>
     <div>
       <p><a href="/about/">About this edition</a> · <a href="/data/">Data &amp; downloads</a>{% if config.repo %} · <a href="{{ config.repo }}">Source</a>{% endif %}</p>

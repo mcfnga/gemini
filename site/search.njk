@@ -9,11 +9,4 @@ permalink: /search/
 <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
 <div id="search"></div>
 <script src="/pagefind/pagefind-ui.js"></script>
-<script>
-  window.addEventListener("DOMContentLoaded", () => {
-    const ui = new PagefindUI({ element: "#search", showSubResults: false, showImages: false, pageSize: 20,
-      translations: { placeholder: "Search the catalogue" } });
-    const q = new URLSearchParams(location.search).get("q");
-    if (q) ui.triggerSearch(q);
-  });
-</script>
+<script src="/assets/search.js"></script>
