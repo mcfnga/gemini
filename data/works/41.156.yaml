@@ -1,11 +1,46 @@
 catnum: "41.156"
-status: draft-pdf
+status: draft-archive
 sort: 1721
 artist_no: 41
 artist: Robert Rauschenberg
+series: Sling-Shots Lit
 title: 'Sling-Shots Lit #2'
 dates:
+  start: "1984"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RR84-1108
+  sequence_number: "1170"
+nga_accession: []
+specifications: 10-color lithograph, screenprint, and assemblage with a sailcloth, Mylar, a wooden lightbox,
+  a fluorescent light fixture, aluminum, a moveable window shade system, and Plexiglas bars
+colors_or_sequence: 1. red (screen), 2. red (screen), 3. black (aluminum), 4. green (aluminum), 5. pink
+  (screen), 6. silver (aluminum), 7. silver (aluminum), 8. red (aluminum), 9. purple (aluminum), 10. yellow
+  (aluminum)
+dimensions: 214.6 x 127.6 x 31.8 cm (84 1/2 x 50 1/4 x 12 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 25 plus 7 AP, RTP, PP II, 3 GEL, SP, CI, C
+collaboration:
+  supervision: Peter Carlson, Ronald McPherson, William Paiden, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Mari Andrews, Alan Chung, Kenneth Farley, Alan Holoubek, Kevin Kennedy, Serge Lozingot,
+    Ronald McPherson, William Paiden, James Reid, Rachael Smookler, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Kenneth Farley, Krystine Graziano, Alan Holoubek, Ronald McPherson, Chris Sukimoto,
+    Anthony Zepeda
+  edition_production: null
+fabrication_notes: All the screens and aluminum plates were photo-sensitized. Colors 1 through 4 are on
+  the sailcloth panel. Colors 5 and 6 are on Mylar panel 1. Colors 7 through 10 are on Mylar panel 2.
+remarks: This work can be arranged in variable positions. The assemblers were Mari Andrews, John Blee,
+  Peter Carlson, Rob Carlson, and William Padien. The cancellation proof is on Arches Cover paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0063/00631002.jpg
+  count: 1
 source:
   pdf_index: page 58
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1721

@@ -1,11 +1,42 @@
 catnum: "47.91"
-status: draft-pdf
+status: draft-archive
 sort: 2009
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Broad Cove Marsh I
 dates:
+  start: "1995"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: RS95-3250
+  sequence_number: "1693"
+nga_accession:
+- "2000.177.166"
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 (sprayed onto entire surface)
+dimensions: 100.3 x 110.5 cm (39 1/2 x 43 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor
+edition: 37 plus 8 AP, RTP, PPII, 2 GEL, SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Eric Donato, Paul Gellman, Patricia Mitchell, James Hirahara, James Reid, Claudio
+    Stickar
+  edition_printing: Paul Gellman, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0082/00821010.jpg
+  count: 1
 source:
   pdf_index: page 67
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2009

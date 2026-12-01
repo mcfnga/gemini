@@ -1,11 +1,47 @@
 catnum: "41.66"
-status: draft-pdf
+status: draft-archive
 sort: 1631
 artist_no: 41
 artist: Robert Rauschenberg
+series: Horsefeathers Thirteen Series
 title: Horsefeathers Thirteen-VI
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: RR72-479
+  sequence_number: "726"
+nga_accession:
+- "1985.47.171"
+specifications: 8-color offset lithograph, screenprint, pochoir, collage, and embossing
+colors_or_sequence: 1. white (screen), 2. white (pochoir - ink applied with stencil and brush), 3. red
+  (photo offset), 4. red (photo offset), 5. magenta (photo offset), 6. yellow (photo offset), 7. solvent
+  (spray - applied by artist) 8. orange (screenprint - hand-cut stencil), 9. 2 magazine pieces (collage
+  - glued to paper), 10. gloss varnish, 11. embossing (engraved plates)
+dimensions: 69.8 x 49.8 cm (27 1/2 x 19 5/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade buff (Angoumois à la main)
+edition: 82 plus 12 AP, RTP, PP II, 3 GEL, WP, CI, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Collage by Peter Carlson, Ronald McPherson. Embossing by Robert Knisel, Ronald McPherson.
+    Screenprinting by Robert Knisel.
+  edition_production: null
+fabrication_notes: This is an edition of both fixed and variable elements. The fixed elements consist
+  of the screenprinting and embossing. The variables are the offset lithograph printing, the collage,
+  and the pochoir. The artist supervised the production of all photo offset lithograph plates and the
+  variations in color printing of the editions.
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0058/00581007.jpg
+  count: 1
 source:
   pdf_index: page 55
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1631

@@ -1,11 +1,40 @@
 catnum: "59.2"
-status: draft-pdf
+status: draft-archive
 sort: 2263
 artist_no: 59
 artist: Frank Gehry
+series: null
 title: Study for New Frank Gehry House
 dates:
+  start: "2004"
+  signature: "2004"
   publication: "2004"
+  notes: null
+gemini:
+  work_number: FG04-1527
+  sequence_number: "2016"
+nga_accession:
+- "2005.97.3"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 27.9 x 35.6 cm (11 x 14 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 200 plus 22 AP, RTP, PP II, 2 GEL, 10 SP, 10 PAP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Dale Dolejsi, Xavier Fumat, Tracee Lee, James Reid
+  edition_printing: Dale Dolejsi, Tracee Lee
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit America Coming Together (ACT) to help Democratic candidates
+  from the federal, state, and local levels during the 2004 campaign.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 76
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2263

@@ -1,11 +1,48 @@
 catnum: "41.182"
-status: draft-pdf
+status: draft-archive
 sort: 1747
 artist_no: 41
 artist: Robert Rauschenberg
+series: Samarkand Stitches
 title: 'Samarkand Stitches #I'
 dates:
+  start: "1988"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: RR88-163
+  sequence_number: "1404"
+nga_accession:
+- "1991.76.9"
+specifications: Unique fabric assemblage with screenprinting
+colors_or_sequence: null
+dimensions: 190.5 x 160.0 cm (75 x 63 in.)
+notes_on_dimensions: Dimensions are approximate.
+weight: null
+support: Ikat silk and domestic fabrics
+edition: 71 plus 2 DP, NGA, RRF, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Sarah Daubney, Kenneth Farley, Diana Kingsley, Larry Mantello, John Peet, James
+    Reid, Claudio Stickar
+  edition_printing: Larry Mantello, James Reid, Darlene Scramuzza, Claudio Stickar, Robin Taylor
+  edition_production: null
+fabrication_notes: Ikat silk fabrics imported from Samarkand were sewn together with domestic fabrics
+  that had been screenprinted with photographic images taken during the artist's travels to the former
+  Soviet Union. The random ink colors and the assortment of Ikat fabrics are the unique elements among
+  the individually assembled textiles. The pieces are backed with assemblages of domestic fabrics. A hanging
+  rod of powder-coated aluminum runs through a fabric band on the top back side allowing each piece to
+  be displayed suspended from the ceiling or against the wall.
+remarks: Fabric assembly was by Willy Bietak Productions. Each piece has an embroidered signature tag
+  sewn to the recto and an embroidered Gemini identification tag sewn on the verso. The cancellation proof
+  is on Rives BFK white paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0064/00641008.jpg
+  count: 1
 source:
   pdf_index: page 59
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1747

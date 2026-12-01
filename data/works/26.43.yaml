@@ -1,11 +1,43 @@
 catnum: "26.43"
-status: draft-pdf
+status: draft-archive
 sort: 602
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Good Time Charley
 dates:
+  start: "1971"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: JJ71-424
+  sequence_number: "349"
+nga_accession:
+- "1990.27.24"
+specifications: 7-color lithograph
+colors_or_sequence: 1. light gray flat (aluminum), 2. medium gray (stone), 3. opaque white (stone), 4.
+  tan flat (aluminum), 5. silver and gold (aluminum - 2 colors printed from one plate), 6. dark gray (stone)
+dimensions: 111.8 x 73.7 cm (44 x 29 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 69 plus 9 AP, TP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb assisted by Ronald Olds and Ronald Adams
+  edition_production: null
+fabrication_notes: null
+remarks: The same stones and plates were used for edition printing JJ71-424A. Among the 12 other proofs
+  are 2 black proofs of each printing element made on Special Arjomari edition paper. These were initialed
+  "JJ."
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0027/00271004.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=602

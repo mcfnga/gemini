@@ -1,11 +1,41 @@
 catnum: "41.209"
-status: draft-pdf
+status: draft-archive
 sort: 1774
 artist_no: 41
 artist: Robert Rauschenberg
+series: Double Feature
 title: Solitaire
 dates:
+  start: "1992"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: RR92-1328
+  sequence_number: "1590"
+nga_accession: []
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum - drawing plates) 1. transparent black , 2. blue
+dimensions: 47.0 x 36.8 cm (18 1/2 x 14 1/2 in.)
+notes_on_dimensions: Size is approximate due to the irregular edges of the paper.
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 60 plus 10 AP, TP, 2 CTP, RTP, PP II, 3 GEL, C, 8 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Reid, Carmen Schilaci, Claudio Stickar, Stephanie Wagner
+  edition_printing: Carmen Schilaci assisted by James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: Color trial proof 1 is on Arches 88 paper and measures 18 1/8 x 14 1/4 in. Color trial proof
+  2 is on Angoumois à la main handmade paper and measures 18 x 14 1/2 in. The cancellation proof is on
+  Arches 88 paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0065/00651016.jpg
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1774

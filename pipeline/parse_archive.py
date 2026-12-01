@@ -9,8 +9,10 @@ Record pages store each field as <tr><td width="110">Label</td><td>Value</td></t
 Labels seen in the archive (2024 capture): Catalogue Number, Artist, Series, Title,
 Start Date, Signature Date, Publication Date, Gemini Work Number, Gemini Publication
 Sequence Number, NGA Accession Number, Specifications, Colors or Sequence,
-Dimensions, Support, Edition, Collaboration and Supervision, Processing and
-Proofing, Edition Printing. Unknown labels are kept, never dropped.
+Dimensions, Notes on Dimensions, Weight, Support, Edition, Collaboration and
+Supervision, Experimentation and Development, Processing and Proofing, Edition
+Printing, Edition Production, Notes on Dates, Fabrication Notes, Remarks.
+Unknown labels are kept, never dropped.
 """
 import argparse
 import json
@@ -30,7 +32,12 @@ KNOWN = {
     "Support": "support", "Edition": "edition",
     "Collaboration and Supervision": "collaboration_supervision",
     "Processing and Proofing": "processing_proofing", "Edition Printing": "edition_printing",
+    "Experimentation and Development": "experimentation_and_development",
+    "Edition Production": "edition_production", "Notes on Dates": "notes_on_dates",
+    "Notes on Dimensions": "notes_on_dimensions", "Weight": "weight",
+    "Fabrication Notes": "fabrication_notes", "Remarks": "remarks",
 }
+GLOSSARY_LINK = re.compile(r"\s*\(\s*glossary of impressions\s*\)\s*$", re.I)
 NAV = {"overview", "search", "guide", "essay", "glossary", "credits", "home", "nga home",
        "back to list", "next item on list", "previous item on list", "top"}
 
@@ -41,7 +48,7 @@ def slug(label):
 
 def clean(text):
     text = re.sub(r"\s+", " ", text).strip()
-    return re.sub(r"\s*\(glossary of impressions\)\s*$", "", text)
+    return GLOSSARY_LINK.sub("", text)
 
 
 def parse_record(html, position):
@@ -84,6 +91,22 @@ def rewrite_link(href):
     return href
 
 
+def tidy_markdown(md):
+    """Replace the old site's image furniture with text; photos become captioned placeholders
+    until their files (cache/archive/static/images) are added with rights clearance."""
+    md = re.sub(r"!\[[^\]]*\]\((?:[^)]*/)?(?:title|titles|record)\.gif\)\s*", "", md)
+    md = re.sub(r"!\[previous\]\((?:[^)]*/)?prev\.gif\)", "← previous", md)
+    md = re.sub(r"!\[next\]\((?:[^)]*/)?next\.gif\)", "next →", md)
+    md = re.sub(r"!\[([^\]]+)\]\((?:[^)]*/)?quote\.gif\)", lambda m: "\n> " + m.group(1).strip() + "\n", md)
+
+    def photo(m):
+        alt = re.sub(r"\s+", " ", m.group(1)).strip()
+        return f'<span class="photo-pending" data-src="{m.group(2)}">Photograph: {alt}</span>'
+    md = re.sub(r"!\[([^\]]*)\]\(((?:[^)]*/)?images/[^)\s]+)\)", photo, md)
+    md = re.sub(r"!\[([^\]]*)\]\(((?!https?:)[^)\s]+\.(?:jpe?g|gif|png))\)", photo, md)
+    return re.sub(r"\n{3,}", "\n\n", md)
+
+
 def parse_static(html, name):
     soup = BeautifulSoup(html, "lxml")
     title = soup.title.get_text(strip=True) if soup.title else name
@@ -110,7 +133,7 @@ def parse_static(html, name):
     md = markdownify(str(body), heading_style="ATX")
     md = re.sub(r"Copyright ©.*National Gallery of Art.*", "", md)
     md = re.sub(r"^[\s|]+$", "", md, flags=re.M)
-    md = re.sub(r"\n{3,}", "\n\n", md).strip()
+    md = tidy_markdown(re.sub(r"\n{3,}", "\n\n", md)).strip()
     front = (f"---\ntitle: {json.dumps(title)}\nsource: https://www.nga.gov/gemini/{name}.htm\n"
              f"status: needs-review\n---\n\n")
     return front + md + "\n"

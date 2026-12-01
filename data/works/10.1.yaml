@@ -1,11 +1,62 @@
 catnum: "10.1"
-status: draft-pdf
+status: draft-archive
 sort: 190
 artist_no: 10
 artist: John Chamberlain
+series: null
 title: Le Molé
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: JC70-2010
+  sequence_number: "278"
+nga_accession:
+- "2001.74.10"
+specifications: Edition sculpture of polyester resin, aluminum, and silicon oxide
+colors_or_sequence: null
+dimensions: 17.8 x 19.1 x 17.8 cm (7 x 7 1/2 x 7 in.)
+notes_on_dimensions: null
+weight: 5 lb.
+support: null
+edition: 56 plus 3 AC, 3 PC
+collaboration:
+  supervision: Kenneth Tyler, Jeffrey Sanders assisted by John Battenburg, James Robie
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: The form was derived from the artist's work, a constricted paper shopping bag dripped
+  with polyester resin. A flexible RTV rubber mold with a fiberglass-reinforced backing was produced in
+  preparing for the casting operation. The casting material was a transparent polyester resin. After each
+  part was removed from the mold, it was hand-sanded. All the castings were then dry-blasted to give an
+  overall finish. Prior to the vacuum coating process, each casting was coated with a special pre-metalizing
+  coating. This resulted in a film on the casting that was receptive and binding to the very thin metalizing
+  coating,which was done in Larry Bell's chamber. Twelve castings were placed in the vacuum chamber each
+  time. When all of the air molecules were removed from the tank, the castings were electrostatically
+  cleaned. At this point, a large electrical current was conducted through different banks of filaments.
+  The tremendous heat vaporized pure aluminum foil attached to the filaments. The aluminum vapor particles
+  were then electrostatically deposited on the castings. The result was an irregular aluminized surface
+  of high reflectivity. Following the aluminizing, a second set of electrodes were energized one at a
+  time. The filaments connected to these electrodes contained crystals of silicon oxide. The silicon oxide
+  vaporized and was deposited over the aluminum-coated casting. The resulting color was created by a difference
+  in the thickness of the silicon oxide coating. Because the irregular configuration of the casting exaggerated
+  the uneven disposition of the silicon oxide, many colors were produced. Each casting received the aluminum
+  and silicon oxide from a different angle and in varying degrees. The artist controlled the aluminum
+  and silicon oxide formations for each casting. This gave each piece a unique finish with regard to color
+  and pattern. In the final process a special protective coating and paste wax was applied to the pieces.
+  This step was essential due to the fact that the metalizing coating, which was only a few molecules
+  thick, was extremely fragile.
+remarks: The mold was destroyed.
+copyright_line: © 2011 John Chamberlain / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive:
+  - d0084/00841006.jpg
+  - d0084/00841007.jpg
+  count: 2
 source:
   pdf_index: page 7
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=190

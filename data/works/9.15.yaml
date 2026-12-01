@@ -1,11 +1,40 @@
 catnum: "9.15"
-status: draft-pdf
+status: draft-archive
 sort: 188
 artist_no: 9
 artist: Vija Celmins
+series: null
 title: Night Sky 2 (Reversed)
 dates:
+  start: "2002"
+  signature: "2203"
   publication: "2003"
+  notes: null
+gemini:
+  work_number: VC02-3336
+  sequence_number: "1933"
+nga_accession: []
+specifications: 3-color photogravure, aquatint, photoetching and drypoint
+colors_or_sequence: (copper) 1. gray (photoetching, aquatint), 2. warm gray (photoetching, aquatint),
+  3. black (photogravure)
+dimensions: 52.7 x 62.2 cm (20 3/4 x 24 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Hahnemühle Copperplate bright white
+edition: 65 plus 10 AP, 2 TP, 4 CTP, RTP, PP II, 2 GEL, 10 SP
+collaboration:
+  supervision: James Reid, Jennifer Turner
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Jennifer Turner
+  edition_printing: Xavier Fumat, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: The printing element has not been cancelled at this time; it is being held open for possible
+  state editions.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 7
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=188

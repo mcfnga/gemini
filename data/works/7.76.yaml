@@ -1,11 +1,49 @@
 catnum: "7.76"
-status: draft-pdf
+status: draft-archive
 sort: 149
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Self-Portrait--Bronze Head (State)
 dates:
+  start: "1990"
+  signature: null
   publication: "1991"
+  notes: Works in this edition were signed as fabricated.
+gemini:
+  work_number: JB90-2166A
+  sequence_number: "1467"
+nga_accession: []
+specifications: Cast bronze with unique hand-painting
+colors_or_sequence: null
+dimensions: 7.6 x 2.5 x 2.5 cm (3 x 1 x 1 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 38 works with unique hand-painting
+collaboration:
+  supervision: James Reid
+  experimentation_development: Art Foundry, Santa Fe, New Mexico, Dwight Hackett
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Art Foundry, Santa Fe, New Mexico, Dwight Hackett
+fabrication_notes: A flexible rubber mold was made from an original wood carving furnished by the artist.
+  Wax copies, identical to the original wood carving, were cast from the rubber mold. Each wax copy was
+  encased with a ceramic material and then removed from this ceramic shell through a steam melting process.
+  The impression cavity left in the ceramic shell after removing the wax became the solid core into which
+  molten bronze was poured. After the metal solidified, the ceramic shell was removed from the casting.
+  The signature was etched as fabricated. The Borofsky number was hand-painted by the artist.
+remarks: The image shown is one of 25 unique works. This work is cast from an original wood carving done
+  by the artist at age eight. Each work is numbered with a hand-painted 7-digit "Borofsky number," conceived
+  by the artist and utilized in many of his Gemini works. The Borofsky numbers 3244248 through 3244285
+  are associated with this edition. 125 castings were made and sandblasted to finish; 87 pieces received
+  a black patina and 38 pieces were hand-painted by the artist. These became the state edition JB90-2166A.
+  The mold was preserved and will be destroyed upon completion of use for JB90-2166.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0007/00071005.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=149

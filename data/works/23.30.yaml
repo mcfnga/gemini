@@ -1,11 +1,40 @@
 catnum: "23.30"
-status: draft-pdf
+status: draft-archive
 sort: 487
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Joe McDonald
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: DH76-767
+  sequence_number: "717"
+nga_accession:
+- "1991.74.63"
+specifications: 2-color lithograph
+colors_or_sequence: 1. black (stone), 2. black (aluminum)
+dimensions: 105.4 x 75.6 cm (41 1/2 x 29 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff
+edition: 99 plus 20 AP, 4 TP, RTP, PPII, 2 SP, 4 GEL
+collaboration:
+  supervision: James Webb
+  experimentation_development: null
+  processing_proofing: James Webb
+  edition_printing: Edward Henderson, Serge Lozingot assisted by Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proof III is on Okawara paper. Trial proof IV is on Arches 88 paper.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0022/00221006.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=487

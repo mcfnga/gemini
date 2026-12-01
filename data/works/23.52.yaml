@@ -1,11 +1,40 @@
 catnum: "23.52"
-status: draft-pdf
+status: draft-archive
 sort: 509
 artist_no: 23
 artist: David Hockney
+series: null
 title: Two Vases of Cut Flowers and a Liriope Plant
 dates:
+  start: "1979"
+  signature: "1980"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: DH79-886
+  sequence_number: "915"
+nga_accession:
+- "1988.74.63"
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum - tusche wash and litho crayon) 1. black, 2. black, 3. black, 4. black
+dimensions: 106.7 x 149.9 cm (42 x 59 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Toyoshi 80
+edition: 98 plus 20 AP, 4 CTP, RTP, PPII, 3 GEL, NGA, WP, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Charles Ritt, Mark Stock, Martin Klein, Anthony Zepeda
+  edition_printing: Serge Lozingot, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0023/00231006.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=509

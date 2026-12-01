@@ -1,11 +1,42 @@
 catnum: "13.20"
-status: draft-pdf
+status: draft-archive
 sort: 232
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: U-Shape
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RD74-5077
+  sequence_number: "543"
+nga_accession:
+- "1985.47.36"
+specifications: 18-color screenprint
+colors_or_sequence: '(screen) 1. ochre, 2. olive brown, 3. red brown, 4. blue violet, 5. blue, 6. green
+  #14, 7. green #15, 8. olive green, 9. orange, 10. magenta, 11. blue green, 12. orange yellow, 13. violet,
+  14. red violet, 15. light brown, 16. brown, 17. light brown, 18. overprint varnish'
+dimensions: 50.5 x 106.7 cm (19 7/8 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 40 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Gary Reams
+  edition_printing: Gary Reams assisted by Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: All screens were made from hand-cut stencils.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0084/00841017.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=232

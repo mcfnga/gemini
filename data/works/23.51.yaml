@@ -1,11 +1,40 @@
 catnum: "23.51"
-status: draft-pdf
+status: draft-archive
 sort: 508
 artist_no: 23
 artist: David Hockney
+series: null
 title: Ann Combing her Hair
 dates:
+  start: "1979"
+  signature: "1979"
   publication: "1979"
+  notes: null
+gemini:
+  work_number: DH79-885
+  sequence_number: "830"
+nga_accession:
+- "1991.74.67"
+specifications: 2-color lithograph printed from aluminum
+colors_or_sequence: (aluminum - litho crayon, tusche) 1. black, 2. transparent black
+dimensions: 59.7 x 80.0 cm (23 1/2 x 31 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: HMP Koller handmade
+edition: 75 plus 15 AP, RTP, PPII, 2 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Anthony Zepeda
+  edition_printing: Charles Ritt, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0023/00231005.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=508

@@ -1,11 +1,40 @@
 catnum: "41.17"
-status: draft-pdf
+status: draft-archive
 sort: 1582
 artist_no: 41
 artist: Robert Rauschenberg
+series: Stoned Moon Series
 title: Trust Zone
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: RR69-272
+  sequence_number: "160"
+nga_accession:
+- "1991.74.241"
+specifications: 3-color lithograph
+colors_or_sequence: 1. yellow ochre (stone), 2. brown (aluminum), 3. powder blue (stone)
+dimensions: 101.6 x 83.8 cm (40 x 33 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives Special
+edition: 65 plus 10 AP, RTP, PP II, 3 GEL, RRF, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Daniel Freeman assisted by Richard Wilke
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0056/00561007.jpg
+  count: 1
 source:
   pdf_index: page 53
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1582

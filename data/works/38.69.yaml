@@ -1,11 +1,42 @@
 catnum: "38.69"
-status: draft-pdf
+status: draft-archive
 sort: 1531
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Perfume Atomizer on a Pillow on a Chair Leg
 dates:
+  start: "1993"
+  signature: "1995"
   publication: "1995"
+  notes: null
+gemini:
+  work_number: CO93-1340
+  sequence_number: "1723"
+nga_accession: []
+specifications: 8-color lithograph with embossing
+colors_or_sequence: 1. brown (aluminum), 2. light brown (aluminum), 3. beige (aluminum), 4. dark beige
+  (aluminum), 5. newsprint gray (aluminum), 6. red (aluminum), 7. light gray (aluminum), 8. dark gray
+  (aluminum), 9. dark gray (aluminum), 10. embossing die
+dimensions: 98.4 x 68.6 cm (38 3/4 x 27 in.)
+notes_on_dimensions: null
+weight: null
+support: Hahnemühle German etching
+edition: 35 plus 8 SP, 2 TP, CTP, RTP, PPII, 2 GEL, C, 2 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, Eric Donato, James Reid, Desiree Scott, Claudio
+    Stickar
+  edition_printing: Kadie Davison, Richard Kaz, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: The trial proofs measure 36 5/16 in. x 24 1/2 in.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0080/00801006.jpg
+  count: 1
 source:
   pdf_index: page 52
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1531

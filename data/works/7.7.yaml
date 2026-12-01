@@ -1,11 +1,44 @@
 catnum: "7.7"
-status: draft-pdf
+status: draft-archive
 sort: 80
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Molecule Men
 dates:
+  start: "1982"
+  signature: null
   publication: "1983"
+  notes: Works in this edition were signed as fabricated.
+gemini:
+  work_number: JB82-2080
+  sequence_number: "1107"
+nga_accession: []
+specifications: Cut-out Lexan edition sculpture
+colors_or_sequence: null
+dimensions: 221.9 x 182.9 x 1.0 cm (87 3/8 x 72 x 3/8 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 15 plus 4 AC, P, SC, 2 GEL, NGA
+collaboration:
+  supervision: Ronald McPherson, Peter Carlson
+  experimentation_development: Ronald McPherson
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Casey Brennan, Peter Carlson, John Carlson, Ronald McPherson
+fabrication_notes: Following a wooden template, the holes were routed out first and their edges polished.
+  The area surrounding the image was then masked off with a rubber blanket; the image area was then sandblasted
+  on one side of the Lexan. The Lexan sheet was then cut to size and the outside perimeter edges were
+  polished.
+remarks: In addition to the signature and edition number, each sculpture was numbered consecutively with
+  a 7-digit "Borofsky number," conceived by the artist and utilized in many of his Gemini works. "Borofsky
+  numbers" 2815337 through 2815359 are associated with this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0003/00031017.jpg
+  count: 1
 source:
   pdf_index: page 3
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=80

@@ -1,11 +1,43 @@
 catnum: "41.104"
-status: draft-pdf
+status: draft-archive
 sort: 1669
 artist_no: 41
 artist: Robert Rauschenberg
+series: Bones and Unions
 title: Junction
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RR75-717
+  sequence_number: "642"
+nga_accession:
+- "1991.74.273"
+specifications: Mud and rope
+colors_or_sequence: null
+dimensions: 190.5 x 177.8 x 8.9 cm (75 x 70 x 3 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 25 plus 9 AP, RTP, PP II, 3 SP, 2 GEL, CI
+collaboration:
+  supervision: Robert Rauschenberg
+  experimentation_development: Robert Rauschenberg
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Robert Rauschenberg
+fabrication_notes: The artist formed two lumps of mud by hand and stretched a rope horizontally from one
+  lump to the other. From this rope, three other looped ropes were strung. The mud is the substance used
+  for the typical construction of a house in India, which is a mixture of mud with strawboard (a lightweight
+  cardboard), coal tar, and chalk. Dyed Indian rope was used.
+remarks: Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0060/00601005.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1669

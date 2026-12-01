@@ -1,11 +1,39 @@
 catnum: "41.242"
-status: draft-pdf
+status: draft-archive
 sort: 1807
 artist_no: 41
 artist: Robert Rauschenberg
+series: Marrakitch
 title: Reunion
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: RR99-5260
+  sequence_number: "1834"
+nga_accession: []
+specifications: 12-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. magenta touch, 3. yellow, 4. cyan, 5. cyan touch, 6. magenta
+  touch, 7. blue black, 8. orange touch, 9. black, 10. orange touch, 11. orange touch, 12. orange touch
+dimensions: 80.0 x 58.4 cm (31 1/2 x 23 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK tan
+edition: 50 plus 8 AP, TP, RTP, PP II, 2 GEL, 8 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Minyoung Park, James Reid
+  edition_printing: Minyoung Park, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Rives BFK paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1807

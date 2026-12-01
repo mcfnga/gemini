@@ -1,11 +1,43 @@
 catnum: "50.5"
-status: draft-pdf
+status: draft-archive
 sort: 2142
 artist_no: 50
 artist: Saul Steinberg
+series: null
 title: Legs
 dates:
+  start: "1983"
+  signature: "1992"
   publication: "1992"
+  notes: null
+gemini:
+  work_number: ST83-3106
+  sequence_number: "1563"
+nga_accession:
+- "2006.120.8"
+specifications: 6-color etching
+colors_or_sequence: 1. peach tone (magnesium - photoengraving), 2. blue (magnesium - photoengraving),
+  3. green (magnesium - photoengraving), 4. umber (magnesium - photoengraving), 5. gray (magnesium - photoengraving),
+  6. black (copper - hard ground etching)
+dimensions: 54.0 x 65.4 cm (21 1/4 x 25 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 50 plus 8 AP, RTP, PP II, 3 GEL, SP
+collaboration:
+  supervision: Kenneth Farley, Doris Simmelink
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Doris Simmelink
+  edition_printing: Kenneth Farley assisted by Doris Simmelink
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 The Saul Steinberg Foundation / Artists Rights Society (ARS), New York; © Gemini
+  G.E.L. and the Artist
+images:
+  archive:
+  - d0073/00731009.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2142

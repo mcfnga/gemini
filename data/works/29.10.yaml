@@ -1,11 +1,50 @@
 catnum: "29.10"
-status: draft-pdf
+status: draft-archive
 sort: 966
 artist_no: 29
 artist: Edward Kienholz and Nancy Reddin Kienholz
+series: null
 title: The Jerry Can Standard
 dates:
+  start: "1978"
+  signature: "1979"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: EdK79-2050
+  sequence_number: "895"
+nga_accession:
+- "1981.5.278"
+specifications: Edition sculpture with a metal gasoline can, epoxy resin, electrical components, metal
+  and a formica stand, a Fresnel lens system, a cassette player, specially produced cassette tapes, automotive
+  paint, and a doily
+colors_or_sequence: null
+dimensions: 171.4 x 45.7 x 30.5 cm (67 1/2 x 18 x 12 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 26 plus 6 AC, 2 SP, 2 GEL
+collaboration:
+  supervision: Jeffrey Sanders
+  experimentation_development: Jeffrey Sanders
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Ole Georg, Steve Katz, Linda Mack, Wayne Nielsen, Jeffrey Sanders
+fabrication_notes: The materials include a military gasoline can, television knobs, epoxy resin, electrical
+  components, metal, and a Formica stand. Patterns and molds were made that duplicated the bezel shape
+  and channel selector knob used on the maquette. For the edition, these parts were cast in epoxy resin.
+  The bezel, lens and knobs were attached to the gasoline can. The can was then masked and painted to
+  match a color sample provided by the artist. The stands were fabricated and the doilies attached. The
+  components of the sculpture were assembled. The artist then applied black paint to certain areas and
+  individually brushed and dripped each piece with polyester resin. A printed and engraved brass tag was
+  signed by the artist and attached to the back of each sculpture prior to the artists' hand-applying
+  epoxy resin.
+remarks: Cancellation is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0039/00391007.jpg
+  count: 1
 source:
   pdf_index: page 33
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=966

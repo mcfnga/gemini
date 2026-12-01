@@ -1,11 +1,44 @@
 catnum: "7.15"
-status: draft-pdf
+status: draft-archive
 sort: 88
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Stick Man
 dates:
+  start: "1983"
+  signature: "1983"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: JB83-1074
+  sequence_number: "1105"
+nga_accession:
+- "1988.74.1"
+specifications: 4-color lithograph
+colors_or_sequence: 1. orange red (aluminum - photo transfer from crayon drawing on mylar), 2. purple
+  black (aluminum - liquid tusche), 3. black (aluminum - lithographic crayon, transfer drawing), 4. pink
+  (aluminum - photo transfer from crayon drawing on Mylar)
+dimensions: 133.3 x 95.9 cm (52 1/2 x 37 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 27 plus 8 AP, TP, 3 CTP, RTP, PPII, SP, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Alan Holoubek, Chris Sukimoto, Anthony Zepeda
+  edition_printing: James Reid, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: The color trial proof and special proof vary in size. In addition to the signature and edition
+  number, each print was numbered with a 7-digit "Borofsky number," conceived by the artist and utilized
+  in many of his Gemini works. "Borofsky number" 2803980 is associated with this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0004/00041004.jpg
+  count: 1
 source:
   pdf_index: page 3
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=88

@@ -1,11 +1,44 @@
 catnum: "38.21"
-status: draft-pdf
+status: draft-archive
 sort: 1483
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: A History of the Double-Nose/Purse/Punching Bag/Ashtray Multiple
 dates:
+  start: "1968"
+  signature: "1969"
   publication: "1970"
+  notes: The date is stamped 1969.
+gemini:
+  work_number: CO70-2003A
+  sequence_number: "258"
+nga_accession: []
+specifications: Leather-covered book
+colors_or_sequence: null
+dimensions: 11.4 x 8.3 cm (4 1/2 x 3 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Byron Thinpaque
+edition: 200 plus 25 AP, RTP, 3 GEL
+collaboration:
+  supervision: Jeffrey Sanders, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: Letterpress by Vernon Simpson. Leather cover by Jack Gray.
+  edition_production: null
+fabrication_notes: The deerskin leather-covered paper book was handmade and the title was blind-embossed.
+  Text pages were hand-set and hand-printed by letterpress.
+remarks: 1/200A to 75/200A included in the multiple. The first 75 were included with the sculpture CO70-2003
+  and the remaining 125 planned as a separate publication. Copies 1/200 to 75/200 are marked A and copies
+  76/200 to 200/200 are marked B on the colophon page of the notebook. The B section of the edition is
+  reserved for future publication.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0051/00511019.jpg
+  - d0051/00511020.jpg
+  count: 2
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1483

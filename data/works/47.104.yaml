@@ -1,11 +1,40 @@
 catnum: "47.104"
-status: draft-pdf
+status: draft-archive
 sort: 2022
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Bo Diddley
 dates:
+  start: "1998"
+  signature: "1999"
   publication: "1999"
+  notes: 31/32 through 32/32, AP1/8 through AP8/8, RTP, PPII, 2 GEL, and SP1/9 through SP9/9 were signed
+    in 2000.
+gemini:
+  work_number: RS98-3275
+  sequence_number: "1783"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 flat (sprayed over entire surface)
+dimensions: 121.9 x 120.7 cm (48 x 47 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin white 850 gram
+edition: 32 plus 8 AP, RTP, PP II, 2 GEL, 9 SP
+collaboration:
+  supervision: Matthew Jackson, James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Matthew Jackson, Maureen M. Staley
+  edition_printing: James Reid, Maureen M. Staley
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 68
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2022

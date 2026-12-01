@@ -1,11 +1,46 @@
 catnum: "26.54"
-status: draft-pdf
+status: draft-archive
 sort: 613
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Evian
 dates:
+  start: "1971"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: JJ71-430
+  sequence_number: "346"
+nga_accession:
+- "1981.5.36"
+specifications: 8-color lithograph
+colors_or_sequence: 1. light gray flat (aluminum), 2. medium gray (stone), 3. tan flat (aluminum), 4.
+  transparent red flat and transparent blue flat (aluminum - 2 colors printed from one plate), 5. transparent
+  yellow flat and white to black blend (aluminum - 2 colors printed from one plate)
+dimensions: 111.8 x 73.7 cm (44 x 29 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 64 plus 9 AP, TP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ronald Olds assisted by Ronald Adams, Charles DeLong, Richard Ewen, James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: The same stones and plates were also used for the edition printing of JJ71-430A. 16 other proofs
+  include black impressions of each printing element pulled on on Special Arjomari paper and initialled
+  "JJ." This print was titled "Evion" on the original Gemini documentation sheet and in various other
+  references. However, Johns' catalogue raisonne of prints recognizes this work as "Evian" and the artist's
+  studio confirms that the spelling follows that of the brand of bottled water.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0027/00271015.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=613

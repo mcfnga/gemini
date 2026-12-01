@@ -1,11 +1,41 @@
 catnum: "23.41"
-status: draft-pdf
+status: draft-archive
 sort: 498
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Henry Reading Newspaper
 dates:
+  start: "1976"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: DH76-807
+  sequence_number: "767"
+nga_accession:
+- "1991.74.65"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - litho crayon)
+dimensions: 62.1 x 46.0 cm (24 7/16 x 18 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Laurence Barker handmade white
+edition: 71 plus 14 AP, 4 TP, RTP, PPII, 2 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Serge Lozingot, Mark Stock, Anthony Zepeda
+  edition_printing: Mark Stock
+  edition_production: null
+fabrication_notes: null
+remarks: 'Trial proof I is on Kurotani #5 paper. Trial proof II is on Rives Lightweight paper. Trial proof
+  III is on Rives newsprint gray paper. Trial proof IV is on John Koller handmade paper.'
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0022/00221015.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=498

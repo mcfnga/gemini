@@ -1,11 +1,41 @@
 catnum: "23.45"
-status: draft-pdf
+status: draft-archive
 sort: 502
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Gregory with Gym Socks
 dates:
+  start: "1976"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: DH76-812
+  sequence_number: "771"
+nga_accession:
+- "1990.27.20"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - litho crayon)
+dimensions: 70.5 x 47.6 cm (27 3/4 x 18 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: 'Japanese Kurotani #5'
+edition: 14 plus 6 AP, 2 TP, RTP, PPII, 2 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: James Webb
+  edition_printing: Anthony Zepeda assisted by Edward Henderson
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proof I is on Rives Lightweight paper. Trial proof II is on Rives newsprint gray paper.
+  The cancellation proof is on Rives Roll paper.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0022/00221019.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=502

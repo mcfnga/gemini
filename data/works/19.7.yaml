@@ -1,11 +1,42 @@
 catnum: "19.7"
-status: draft-pdf
+status: draft-archive
 sort: 375
 artist_no: 19
 artist: Joe Goode
+series: Tissue Tear Series
 title: Untitled
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: JG75-741
+  sequence_number: "658"
+nga_accession:
+- "1985.47.53"
+specifications: 2-layer, 3-color lithograph
+colors_or_sequence: (aluminum) 1. transparent blue, 2. pink, 3. 3-color blend of grays
+dimensions: 50.2 x 65.4 cm (19 3/4 x 25 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Troya 6 1/2 and Rives
+edition: 37 plus 10 AP, 6 CTP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Daniel Freeman
+  experimentation_development: null
+  processing_proofing: James Webb, Barbara Thomason, mounting by Patti Dunham
+  edition_printing: Barbara Thomason assisted by James Webb
+  edition_production: null
+fabrication_notes: Plate 1 was printed on the tissue layer. Plate 2 and Plate 3 were printed on the Rives
+  paper. The tissue layer was wrapped and mounted over a Rives paper layer and mounted on a backing of
+  Rives paper. The tissue was then cut by the artist.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0016/00161008.jpg
+  count: 1
 source:
   pdf_index: page 13
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=375

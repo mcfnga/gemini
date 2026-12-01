@@ -1,11 +1,49 @@
 catnum: "41.76"
-status: draft-pdf
+status: draft-archive
 sort: 1641
 artist_no: 41
 artist: Robert Rauschenberg
+series: Pages and Fuses
 title: Page 1
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RR73-632
+  sequence_number: "514"
+nga_accession:
+- "1991.74.264"
+specifications: Handmade paper
+colors_or_sequence: null
+dimensions: 58.4 x 71.1 cm (23 x 28 in.)
+notes_on_dimensions: Average size is listed above. Individual sizes vary among the pieces.
+weight: null
+support: Handmade paper
+edition: 27 unique works plus 7 AP, RTP, 2 GEL, SP
+collaboration:
+  supervision: Vera Freeman, Marius Peraudeau, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: The series Pages and Fuses was created at the Moulin a Papier Richard de Bas in Ambert,
+  France where paper has been made since the 14th century. This edition, Page 1, contains natural-fiber
+  handmade paper and whole natural fiber rags. For each piece, the artist laminated a rag into wet paper
+  pulp as he poured the pulp onto a wire mesh. No mold was used. The pulp was poured freehand, which resulted
+  in each piece within the edition being unique in size, shape, and rag used. After formation, the pieces
+  were pressed and left to dry naturally. Since the entire edition was completed by the artist without
+  a mold, no cancellation exists.
+remarks: It was the artist's intention that Pages and Fuses be presented in a manner that would allow
+  them to be viewed from both sides as well as be easily removed and held. Since the entire edition was
+  completed by the artist without a mold, no cancellation exists. The artist's signature was embossed
+  and the chop, print, and identification numbers were placed on the reverse.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0058/00581017.jpg
+  count: 1
 source:
   pdf_index: page 55
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1641

@@ -1,11 +1,45 @@
 catnum: "51.92"
-status: draft-pdf
+status: draft-archive
 sort: 2242
 artist_no: 51
 artist: Frank Stella
+series: null
 title: Furg (State I)
 dates:
+  start: "1974"
+  signature: "1975"
   publication: "1992"
+  notes: null
+gemini:
+  work_number: FS74-5122A
+  sequence_number: "1560"
+nga_accession: []
+specifications: 11-color offset lithograph and screenprint with varnish overprint
+colors_or_sequence: 1. gray (aluminum - photo offset), 2. black (aluminum - photo offset), 3. red (aluminum
+  - photo offset), 4. blue (aluminum - photo offset), 5. yellow (aluminum - photo offset), 6. transparent
+  yellow (photo screen - hand-drawn positive), 7. transparent red (photo screen - hand-drawn positive),
+  8. transparent green (photo screen - hand-drawn positive), 9. transparent blue (photo screen - hand-drawn
+  positive), 10. transparent orange (photo screen - hand-drawn positive), 11. transparent purple (photo
+  screen - hand-drawn positive), 12. enamel overprint varnish (hand-cut stencil)
+dimensions: 43.2 x 55.9 cm (17 x 22 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 300 gram
+edition: 18 plus 2 CTP
+collaboration:
+  supervision: Ronald McPherson, Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Offset lithography by Ronald McPherson. Screenprinting by Robert Knisel.
+  edition_printing: Offset lithography by Graphic Press. Screenprinting by Robert Knisel.
+  edition_production: null
+fabrication_notes: The photo offset was printed using Sinclair and Valentine inks.
+remarks: No cancellation proof was pulled. The screen was reserved for further experimentation.
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0091/00911003.jpg
+  count: 1
 source:
   pdf_index: page 75
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2242

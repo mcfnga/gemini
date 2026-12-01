@@ -1,11 +1,44 @@
 catnum: "43.4"
-status: draft-pdf
+status: draft-archive
 sort: 1838
 artist_no: 43
 artist: James Rosenquist
+series: null
 title: When a Leak...
 dates:
+  start: "1980"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: JR80-969
+  sequence_number: "979"
+nga_accession:
+- "1989.55.51"
+specifications: 11-color lithograph
+colors_or_sequence: (aluminum) 1. peach (plate A), 2. blue (plate B - sprayed liquid tusche), 3. black
+  (plate C - litho crayon), 4. green (plate C - sprayed liquid tusche), 5. yellow (plate D - sprayed liquid
+  tusche), 6. orange (plate E - sprayed liquid tusche), 7. orange (plate F - sprayed liquid tusche), 8.
+  green (plate G - sprayed liquid tusche), 9. peach (plate H), 10. white (plate H), 11. dark gray (plate
+  - sprayed liquid tusche)
+dimensions: 109.9 x 137.2 cm (43 1/4 x 54 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 58 plus 11 AP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, James Reid
+  edition_printing: Serge Lozingot, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © James Rosenquist and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0066/00661004.jpg
+  count: 1
 source:
   pdf_index: page 62
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1838

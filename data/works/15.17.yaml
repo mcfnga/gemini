@@ -1,11 +1,44 @@
 catnum: "15.17"
-status: draft-pdf
+status: draft-archive
 sort: 286
 artist_no: 15
 artist: Richard Diebenkorn
+series: null
 title: 'Untitled #6'
 dates:
+  start: "1992"
+  signature: null
   publication: "1993"
+  notes: Estate stamped 1993
+gemini:
+  work_number: RiDi92-1333A
+  sequence_number: "1595"
+nga_accession: []
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. black, 2. medium black, 3. transparent gray
+dimensions: 28.6 x 38.7 cm (11 1/4 x 15 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Hahnemühle German etching
+edition: 65 plus 8 AP, OKP, RTP, PPII, 3 GEL, 2 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Carmen Schilaci, Claudio Stickar
+  edition_printing: Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: 'The cancellation proof was printed on Arches 88 paper. On December 14, 1992, the artist signed
+  both the TP and the RTP as "OK to Print." The edition was printed but remained unsigned at his death
+  on March 30, 1993. On September 13, 1993, all unsigned prints were screenprinted with the estate stamp
+  approved by Phyllis Diebenkorn, the artist''s widow, and subsequently numbered by the Gemini curator.
+  Edition numbers 1-30, AP1 through AP8, and SP1 are portfolios which consist of Untitled #1 through Untitled
+  #8.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0011/00111018.jpg
+  count: 1
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=286

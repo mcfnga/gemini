@@ -1,11 +1,39 @@
 catnum: "44.32"
-status: draft-pdf
+status: draft-archive
 sort: 1883
 artist_no: 44
 artist: Susan Rothenberg
+series: null
 title: Spinning (State)
 dates:
+  start: "1986"
+  signature: "2005"
   publication: "2005"
+  notes: null
+gemini:
+  work_number: SR86-1127A
+  sequence_number: "2061"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone)
+dimensions: 55.9 x 44.5 cm (22 x 17 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 24 plus 8 AP, TP, RTP, PP II, 2 GEL, SP, CTP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Beaumont Buck, Richard Kaz, James Reid
+  edition_printing: Beaumont Buck, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Susan Rothenberg / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 63
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1883

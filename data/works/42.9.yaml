@@ -1,11 +1,41 @@
 catnum: "42.9"
-status: draft-pdf
+status: draft-archive
 sort: 1833
 artist_no: 42
 artist: Dorothea Rockburne
+series: null
 title: Singularity
 dates:
+  start: "1998"
+  signature: "1999"
   publication: "1999"
+  notes: null
+gemini:
+  work_number: DR98-1412
+  sequence_number: "1774"
+nga_accession: []
+specifications: 12-color lithograph and screenprint
+colors_or_sequence: 1. light green (aluminum), 2. red (aluminum), 3. yellow (aluminum), 4. orange red
+  (aluminum), 5. orange (aluminum), 6. blue (aluminum), 7. purple (aluminum), 8. purple (aluminum), 9.
+  blue (aluminum), 10. thalo blue (aluminum), 11. yellow (screen), 12. green yellow (screen)
+dimensions: 104.1 x 81.3 cm (41 x 32 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 41 plus 10 AP, TP, RTP, PP II, 2 GEL, 6 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Richard Kaz, Maureen M. Staley, Aaron Turner, Jennifer Turner
+  edition_printing: Xavier Fumat, Richard Kaz, Maureen M. Staley, Aaron Turner, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Dorothea Rockburne / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 62
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1833

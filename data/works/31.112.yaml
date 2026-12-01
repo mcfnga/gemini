@@ -1,11 +1,40 @@
 catnum: "31.112"
-status: draft-pdf
+status: draft-archive
 sort: 1085
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Water Lily
 dates:
+  start: "1992"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: RL93-5200
+  sequence_number: "1582"
+nga_accession:
+- "2003.146.10"
+specifications: 5-color screenprint
+colors_or_sequence: (screen) 1. yellow, 2. green, 3. blue, 4. red, 5. black
+dimensions: 47.0 x 58.4 cm (18 1/2 x 23 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Royal white
+edition: 130 plus 28 AP, RTP, PP III, 3 GEL, 20 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Carmen Schilaci
+  edition_printing: Aiko Baden, Stanley Baden
+  edition_production: null
+fabrication_notes: null
+remarks: This work was created in support of the campaign of Los Angeles City Councilman Joel Wachs.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0045/00451001.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1085

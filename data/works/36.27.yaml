@@ -1,11 +1,42 @@
 catnum: "36.27"
-status: draft-pdf
+status: draft-archive
 sort: 1408
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: Untitled
 dates:
+  start: "1983"
+  signature: "1983"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: BN83-2122
+  sequence_number: "1259"
+nga_accession: []
+specifications: Cast iron sculpture with grit blast finish
+colors_or_sequence: null
+dimensions: 6.3 x 61.0 x 61.0 cm (2 1/2 x 24 x 24 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 25 plus 8 AC, RTP, PP II, GEL, SC
+collaboration:
+  supervision: Stanley Grinstein, William Padien
+  experimentation_development: Stanley Grinstein, William Padien
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Globe Iron Foundry
+fabrication_notes: The artist made a wooden model, which was then cast in plaster. The plaster mold was
+  used to cast the ring in iron.
+remarks: The special copy is the National Gallery of Art proof. Cancellation is not applicable. The mold
+  was destroyed at the completion of the edition.
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0089/00891019.jpg
+  count: 1
 source:
   pdf_index: page 47
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1408

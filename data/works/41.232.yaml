@@ -1,11 +1,40 @@
 catnum: "41.232"
-status: draft-pdf
+status: draft-archive
 sort: 1797
 artist_no: 41
 artist: Robert Rauschenberg
+series: L.A. Uncovered
 title: 'L.A. Uncovered # 12'
 dates:
+  start: "1998"
+  signature: "1998"
   publication: "1998"
+  notes: null
+gemini:
+  work_number: RR98-5255
+  sequence_number: "1738"
+nga_accession: []
+specifications: 16-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. gray, 5. black, 6. brown, 7. gray/green,
+  8. muddy cyan, 9. orange, 10. warm yellow, 11. warm black, 12. yellow, 13. muddy purple, 14. rose brown,
+  15. cool black, 16. translucent peach
+dimensions: 104.1 x 77.5 cm (41 x 30 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: John Koller HMP gray
+edition: 64 plus 12 AP, TP, RTP, PP II, PP III, 3 GEL, 12 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Matthew Jackson, Richard Kaz, James Reid, Aaron Turner
+  edition_printing: Matthew Jackson, Richard Kaz
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1797

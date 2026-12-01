@@ -1,11 +1,42 @@
 catnum: "55.5"
-status: draft-pdf
+status: draft-archive
 sort: 2252
 artist_no: 55
 artist: Allen Ginsberg
+series: null
 title: The Ballad of The Skeletons
 dates:
+  start: "1996"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: AG96-5241
+  sequence_number: "1701"
+nga_accession:
+- "2000.177.22"
+specifications: 4-color screenprint
+colors_or_sequence: (screen) 1. gray, 2. black, 3. blue, 4. red
+dimensions: 75.9 x 90.2 cm (29 7/8 x 35 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 100 plus 30 AP, RTP, PPII, 3 GEL, 10 CP, 25 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Kadie Davison, Richard Kaz, Patricia Mitchell, James Reid
+  edition_printing: Richard Kaz, James Reid
+  edition_production: null
+fabrication_notes: '9 artists collaborated with Allen Ginsberg on this print: George Condo, Raymond Foye,
+  John Giorno, David Hockney, Edward Ruscha, Julian Schnabel, Steven Taylor, Wim Wenders, and Hiro Yamagata.'
+remarks: Allen Ginsberg died on April 5, 1997, which was prior to the completion of the documentation
+  sheet. 10 CP are the collaboration proofs.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0078/00781009.jpg
+  count: 1
 source:
   pdf_index: page 76
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2252

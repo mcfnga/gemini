@@ -1,11 +1,44 @@
 catnum: "7.58"
-status: draft-pdf
+status: draft-archive
 sort: 131
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: I Dreamed I Was Taller Than Picasso
 dates:
+  start: "1989"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB89-1199
+  sequence_number: "1474"
+nga_accession:
+- "2000.177.16"
+specifications: 5-color lithograph and screenprint
+colors_or_sequence: 1. white (screen), 2. gray (aluminum), 3. black (screen - black on white), 4. black
+  (screen - border), 5. black (screen - characters)
+dimensions: 137.2 x 88.9 cm (54 x 35 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff
+edition: 35 plus 10 AP, RTP, PPII, 3 GEL, 6 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, James Reid, Mark Schultz, Claudio Stickar
+  edition_printing: Stanley Baden, James Baughman, Kenneth Farley, Kyle Militzer, James Reid, Carmen Schilaci,
+    Mark Schultz
+  edition_production: null
+fabrication_notes: null
+remarks: Each print was numbered with a 7-digit "Borofsky number," conceived by the artist and utilized
+  in many of his Gemini works. Borofsky number 2175191 is associated with this entire edition. This work
+  has the same cancellation proof as JB89-1199.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0006/00061008.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=131

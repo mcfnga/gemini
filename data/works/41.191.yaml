@@ -1,11 +1,41 @@
 catnum: "41.191"
-status: draft-pdf
+status: draft-archive
 sort: 1756
 artist_no: 41
 artist: Robert Rauschenberg
+series: null
 title: People for the American Way Print
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RR90-1229
+  sequence_number: "1525"
+nga_accession: []
+specifications: 8-color lithograph and screenprint
+colors_or_sequence: 1. red (aluminum - key wash), 2. red (aluminum), 3. blue (aluminum - key wash), 4.
+  blue (aluminum), 5. white (screen), 6. green (screen), 7. black (screen), 8. blue (screen)
+dimensions: 121.9 x 90.8 cm (48 x 35 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 75 plus 25 AP, RTP, PP II, 3 GEL, C, 13 SP
+collaboration:
+  supervision: Stanley Baden, James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden , Michael Cascadden, Kyle Militzer, James Reid, Carmen Schilaci
+  edition_printing: Aiko Baden, Stanley Baden, James Baughman, Michael Cascadden, David Johnson, Kyle
+    Militzer, Carlos Moreno, James Reid, Carmen Schilaci, Cecil Schmidt
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0091/00911016.jpg
+  count: 1
 source:
   pdf_index: page 59
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1756

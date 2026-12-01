@@ -1,11 +1,42 @@
 catnum: "36.18"
-status: draft-pdf
+status: draft-archive
 sort: 1399
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: False Passage
 dates:
+  start: "1977"
+  signature: "1977"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: BN77-3002
+  sequence_number: "939"
+nga_accession:
+- "1991.74.172"
+specifications: 1-color drypoint
+colors_or_sequence: 1. black (copper - plate marked with etching needle, diamond point, and roto tool)
+dimensions: 65.4 x 87.6 cm (25 3/4 x 34 1/2 in.)
+notes_on_dimensions: The size listed above is approximate and varies in relation to the stretch of the
+  paper during printing.
+weight: null
+support: La Paloma handmade
+edition: 20 plus 5 AP, RTP, PP II, 3 GEL
+collaboration:
+  supervision: Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Anthony Zepeda
+  edition_printing: Edward Henderson
+  edition_production: null
+fabrication_notes: null
+remarks: No cancellation proof exists. The plate was destroyed prior to cancellation.
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0048/00481009.jpg
+  count: 1
 source:
   pdf_index: page 47
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1399

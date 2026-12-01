@@ -1,11 +1,42 @@
 catnum: "41.216"
-status: draft-pdf
+status: draft-archive
 sort: 1781
 artist_no: 41
 artist: Robert Rauschenberg
+series: Speculations
 title: Daydream (Speculations)
 dates:
+  start: "1994"
+  signature: "1997"
   publication: "1997"
+  notes: null
+gemini:
+  work_number: RR94-5213
+  sequence_number: "1713"
+nga_accession: []
+specifications: 18-color screenprint
+colors_or_sequence: (screen) 1. magenta (porch), 2. yellow (porch), 3. cyan (porch), 4. black (porch),
+  5. gray (spot color), 6. magenta (scales), 7. yellow (scales), 8. cyan (scales), 9. black (scales),
+  10. gray (spot color), 11. magenta (plastic), 12. yellow (plastic), 13. cyan (plastic), 14. black (plastic),
+  15. gray (spot color), 16. magenta (wash), 17. yellow (wash), 18. gray (wash)
+dimensions: 177.8 x 109.2 cm (70 x 43 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor 640 gram
+edition: 37 plus 10 AP, RTP, PPII, 2 GEL, C, CI, 8 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Kadie Davison, Richard Kaz
+  edition_printing: Kadie Davison, Richard Kaz
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0080/00801014.jpg
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1781

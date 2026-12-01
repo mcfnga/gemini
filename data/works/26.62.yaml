@@ -1,11 +1,45 @@
 catnum: "26.62"
-status: draft-pdf
+status: draft-archive
 sort: 624
 artist_no: 26
 artist: Jasper Johns
+series: Casts from Untitled
 title: HandFootSockFloor
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: JJ73-626
+  sequence_number: "501"
+nga_accession:
+- "1981.5.192"
+specifications: 3-color lithograph
+colors_or_sequence: 1. purple (stone), 2. transparent purple (aluminum), 3. white (aluminum)
+dimensions: 78.1 x 57.8 cm (30 3/4 x 22 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Richard de Bas Narcisse
+edition: 48 plus 10 AP, 2 TP, RTP, PPII, 3 GEL, 8 OP, C
+collaboration:
+  supervision: Ronald McPherson, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Charles Ritt, Kenneth Tyler
+  edition_printing: Serge Lozingot assisted by Edward Henderson
+  edition_production: null
+fabrication_notes: null
+remarks: The same stone and plates were used for printing edition JJ73-626A, a state edition of 13, which
+  was printed before the cancellation proof was pulled. 2 trial proofs are of the first element printed
+  with uncorrected margin on Angoumois a la Main handmade paper. 8 other proofs were pulled. 2 of the
+  uncorrected stone in black were printed on Angoumois a la Main handmade paper. The other 6 are two sets
+  of elements in black showing each element printed singly in black. These were printed on 320 gram Arches
+  paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0028/00281005.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=624

@@ -1,11 +1,39 @@
 catnum: "38.71"
-status: draft-pdf
+status: draft-archive
 sort: 1533
 artist_no: 38
 artist: Claes Oldenburg
-title: Soft Light Bulb -Night
+series: null
+title: Soft Light Bulb-Night
 dates:
+  start: "1992"
+  signature: null
   publication: "1994"
+  notes: Although the RTP was signed in 1994, the edition was signed in 1997.
+gemini:
+  work_number: CO92-1341B
+  sequence_number: "1725"
+nga_accession: []
+specifications: 1-color lithograph with chine collé
+colors_or_sequence: 1. black (aluminum)
+dimensions: 80.6 x 61.0 cm (31 3/4 x 24 in.)
+notes_on_dimensions: null
+weight: null
+support: Dieu Donné handmade gray
+edition: 35 plus 8 AP, RTP, PPII, 2 GEL, C, 4 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Eric Donato, James Reid, Claudio Stickar
+  edition_printing: Kadie Davison, Paul Gellman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0080/00801008.jpg
+  count: 1
 source:
   pdf_index: page 52
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1533

@@ -1,11 +1,40 @@
 catnum: "23.17"
-status: draft-pdf
+status: draft-archive
 sort: 474
 artist_no: 23
 artist: David Hockney
+series: null
 title: Henry
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: DH73-509
+  sequence_number: "450"
+nga_accession:
+- "1990.27.23"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone)
+dimensions: 40.6 x 30.5 cm (16 x 12 in.)
+notes_on_dimensions: null
+weight: null
+support: Jeff Goodman handmade buff
+edition: 50 plus 6 AP, 6 TP, RTP, PPII, 3 GEL, 3 SP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: George Page
+  edition_production: null
+fabrication_notes: null
+remarks: The trial proof is on Washi paper. Special proofs are on Arjomari paper.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0021/00211013.jpg
+  count: 1
 source:
   pdf_index: page 16
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=474

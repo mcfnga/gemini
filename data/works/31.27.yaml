@@ -1,11 +1,40 @@
 catnum: "31.27"
-status: draft-pdf
+status: draft-archive
 sort: 1000
 artist_no: 31
 artist: Roy Lichtenstein
+series: Modern Head Series
 title: 'Modern Head #5'
 dates:
+  start: "1969"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: RL70-244
+  sequence_number: "246"
+nga_accession:
+- "1981.83.12"
+specifications: Embossed graphite composition with die-cut paper overlay
+colors_or_sequence: 1. embossed graphite composition (zinc) 2. die-cut paper overlay
+dimensions: 71.1 x 49.5 cm (28 x 19 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Strathmore
+edition: 100 plus 7 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: George Page
+  edition_production: null
+fabrication_notes: null
+remarks: The work is encased in a white lacquered metal frame backed with a wood stretcher frame.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0040/00401020.jpg
+  count: 1
 source:
   pdf_index: page 34
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1000

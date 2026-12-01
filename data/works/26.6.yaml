@@ -1,11 +1,42 @@
 catnum: "26.6"
-status: draft-pdf
+status: draft-archive
 sort: 565
 artist_no: 26
 artist: Jasper Johns
+series: Black Numeral Series
 title: Figure 5
 dates:
+  start: "1968"
+  signature: "1968"
   publication: "1968"
+  notes: null
+gemini:
+  work_number: JJ68-195
+  sequence_number: "92"
+nga_accession:
+- "1976.56.83"
+- "1991.74.80"
+specifications: 2 color lithograph
+colors_or_sequence: 1. black (stone), 2. transparent gray flat (aluminum)
+dimensions: 94.0 x 76.2 cm (37 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Zerkall Copperplate deluxe
+edition: 70 plus 10 AP, 3 TP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: James Webb assisted by Richard Wilke
+  edition_production: null
+fabrication_notes: null
+remarks: The plate and stone were used in the second edition printing of JJ68-204, which was in color.
+  The cancellation proof was pulled with JJ68-204.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0092/00921007.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=565

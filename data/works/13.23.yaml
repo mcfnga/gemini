@@ -1,11 +1,41 @@
 catnum: "13.23"
-status: draft-pdf
+status: draft-archive
 sort: 235
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Rotation
 dates:
+  start: "1980"
+  signature: "1980"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: RD80-3016
+  sequence_number: "897"
+nga_accession:
+- "1981.5.6"
+specifications: 6-color etching, aquatint, and engraving
+colors_or_sequence: (copper ) 1. (aquatint), 2. red (aquatint), 3. green gray (aquatint), 4. dark gray
+  (etching, engraving), 5. yellow (etching, aquatint), 6. light gray (aquatint)
+dimensions: 75.6 x 45.7 cm (29 3/4 x 18 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 28 plus 8 AP, TP, RTP, PPII, 3 GEL, NGA
+collaboration:
+  supervision: Robert Aull, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Robert Aull, Sharon Cox, Jacob Samuel
+  edition_printing: Robert Aull, Sharon Cox, Jacob Samuel
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has been pulled but not yet signed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0009/00091009.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=235

@@ -1,11 +1,51 @@
 catnum: "31.89"
-status: draft-pdf
+status: draft-archive
 sort: 1062
 artist_no: 31
 artist: Roy Lichtenstein
+series: Landscapes
 title: The River
 dates:
+  start: "1985"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RL85-1120
+  sequence_number: "1256"
+nga_accession:
+- "1989.55.48"
+specifications: 41-color lithograph, woodblock, and screenprint
+colors_or_sequence: 1. sand/green (aluminum), 2. transparent blue/gray (aluminum), 3. dark blue (aluminum),
+  4. orange/light blue/light green (aluminum), 5. light red/red/green/blue (woodblock), 6. blue/red/light
+  green/blue (woodblock), 7. black (woodblock - key block), 8. transparent salmon (screen), 9. salmon
+  (screen), 10. red (screen), 11. red (screen), 12. yellow (screen), 13. yellow (screen), 14. yellow (screen),
+  15. yellow (screen), 16. light sienna (screen), 17. transparent silver (screen), 18. bright silver (screen),
+  19. transparent silver (screen), 20. bright silver (screen), 21. transparent green (screen), 22. green
+  (screen), 23. transparent black (screen), 26. black (screen), 27. transparent green (screen), 28. green
+  (screen), 29. transparent light blue (screen), 30. light blue (screen), 31. light blue (screen)
+dimensions: 101.9 x 141.0 cm (40 1/8 x 55 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, 3 GEL, SP, C
+collaboration:
+  supervision: Alan Holoubek, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Margot Andrew, Kenneth Farley, Krystine Graziano, Alan Holubek, Katherine Leighnor,
+    Ronald McPherson, Raul Mendez, James McGowan, James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Margot Andrew, Kenneth Farley, Krystine Graziano, Serge Lozingot, Ronald McPherson,
+    Raul Mendez
+  edition_production: null
+fabrication_notes: Both the aluminum plates and the screens were created using powdered pigment with magna
+  medium applied to vellum, exposed in direct contact to positive photo plates and photo-sensitive screens.
+  The woodblocks were 5/8 in. 12-ply Finnish Birch.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431020.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1062

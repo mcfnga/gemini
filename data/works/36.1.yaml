@@ -1,11 +1,41 @@
 catnum: "36.1"
-status: draft-pdf
+status: draft-archive
 sort: 1382
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: Suposter
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: BN72-487
+  sequence_number: "430"
+nga_accession:
+- "1985.47.134"
+specifications: 3-color lithograph and screenprint
+colors_or_sequence: 1. green (stone), 2. red (aluminum), 3. yellow (screen)
+dimensions: 91.8 x 75.6 cm (36 1/8 x 29 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 72 plus 12 AP, RTP, PP II, 3 GEL, WP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Serge Lozingot assisted by James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: This edition was printed for the Los Angeles County Museum of Art.
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0047/00471013.jpg
+  count: 1
 source:
   pdf_index: page 47
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1382

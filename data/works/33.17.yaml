@@ -1,11 +1,45 @@
 catnum: "33.17"
-status: draft-pdf
+status: draft-archive
 sort: 1117
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Fokker DVIII Wing
 dates:
+  start: "2001"
+  signature: "2001"
   publication: "2001"
+  notes: Each work is signed when it is fabricated.
+gemini:
+  work_number: MM01-2188
+  sequence_number: "1903"
+nga_accession: []
+specifications: Polished and painted stainless steel
+colors_or_sequence: null
+dimensions: 94.3 x 20.3 x 15.2 cm (37 1/8 x 8 x 6 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 15 plus 2 AC, P, RTP, GEL, SP
+collaboration:
+  supervision: James Reid, Richard Kaz
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Sam Bernadeau, Richard Kaz, James Reid
+fabrication_notes: The imagery for this sculpture appears in the print Fokker DVIII (MM01-1464). The wing
+  is cut from a stainless steel rectangle and re-attached by welding it into the desired location. Since
+  the wing is rough cut from the rectangle and then polished, the inserted section is smaller; this creates
+  a "halo" around the wing shape. The wing has been rolled and slightly curved to give it increased dimension.
+  The sculpture’s recto is spray-painted with automotive acrylic lacquers using a palette of 4 solid colors
+  and 6 specialty "Kameleon" paints; the latter paint has the effect of changing hue when viewed from
+  different angles. The verso, as well as the base, remains unpainted. Both surfaces are finished with
+  a high mirror polish.
+remarks: A cancellation procedure is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 38
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1117

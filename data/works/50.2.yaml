@@ -1,11 +1,41 @@
 catnum: "50.2"
-status: draft-pdf
+status: draft-archive
 sort: 2139
 artist_no: 50
 artist: Saul Steinberg
+series: null
 title: Sphynx
 dates:
+  start: "1984"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: ST83-3103
+  sequence_number: "1180"
+nga_accession:
+- "1989.55.73"
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper - drypoint)
+dimensions: 54.6 x 63.2 cm (21 1/2 x 24 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 50 plus 10 AP, RTP, PP II, 3 GEL, NGA, 2 C
+collaboration:
+  supervision: Kenneth Farley, Doris Simmelink
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Doris Simmelink
+  edition_printing: Doris Simmelink
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 The Saul Steinberg Foundation / Artists Rights Society (ARS), New York; © Gemini
+  G.E.L. and the Artist
+images:
+  archive:
+  - d0090/00901014.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2139

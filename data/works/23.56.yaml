@@ -1,11 +1,42 @@
 catnum: "23.56"
-status: draft-pdf
+status: draft-archive
 sort: 513
 artist_no: 23
 artist: David Hockney
+series: null
 title: Celia -- Inquiring
 dates:
+  start: "1979"
+  signature: "1979"
   publication: "1979"
+  notes: null
+gemini:
+  work_number: DH79-902
+  sequence_number: "835"
+nga_accession:
+- "1981.5.31"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - tusche wash)
+dimensions: 101.6 x 73.7 cm (40 x 29 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Toyoshi 80
+edition: 78 plus 14 AP, 4 TP, RTP, PPII, 3 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot
+  edition_printing: Charles Ritt, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: 'Trial proof I is on Rives Heavyweight paper. Trial proof II is on German Etching paper. Trial
+  proof III is on Angoumois à la main #5 paper. Trial proof IV is on Arches Cover paper. The cancellation
+  proof is on Arches 88 paper.'
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0023/00231010.jpg
+  count: 1
 source:
   pdf_index: page 18
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=513

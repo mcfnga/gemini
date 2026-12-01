@@ -1,11 +1,45 @@
 catnum: "47.82"
-status: draft-pdf
+status: draft-archive
 sort: 2000
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Reykjavik
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RS90-5195
+  sequence_number: "1492"
+nga_accession:
+- "2000.177.101"
+specifications: Paintstik on coated paper
+colors_or_sequence: 1. clear coat (spray - both sides), 2. (spray - masked and sprayed), 3. texture coat
+  (roller), 4. Paintstik (roller - from 2 to 4 coats)
+dimensions: 170.2 x 194.3 cm (67 x 76 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Fuji Paper Cooperative DHM-14 - Kozo natural
+edition: 46 plus 8 AP, 6 TP, RTP, GEL, RTP, SP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: Julie Bach, John Fitzgerald, Ronald McPherson, Robert Quinn
+  processing_proofing: Julie Bach, John Fitzgerald, Kenneth Herrand, Joe Lewandowski, Edan McPherson,
+    Ronald McPherson, Quin Roberts
+  edition_printing: null
+  edition_production: null
+fabrication_notes: All prints in the edition received as few as two coats and as many as four coats of
+  Paintstik. The entire back of the print is lined with a full sheet of screen cloth. The screen cloth
+  extends beyond the edge of the print and is used to support the print in a frame.
+remarks: The screen was washed out after completion of the edition.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0072/00721009.jpg
+  count: 1
 source:
   pdf_index: page 67
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2000

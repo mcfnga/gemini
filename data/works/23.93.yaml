@@ -1,11 +1,51 @@
 catnum: "23.93"
-status: draft-pdf
+status: draft-archive
 sort: 550
 artist_no: 23
 artist: David Hockney
+series: Some New Prints
 title: Ink in the Room
 dates:
+  start: "1993"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: DH93-1362
+  sequence_number: "1602"
+nga_accession:
+- "2000.177.76"
+specifications: 23-color screenprint
+colors_or_sequence: (screen) 1. brown (aluminum - photo plate), 2. beige (aluminum - photo plate), 3.
+  blue (aluminum - photo plate), 4. blue gray flat (screen - photo screen, flat), 5. blue (screen - photo
+  screen, dots), 6. yellow (screen - photo screen), 7. brown/yellow (screen - photo screen, texture),
+  8. purple (screen, photo screen), 9. orange (screen - photo screen), 10. light green (screen - photo
+  screen), 11. dark green (aluminum - photo screen), 12. red (screen - photo screen, dots), 13. brown/yellow
+  (screen - photo screen, flats), 14. black (screen - photo screen, lines), 15. yellow (screen - photo
+  screen, texture), 16. green (screen - photo screen), 17. red (screen photo screen), 18. blue (screen
+  - photo screen, dots), 19. red (screen - screen, photo screen, mesh), 20. purple (screen - photo screen),
+  21. purple (screen - photo screen), 22. purple (screen - photo screen), 23. black (screen - photo screen),
+  24. black (screen - photo screen), 25. blue (screen - photo screen, shadow), 26. brown (screen - photo
+  screen)
+dimensions: 64.8 x 90.2 cm (25 1/2 x 35 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 68 plus 14 AP, TP, RTP, PPII, 3 GEL, 1 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, James Reid, Carmen Schilaci, Mark Schultz, Claudio
+    Stickar
+  edition_printing: Jennifer Azzarone, Stanley Baden, James Reid, Stephanie Wagner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0025/00251005.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=550

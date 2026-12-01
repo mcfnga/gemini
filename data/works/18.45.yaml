@@ -1,11 +1,41 @@
 catnum: "18.45"
-status: draft-pdf
+status: draft-archive
 sort: 353
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Vorstellung
 dates:
+  start: "1981"
+  signature: "1982"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: SF81-3052
+  sequence_number: "1051"
+nga_accession:
+- "1988.74.33"
+specifications: 1-color aquatint
+colors_or_sequence: 1. black (copper - sugarlift)
+dimensions: 94.0 x 69.8 cm (37 x 27 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Rosapina white
+edition: 40 plus 10 AP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Patrick Foye
+  experimentation_development: null
+  processing_proofing: Patrick Foye, Jacob Samuel
+  edition_printing: Patrick Foye
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0015/00151007.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=353

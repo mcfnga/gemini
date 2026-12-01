@@ -30,3 +30,23 @@ def test_static():
     assert "## Art and Technology" in md and "|" not in md
     assert "(/works/15.8/)" in md and "(/texts/essay3/#n2)" in md
     assert "overview" not in md.split("---", 2)[2] and "Copyright" not in md
+
+
+def test_accessions():
+    from accessions import parse_accessions as p
+    assert p("1981.5.140") == ["1981.5.140"]
+    assert p("1990.27.51, 1990.27.52") == ["1990.27.51", "1990.27.52"]
+    assert p("1985.47.43 - 1985.47.45") == ["1985.47.43", "1985.47.44", "1985.47.45"]
+    assert p("1985.47.43 - 44") == ["1985.47.43", "1985.47.44"]
+    assert p("1990.27.10.a, 1990.27.10.b") == ["1990.27.10.a", "1990.27.10.b"]
+    assert p("1989.55.21. a, b") == ["1989.55.21.a", "1989.55.21.b"]
+    assert p("") == []
+
+
+def test_tidy_markdown():
+    from parse_archive import tidy_markdown
+    md = tidy_markdown("![Gemini G.E.L. Online](images/title.gif)\n[![previous](images/prev.gif)](essay2.htm)\n"
+                       "![Buren at Gemini, 1988](images/large/88.024.jpg)\n![Murray print](murray-35.8.jpg)\n"
+                       "![We are a support system.](images/quote.gif)")
+    assert "title.gif" not in md and "← previous" in md
+    assert md.count("photo-pending") == 2 and "> We are a support system." in md

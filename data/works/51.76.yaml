@@ -1,11 +1,51 @@
 catnum: "51.76"
-status: draft-pdf
+status: draft-archive
 sort: 2226
 artist_no: 51
 artist: Frank Stella
+series: null
 title: York Factory II
 dates:
+  start: "1973"
+  signature: "1971"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: FS73-5090
+  sequence_number: "567"
+nga_accession:
+- "1981.5.100"
+specifications: 53-color screenprint
+colors_or_sequence: (screen) 1. transparent white, 2. pale yellow green, 3. pale yellow orange, 4. pale
+  gray green, 5. pale gray blue, 6. pale purple gray, 7. pale gray, 8. pale medium orange, 9. dark blue,
+  10. medium yellow, 11. pale red orange, 12. pale blue green, 13. pale red ochre, 14. pale magenta gray,
+  15. gray green, 16. brown, 17. blue gray, 18. yellow orange, 19. red orange, 20. purple, 21. pale yellow
+  ochre, 22. medium magenta, 23. dark royal blue, 24. yellow green, 25. pale yellow gray, 26. medium bright
+  green, 27. yellow ochre, 28. medium orange, 29. medium brown, 30. red brown, 31. medium transparent
+  orange, 32. pale blue, 33. medium blue green, 34. bright red orange, 35. pale green, 36. dark blue black,
+  37. magenta gray, 38. red purple, 39. transparent purple gray, 40. medium blue, 41. medium green, 42.
+  transparent red orange, 43. transparent red brown, 44. medium yellow orange, 45. bright green, 46. warm
+  gray, 47. dark brown, 48. transparent yellow orange, 49. transparent ochre, 50. dark green, 51. dark
+  yellow green, 52. transparent magenta, 53. transparent blue black
+dimensions: 46.8 x 112.9 cm (18 7/16 x 44 7/16 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover black
+edition: 100 plus 20 AP, 6 CTP, RTP, PPII, 3 GEL, 2 WP, 2 SP, C
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Jeffrey Wasserman
+  edition_printing: Robert Knisel assisted by John Roberts
+  edition_production: null
+fabrication_notes: The photo screens were from hand-drawn positives.
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0077/00771006.jpg
+  count: 1
 source:
   pdf_index: page 75
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2226

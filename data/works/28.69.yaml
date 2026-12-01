@@ -1,11 +1,40 @@
 catnum: "28.69"
-status: draft-pdf
+status: draft-archive
 sort: 743
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Black Variation 2
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: EK74-677
+  sequence_number: "590"
+nga_accession:
+- "1985.47.82"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - from hand-cut negative)
+dimensions: 98.1 x 96.5 cm (38 5/8 x 38 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 24 plus 11 AP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Charles Ritt, Barbara Thomason, James Webb
+  edition_printing: Charles Ritt assisted by James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: Cancellation was documented with EK73-645. The same element was used for that edition.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0032/00321006.jpg
+  count: 1
 source:
   pdf_index: page 25
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=743

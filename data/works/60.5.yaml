@@ -1,11 +1,40 @@
 catnum: "60.5"
-status: draft-pdf
+status: draft-archive
 sort: 2268
 artist_no: 60
 artist: Robert Gober
+series: null
 title: Untitled
 dates:
+  start: "2001"
+  signature: "2002"
   publication: "2002"
+  notes: null
+gemini:
+  work_number: RoGo01-1485
+  sequence_number: "1928"
+nga_accession: []
+specifications: 4-color lithograph
+colors_or_sequence: 1. black (stone), 2. black (aluminum), 3. black (aluminum), 4. black (aluminum)
+dimensions: 129.5 x 91.4 cm (51 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 65 plus 10 AP, 18 TP, RTP, PP II, 2 GEL, 9 SP
+collaboration:
+  supervision: James Reid, Carmen Schilaci
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Minyoung Park, James Reid, Amy Robinson, Carmen Schilaci
+  edition_printing: Xavier Fumat, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proofs 3 and 16 are on Goitia paper while trial proofs 6, 10, 11, and 14 are on Rives BFK
+  paper. The printing elements have not yet been cancelled and have been held open for possible state
+  editions.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 76
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2268

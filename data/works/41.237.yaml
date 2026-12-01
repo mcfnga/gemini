@@ -1,11 +1,42 @@
 catnum: "41.237"
-status: draft-pdf
+status: draft-archive
 sort: 1802
 artist_no: 41
 artist: Robert Rauschenberg
+series: Quattro Mani
 title: Quattro Mani I (State)
 dates:
+  start: "1998"
+  signature: "1998"
   publication: "1998"
+  notes: null
+gemini:
+  work_number: RR98-5245A
+  sequence_number: "1759"
+nga_accession: []
+specifications: 18-color screenprint
+colors_or_sequence: (screen) 1. magenta (top image), 2. yellow (top image), 3. cyan (top image), 4. black
+  (top image), 5. pink (top image), 6. yellow (top image), 7. brown (top image), 8. purple (top image),
+  9. magenta (top image), 10. magenta (bottom image), 11. yellow (bottom image), 12. cyan (bottom image),
+  13. black (bottom image), 14. cyan (bottom image), 15. transparent magenta (bottom image), 16. brown
+  (bottom image), 17. gray (bottom image), 18. yellow (bottom image)
+dimensions: 101.6 x 101.6 cm (40 x 40 in.)
+notes_on_dimensions: null
+weight: null
+support: Lanaquarelle
+edition: 20 plus 8 AP, TP, RTP, PP II, 2 GEL, 3 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Matthew Jackson, Richard Kaz, James Reid, Aaron Turner
+  edition_printing: Richard Kaz, James Reid, Aaron Turner, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1802

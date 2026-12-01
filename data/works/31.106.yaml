@@ -1,11 +1,46 @@
 catnum: "31.106"
-status: draft-pdf
+status: draft-archive
 sort: 1079
 artist_no: 31
 artist: Roy Lichtenstein
+series: Interior Series
 title: Modern Room
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RL90-1225
+  sequence_number: "1504"
+nga_accession:
+- "2003.146.7"
+specifications: 12-color lithograph, woodcut, and screenprint
+colors_or_sequence: 1. transparent green (aluminum), 2. green (aluminum), 3. yellow (woodblock), 4. medium
+  red (woodblock), 5. green (woodblock), 6. blue (woodblock), 7. black (woodblock - key block), 8. special
+  orange (screen), 9. medium red (screen), 10. light green (screen) 11. light yellow (screen), 12. blue
+  (screen)
+dimensions: 142.2 x 205.1 cm (56 x 80 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: PTI 4-ply Museum Board
+edition: 60 plus 14 AP, RTP, 2 PP, 3 GEL, 8 SP, C
+collaboration:
+  supervision: Mark Mahaffey, James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Baughman, Kenneth Farley, Steve Glassman, Mark Mahaffey, Kyle
+    Militzer, Carlos Moreno, Margaret Parr, James Reid, Carmen Schilaci, Mark Schultz, Claudio Stickar
+  edition_printing: Stanley Baden, James Baughman, Christy Becker, Diedre Keaveny, Heather Kurlander,
+    Mark Mahaffey, Karoline McKay, Kyle Militzer, Carlos Moreno, James Reid, Carmen Schilaci, Claudio
+    Stickar, Robin Taylor
+  edition_production: null
+fabrication_notes: The woodblocks were Baltic Birch.
+remarks: The cancellation proof is on Supra 88.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441016.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1079

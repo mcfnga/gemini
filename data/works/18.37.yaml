@@ -1,11 +1,47 @@
 catnum: "18.37"
-status: draft-pdf
+status: draft-archive
 sort: 345
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Pointing at the Future III
 dates:
+  start: "1976"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: SF76-803
+  sequence_number: "756"
+nga_accession:
+- "1985.47.51"
+- "1985.47.52"
+specifications: 2-panel lithograph, each panel printed with a 3-color rainbow roll
+colors_or_sequence: '(aluminum) 1. left panel: black, green/black/silver, green/silver; 2. right panel:
+  black, silver/black, silver'
+dimensions: 111.8 x 182.9 cm (44 x 72 in.)
+notes_on_dimensions: The above dimensions are for the assembled lithograph. The panels are placed touching
+  side by side. Individual panels measure 44 x 36 in.
+weight: null
+support: Arches 88
+edition: 16 plus 6 AP, RTP, PPII, 2 GEL
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: 'Left panel: Edward Henderson, Serge Lozingot, Mark Stock, James Webb; right panel:
+    Serge Lozingot, James Webb, Anthony Zepeda'
+  edition_printing: 'Left panel: Mark Stock assisted by Edward Henderson; right panel: James Webb assisted
+    by Anthony Zepeda'
+  edition_production: null
+fabrication_notes: The 2 panels were individually printed from aluminum plates with a 3-color rainbow
+  roll.
+remarks: The plates for the above were also used for SF76-800. Cancellation was documented with that edition.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0014/00141019.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=345

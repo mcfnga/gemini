@@ -1,11 +1,42 @@
 catnum: "28.42"
-status: draft-pdf
+status: draft-archive
 sort: 716
 artist_no: 28
 artist: Ellsworth Kelly
+series: Third Curve Series
 title: Poitiers
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: EK73-653
+  sequence_number: "673"
+nga_accession:
+- "1985.47.88"
+specifications: 1-color lithograph with embossing
+colors_or_sequence: 1. black (aluminum - from hand-cut negative), 2. embossing (hand-cut plastic die -
+  hand-burnished)
+dimensions: 104.1 x 86.4 cm (41 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 16 plus 9 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Anthony Zepeda
+  edition_printing: 'Edward Henderson assisted by Anthony Zepeda; Embossing: Serge Lozingot'
+  edition_production: null
+fabrication_notes: null
+remarks: The same element was used for EK73-656, EK73-657, EK73-659, EK73-662, EK73-663, EK73-665, EK73-668,
+  and EK73-669.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0087/00871003.jpg
+  count: 1
 source:
   pdf_index: page 24
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=716

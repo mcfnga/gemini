@@ -1,11 +1,40 @@
 catnum: "15.20"
-status: draft-pdf
+status: draft-archive
 sort: 289
 artist_no: 15
 artist: Richard Diebenkorn
+series: null
 title: 'Untitled #9'
 dates:
+  start: "1992"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: RiDi92-1330A
+  sequence_number: "1578"
+nga_accession: []
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum - photo plate) 1. black , 2. transparent black
+dimensions: 30.5 x 38.1 cm (12 x 15 in.)
+notes_on_dimensions: null
+weight: null
+support: Hahnemühle German etching
+edition: 43 plus 8 AP, RTP, PPII, 2 GEL, 7 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Reid
+  edition_printing: Stanley Baden
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was printed on Arches 88 paper. Although the edition was signed by the
+  artist, the cancellation proof is estate stamped.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0012/00121001.jpg
+  count: 1
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=289

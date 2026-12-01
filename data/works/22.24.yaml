@@ -1,11 +1,40 @@
 catnum: "22.24"
-status: draft-pdf
+status: draft-archive
 sort: 451
 artist_no: 22
 artist: Michael Heizer
+series: null
 title: 'Montana Survey #1'
 dates:
+  start: "1981"
+  signature: "1982"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: MH81-3032
+  sequence_number: "1229"
+nga_accession:
+- "1988.74.88"
+specifications: 2-color photoetching and drypoint
+colors_or_sequence: 1. brown (zinc - photoetching and drypoint), 2. black (copper - line-etching)
+dimensions: 40.6 x 37.5 cm (16 x 14 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: St. Cuthberts Somerset Satin
+edition: 42 plus 10 AP, RTP, PPII, 3 GEL, NGA
+collaboration:
+  supervision: Kenneth Farley, Doris Simmelink
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Jacob Samuel, Doris Simmelink
+  edition_printing: Kenneth Farley, Doris Simmelink
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not been pulled or signed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0020/00201016.jpg
+  count: 1
 source:
   pdf_index: page 16
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=451

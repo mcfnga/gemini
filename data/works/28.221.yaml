@@ -1,11 +1,39 @@
 catnum: "28.221"
-status: draft-pdf
+status: draft-archive
 sort: 897
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Red/Yellow/Blue
 dates:
+  start: "1999"
+  signature: "1999"
   publication: "1999"
+  notes: AP11/30 through AP30/30, RTP, PPI, PPIII, 2 GEL, TP, SP1/22 through SP22/22, and CTP1/7 through
+    CTP7/7 were signed in 2000.
+gemini:
+  work_number: EK99-1447
+  sequence_number: "1803"
+nga_accession: []
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. yellow, 2. red, 3. blue
+dimensions: 19.1 x 19.1 cm (7 1/2 x 7 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 128 plus 30 AP, TP, 7 CP, RTP, 2 PP, 2 GEL, 22 SP, 2 C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, James Reid, Carmen Schilaci, Maureen M. Staley, Jennifer Turner
+  edition_printing: James Reid, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit the Fogg Art Museum at Harvard University in 1999.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 30
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=897

@@ -1,11 +1,43 @@
 catnum: "41.258"
-status: draft-pdf
+status: draft-archive
 sort: 1823
 artist_no: 41
 artist: Robert Rauschenberg
+series: null
 title: Captiva Coda
 dates:
+  start: "2002"
+  signature: "2003"
   publication: "2003"
+  notes: null
+gemini:
+  work_number: RR02-5291
+  sequence_number: "1962"
+nga_accession: []
+specifications: 10-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. black, 5, magenta, 6. yellow, 7. cyan,
+  8. black, 9. green, 10. beige
+dimensions: 101.3 x 75.9 cm (39 7/8 x 29 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 150 plus 25 AP, 2 TP, RTP, 2 PP II, 2 GEL, C, 16 SP, 18 CTP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Richard Kaz, James Reid
+  edition_printing: Richard Kaz, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: There are 16 Special Proofs numbered 1/18, 2/18, 3/18, etc. with prints 17/18 and 18/18 having
+  never been completed. All prints except the Color Trial Proofs and Cancellation Proof are signed by
+  the artist "RR" in combination with a white thumbprint. The Color Trial Proofs and Cancellation Proof
+  were printed and approved by the artist but remained unsigned at the time of his death and are to be
+  estate stamped by the Robert Rauschenberg Estate.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1823

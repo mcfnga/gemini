@@ -1,11 +1,41 @@
 catnum: "31.39"
-status: draft-pdf
+status: draft-archive
 sort: 1012
 artist_no: 31
 artist: Roy Lichtenstein
+series: Mirror Series
 title: 'Mirror #5'
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: RL72-436
+  sequence_number: "386"
+nga_accession:
+- "1985.47.124"
+specifications: 5-color lithograph printed from aluminum and screenprint
+colors_or_sequence: 1. yellow (aluminum), 2. blue (aluminum), 3. red (aluminum), 4. black (aluminum),
+  5. off-white (screen)
+dimensions: 87.0 x 61.0 cm (34 1/4 x 24 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 80 plus 10 AP, RTP,PPII, 3GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: George Page assisted by Richard Ewen
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0041/00411012.jpg
+  count: 1
 source:
   pdf_index: page 34
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1012

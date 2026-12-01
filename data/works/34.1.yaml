@@ -1,11 +1,40 @@
 catnum: "34.1"
-status: draft-pdf
+status: draft-archive
 sort: 1125
 artist_no: 34
 artist: Robert Motherwell
+series: null
 title: Palo Alto
 dates:
+  start: "1973"
+  signature: "1976"
   publication: "1978"
+  notes: null
+gemini:
+  work_number: RM73-524
+  sequence_number: "798"
+nga_accession:
+- "1990.27.40"
+specifications: 2-color lithograph
+colors_or_sequence: (copper) 1. red, 2. black
+dimensions: 91.4 x 61.0 cm (36 x 24 in.)
+notes_on_dimensions: null
+weight: null
+support: Uncalendered Arches 88 white
+edition: 40 plus 10 AP, 5 TP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Anthony Zepeda assisted by Serge Lozingot
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Dedalus Foundation, Inc./ VAGA, New York, NY; © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0045/00451019.jpg
+  count: 1
 source:
   pdf_index: page 38
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1125

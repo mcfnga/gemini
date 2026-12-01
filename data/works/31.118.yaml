@@ -1,11 +1,41 @@
 catnum: "31.118"
-status: draft-pdf
+status: draft-archive
 sort: 1091
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Composition I
 dates:
+  start: "1995"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: RL95-5220
+  sequence_number: "1668"
+nga_accession:
+- "2003.146.12"
+specifications: 8-color screenprint
+colors_or_sequence: (screen) 1. new light green, 2. yellow, 3. orange, 4. brown, 5. red, 6. ultra marine,
+  7. medium marine, 8. black
+dimensions: 121.0 x 87.9 cm (47 5/8 x 34 5/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor
+edition: 50 plus 10 AP, RTP, PPII, 2 GEL, C, 8 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Hirahara, Desiree Scott
+  edition_printing: Paul Gellman, James Reid, Douglas Wichert
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0079/00791003.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1091

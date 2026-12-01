@@ -1,11 +1,44 @@
 catnum: "51.10"
-status: draft-pdf
+status: draft-archive
 sort: 2160
 artist_no: 51
 artist: Frank Stella
+series: null
 title: Effingham
 dates:
+  start: "1967"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: FS67-125
+  sequence_number: "549"
+nga_accession:
+- "1983.71.34"
+specifications: 8-color lithograph and screenprint
+colors_or_sequence: 1. transparent pink (aluminum), 2. pink (aluminum), 3. gray line (polyester screen
+  - hand-cut lacquer stencil), 4. green (aluminum), 5. yellow (aluminum), 6. red-brown (aluminum), 7.
+  transparent yellow glaze (aluminum), 8. clear glaze (aluminum)
+dimensions: 43.8 x 56.5 cm (17 1/4 x 22 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 300 gram
+edition: 100 plus 12 AP, 2 TP, RTP, PPII, 3 GEL, 8 CTP, C
+collaboration:
+  supervision: Ronald McPherson, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Daniel Freeman, Ronald McPherson, Bruce Porter, Kenneth Tyler, James Webb
+  edition_printing: Lithography by James Webb assisted by Barbara Thomason. Screenprinting by Jeffrey
+    Wasserman.
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proof I and color trial proof V are on Italia paper
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0074/00741004.jpg
+  count: 1
 source:
   pdf_index: page 73
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2160

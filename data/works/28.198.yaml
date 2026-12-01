@@ -1,11 +1,43 @@
 catnum: "28.198"
-status: draft-pdf
+status: draft-archive
 sort: 874
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Jack/Red
 dates:
+  start: "1988"
+  signature: "1990"
   publication: "1990"
+  notes: null
+gemini:
+  work_number: EK88-1192
+  sequence_number: "1432"
+nga_accession:
+- "2000.177.79"
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum) 1. red (flat), 2. black (photo)
+dimensions: 119.4 x 95.2 cm (47 x 37 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 35 plus 8 AP, TP, RTP, PP II, 3 GEL, SP 6, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Mark Mahaffey, James Reid, Claudio Stickar
+  edition_printing: Phil Silverman, Claudio Stickar
+  edition_production: null
+fabrication_notes: The photographic image was altered on an office photocopier from a Polaroid original.
+  The red relief flat was printed from a lithographic plate. The black photographic element was printed
+  from a positive working photo lithographic plate.
+remarks: 1/35 through 10/35 are signed "D/D EK" as part of a set of four also including EK88-1189, EK88-1190,
+  and EK88-1191.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0038/00381002.jpg
+  count: 1
 source:
   pdf_index: page 30
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=874

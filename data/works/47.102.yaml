@@ -1,11 +1,39 @@
 catnum: "47.102"
-status: draft-pdf
+status: draft-archive
 sort: 2020
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Al Green
 dates:
+  start: "1998"
+  signature: "2000"
   publication: "1999"
+  notes: 1/31 through 8/31, 14/31, and 20/31 were signed in 1999.
+gemini:
+  work_number: RS98-3273
+  sequence_number: "1781"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 flat (sprayed onto entire surface)
+dimensions: 98.4 x 102.9 cm (38 3/4 x 40 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin white 850 gram
+edition: 31 plus 8 AP, RTP, PP II, 2 GEL, 5 SP
+collaboration:
+  supervision: Matthew Jackson, James Reid
+  experimentation_development: null
+  processing_proofing: Matthew Jackson, Richard Kaz, James Reid, Jennifer Turner
+  edition_printing: Xavier Fumat, Richard Kaz, Amy Robinson
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 68
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2020

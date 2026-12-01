@@ -1,11 +1,40 @@
 catnum: "13.56"
-status: draft-pdf
+status: draft-archive
 sort: 268
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Red Slab
 dates:
+  start: "1983"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: RD83-3094
+  sequence_number: "1127"
+nga_accession:
+- "1988.74.26"
+specifications: 2-color aquatint and mezzotint
+colors_or_sequence: (copper) 1. red (photo-etched mezzotint), 2. green (white ground aquatint)
+dimensions: 121.9 x 86.4 cm (48 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 33 plus 8 AP, RTP, PPII, 3 GEL, NGA
+collaboration:
+  supervision: Kenneth Farley
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Doris Simmelink
+  edition_printing: Doris Simmelink
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was pulled but has not yet been signed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0010/00101020.jpg
+  count: 1
 source:
   pdf_index: page 9
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=268

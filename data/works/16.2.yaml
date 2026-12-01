@@ -1,11 +1,45 @@
 catnum: "16.2"
-status: draft-pdf
+status: draft-archive
 sort: 292
 artist_no: 16
 artist: Mark di Suvero
+series: null
 title: T'ang
 dates:
+  start: "1977"
+  signature: "1977"
   publication: "1977"
+  notes: Works were signed as fabricated.
+gemini:
+  work_number: MdS77-2041
+  sequence_number: "775"
+nga_accession:
+- "1981.5.134"
+specifications: 5-piece edition sculpture of torch-cut steel
+colors_or_sequence: null
+dimensions: 37.8 x 32.7 x 1.6 cm (14 7/8 x 12 7/8 x 5/8 in.)
+notes_on_dimensions: The configuration of the edition sculpture is variable and many sizes are possible.
+  The listed dimensions represent the sculpture in its most compact arrangement, fit together like a puzzle.
+weight: null
+support: null
+edition: 50 plus 5 AC, 5 PC, 4 TP, RTP, 20 SP, 3 GEL
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: Stanley Grinstein, Ronald McPherson
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Western Steel Cutting, Inc.
+fabrication_notes: A 5/8 in. hot-rolled steel plate was torch-cut from an optical pattern. The heat burr
+  was removed with a die grinder and both sides were wire-brushed. The artist's initials were then stamped
+  into the sculpture using a hydraulic press and a stamp made by the artist from plow steel. The Gemini
+  chop, copyright, and edition number were stamped by hand.
+remarks: Cancellation is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0012/00121003.jpg
+  - d0012/00121004.jpg
+  count: 2
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=292

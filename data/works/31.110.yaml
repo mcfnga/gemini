@@ -1,11 +1,41 @@
 catnum: "31.110"
-status: draft-pdf
+status: draft-archive
 sort: 1083
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Reflections on Soda Fountain
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RL90-5190
+  sequence_number: "1498"
+nga_accession:
+- "1996.56.123"
+specifications: 10-color screenprint
+colors_or_sequence: (screen) 1. light yellow, 2. light orange, 3. medium green, 4. medium Bocour green,
+  5. red black, 6. new light green, 7. medium blue, 8. Bocour blue, 9. gray (border)
+dimensions: 93.3 x 97.8 cm (36 3/4 x 38 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 85 plus 30 AP, RTP. PP II, 3 GEL, 3 SP
+collaboration:
+  supervision: James Reid, Stanley Baden
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Christy Becker, Diedre Keaveny, Heather Kurlander, Kyle Militzer
+  edition_printing: Aiko Baden, Kenneth Baden, Stanley Baden, David Johnson, Kyle Militzer
+  edition_production: null
+fabrication_notes: null
+remarks: Cancellation is not applicable. The screen was washed out after printing.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0089/00891007.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1083

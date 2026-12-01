@@ -1,11 +1,44 @@
 catnum: "41.106"
-status: draft-pdf
+status: draft-archive
 sort: 1671
 artist_no: 41
 artist: Robert Rauschenberg
+series: Bones and Unions
 title: Charter
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RR75-719
+  sequence_number: "644"
+nga_accession:
+- "1991.74.274"
+specifications: Rag-mud, rope, and bamboo
+colors_or_sequence: null
+dimensions: 205.7 x 74.9 x 59.7 cm (81 x 29 1/2 x 23 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 15 plus 7 AP, RTP, PP II, 3 SP, 2 GEL, CI
+collaboration:
+  supervision: Charles Ritt
+  experimentation_development: Das, Manu, Hisashika Takahashi, Kim Singh
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Das, Rosamund Felsen, Sidney Felsen, Gianfranco Gorgoni, Manu, Robert Petersen,
+    Christopher Rauschenberg, Robert Rauschenberg, Charles Ritt, Kim Singh, Hisashika Takahashi
+fabrication_notes: Rag-mud is a mixture of paper pulp, fenugreek powder, ground tamarind seed, chalk powder,
+  gum powder, copper sulphate, gum powder mixed to a paste with water, and tamarind seed mixed to a paste
+  with water. The rag-mud was shaped by hand from the artist's drawing. Indian rope was looped and imbedded
+  to protrude for hanging. Loops were hung from the two vertical poles at the top.
+remarks: Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0060/00601007.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1671

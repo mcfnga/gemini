@@ -1,11 +1,43 @@
 catnum: "51.88"
-status: draft-pdf
+status: draft-archive
 sort: 2238
 artist_no: 51
 artist: Frank Stella
+series: Race Track Series
 title: Agua Caliente
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: FS72-5018
+  sequence_number: "379"
+nga_accession:
+- "1991.74.211"
+specifications: 10-color screenprint
+colors_or_sequence: (screen - polyester photo) 1. yellow orange line, 2. magenta line, 3. blue gray flat,
+  4. matte varnish, 5. pink flat, 6. matte varnish, 7. red flat, 8. red flat, 9. gloss varnish, 10. gloss
+  varnish
+dimensions: 54.9 x 207.0 cm (21 5/8 x 81 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Gemini Rag Board
+edition: 75 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Bruce Walker assisted by Robert Knisel, Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0077/00771018.jpg
+  count: 1
 source:
   pdf_index: page 75
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2238

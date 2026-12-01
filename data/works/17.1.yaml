@@ -1,11 +1,41 @@
 catnum: "17.1"
-status: draft-pdf
+status: draft-archive
 sort: 300
 artist_no: 17
 artist: Dan Flavin
+series: null
 title: (to Don Judd, colorist) 1
 dates:
+  start: "1986"
+  signature: "1986"
   publication: "1987"
+  notes: null
+gemini:
+  work_number: DF86-1129
+  sequence_number: "1315"
+nga_accession:
+- "1990.27.3"
+specifications: 1-color lithograph
+colors_or_sequence: 1. pink (aluminum - flat)
+dimensions: 73.7 x 104.1 cm (29 x 41 in.)
+notes_on_dimensions: null
+weight: null
+support: HMP Koller granite gray
+edition: 30 plus 7 AP, RTP, PPII, 3 GEL, SP, OKP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid, Anthony Zepeda
+  edition_printing: Kenneth Farley, Serge Lozingot
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was pulled but is unsigned.
+copyright_line: © 2011 Stephen Flavin / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0012/00121017.jpg
+  count: 1
 source:
   pdf_index: page 11
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=300

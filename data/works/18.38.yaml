@@ -1,11 +1,42 @@
 catnum: "18.38"
-status: draft-pdf
+status: draft-archive
 sort: 346
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Untitled
 dates:
+  start: "1977"
+  signature: "1978"
   publication: "1979"
+  notes: null
+gemini:
+  work_number: SF77-792
+  sequence_number: "820"
+nga_accession:
+- "1981.5.9"
+specifications: 11-color lithograph
+colors_or_sequence: (aluminum) 1. yellow, 2. orange, 3. red, 4. sky blue, 5. green, 6. rose red, 7. silver,
+  8. silver, 9. silver, 10. blue, 11. blue
+dimensions: 152.4 x 152.4 cm (60 x 60 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Okawara
+edition: 15 plus 6 AP, 11 TP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot, Edward Henderson
+  experimentation_development: null
+  processing_proofing: Serge Lozingot assisted by Edward Henderson
+  edition_printing: Serge Lozingot assisted by Edward Henderson
+  edition_production: null
+fabrication_notes: The aluminum plates were created using tusche with water.
+remarks: Trial proofs 1 through 11, and the cancellation proof, were printed on Arches 88 paper.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0014/00141020.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=346

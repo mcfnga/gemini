@@ -1,11 +1,41 @@
 catnum: "23.7"
-status: draft-pdf
+status: draft-archive
 sort: 464
 artist_no: 23
 artist: David Hockney
+series: null
 title: Sun State I
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: DH73-501A
+  sequence_number: "439"
+nga_accession: []
+specifications: 8-color lithograph and screenprint
+colors_or_sequence: 1. primrose yellow (aluminum), 2. light blue (stone), 3. dark blue (stone), 4. pink
+  (aluminum), 5. magenta (aluminum), 6. red-orange (aluminum), 7. transparent white (aluminum), 8. gold
+  (screen)
+dimensions: 91.4 x 76.2 cm (36 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 8 plus 1 AP, RTP, CTP
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ronald Olds assisted by Donna Rae Hirt, Robert Knisel
+  edition_production: null
+fabrication_notes: The second printing element, a stone, cracked during printing and was destroyed.
+remarks: Cancellation was documented with DH73-501.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0093/00931011.jpg
+  count: 1
 source:
   pdf_index: page 16
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=464

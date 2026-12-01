@@ -1,11 +1,41 @@
 catnum: "47.97"
-status: draft-pdf
+status: draft-archive
 sort: 2015
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Hair of The Dog
 dates:
+  start: "1996"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: RS96-3264
+  sequence_number: "1699"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 (sprayed onto entire surface)
+dimensions: 52.1 x 59.1 cm (20 1/2 x 23 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor
+edition: 30 plus 8 AP, 2 TP, RTP, PPII, 3 GEL, SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Eric Donato, Claudio Stickar
+  edition_printing: Kadie Davison, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proof 1/2 is on Colombe paper and trial proof 2/2 is on Murillo paper. The cancellation
+  proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0082/00821017.jpg
+  count: 1
 source:
   pdf_index: page 68
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2015

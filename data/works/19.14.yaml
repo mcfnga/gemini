@@ -1,11 +1,45 @@
 catnum: "19.14"
-status: draft-pdf
+status: draft-archive
 sort: 382
 artist_no: 19
 artist: Joe Goode
+series: Wash and Tear Series
 title: Untitled (Triptych)
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: JG75-5143
+  sequence_number: "665"
+nga_accession:
+- "1990.27.51"
+- "1990.27.52"
+- "1990.27.53"
+specifications: 2-layer, 2-color screenprint
+colors_or_sequence: 1. 6-color blend of blue to red (polyester screen - laquer stencil - oil base ink),
+  2. 3-color blend of dark to light blue (polyester screen - laquer stencil - oil base ink)
+dimensions: 80.3 x 149.2 cm (31 5/8 x 58 3/4 in.)
+notes_on_dimensions: The above dimensions are for the assembled lithograph with the panels placed side
+  by side and touching. Individual panels measure 31 5/8 x 19 1/2 in.
+weight: null
+support: Cotton flannel (outer layer), cotton batiste (inner layer)
+edition: 9 plus 4 AP, TP, RTP, PPII, 2 GEL
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Robert Knisel, Jeffrey Wasserman
+  edition_printing: Robert Knisel assisted by Jeffrey Wasserman, mounting by Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: After screening, the 2 layers of fabric were mounted on ragboard and backed with a
+  second layer of ragboard. The artist then cut the top layer.
+remarks: Cancellation is not applicable
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0016/00161014.jpg
+  count: 1
 source:
   pdf_index: page 13
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=382

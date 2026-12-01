@@ -1,11 +1,47 @@
 catnum: "38.25"
-status: draft-pdf
+status: draft-archive
 sort: 1487
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Geometric Mouse -- Scale C
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: CO71-2011
+  sequence_number: "281"
+nga_accession: []
+specifications: Anodized aluminum edition sculpture
+colors_or_sequence: null
+dimensions: 61.0 x 50.8 cm (24 x 20 in.)
+notes_on_dimensions: The ears measure 9 in. in diameter.
+weight: 4 1/2 lb.
+support: null
+edition: 120 plus 3 AC, 3 PC
+collaboration:
+  supervision: Jeffrey Sanders, Kenneth Tyler assisted by Frank Doose, Lou Faibish
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: The Geometric Mouse is profiled from 1/8 in. aluminum and given a hard black anodized
+  matte finish. To hold the "ears" and "nose" of the moveable three-dimensional object in any rotational
+  position, a miniature multi-disk clutch was designed. The friction between the face surfaces of the
+  machined disks are preset during the assembly operation before the sealing of the hinge. To fix the
+  hinging positions of the "ears" and "nose", a spring steel expansion pin is used. The pin is compressed
+  as it is pressed into place. The resulting tension loads the hinge and gives it stability. A similar
+  device is used to hold the "windows" in any given position. The hard anodized finish on all the parts
+  provides for highly wear-resistant surfaces, thus assuring long life for all the hinges and fittings.
+remarks: All jigs, fixtures, molds, and tooling have been destroyed. The signature, edition number, chop,
+  and copyright are on the disk attached to the chain.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0052/00521002.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1487

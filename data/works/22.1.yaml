@@ -1,11 +1,42 @@
 catnum: "22.1"
-status: draft-pdf
+status: draft-archive
 sort: 428
 artist_no: 22
 artist: Michael Heizer
+series: null
 title: Hollywood 24
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: MH75-4
+  sequence_number: "668"
+nga_accession: []
+specifications: Series of 24 unique drawings over screenprint
+colors_or_sequence: null
+dimensions: 106.7 x 106.7 cm (42 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 24 unique works
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: Robert Knisel, Jeffrey Wasserman
+  processing_proofing: null
+  edition_printing: Robert Knisel, Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: Silver gray or dark silver gray ink was screenprinted from the artist's transfer drawing.
+  The artist applied all other colors through an open screen using sponges, rags, or squeegees.
+remarks: The image shown is one of 24 unique works. Each of the 24 drawings is identified on the lower
+  left corner of the back side by one of the letters A through X. On file at Gemini is a set of 24 drawing
+  transparencies labeled with the same letter as its corresponding drawing. Cancellation is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0091/00911010.jpg
+  count: 1
 source:
   pdf_index: page 15
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=428

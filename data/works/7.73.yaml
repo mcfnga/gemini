@@ -1,11 +1,44 @@
 catnum: "7.73"
-status: draft-pdf
+status: draft-archive
 sort: 146
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: White Horse
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB90-1255
+  sequence_number: "1464"
+nga_accession: []
+specifications: Lithograph, screenprint, and collage with hand-painting by the artist
+colors_or_sequence: 1. black (aluminum), 2. white (screen - primer for gold leaf), 3. varnish (screen
+  - primer for gold leaf), 4. gold leaf (collage), 5. red (hand painting, digits)
+dimensions: 96.5 x 80.0 cm (38 x 31 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 35 plus 10 AP, RTP, PPII, 3 GEL, 7 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Baughman, James Reid
+  edition_printing: James Baughman assisted by Stanley Baden, Gary Chavez, Susan Cornish, Heather Kurlander,
+    Kyle Militzer
+  edition_production: null
+fabrication_notes: null
+remarks: In addition to the signature and edition number, each print is numbered consecutively with a
+  randomly placed 7-digit "Borofsky number," conceived by the artist and utilized in many of his Gemini
+  works. Borofsky numbers 3262559 through 3262611 are associated with this edition. The digits were painted
+  with Deep Red Cadmium Liquitex acrylic paint.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0007/00071002.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=146

@@ -1,11 +1,41 @@
 catnum: "41.202"
-status: draft-pdf
+status: draft-archive
 sort: 1767
 artist_no: 41
 artist: Robert Rauschenberg
+series: Illegal Tender L.A.
 title: Viaduct
 dates:
+  start: "1991"
+  signature: "1992"
   publication: "1992"
+  notes: null
+gemini:
+  work_number: RR91-1285
+  sequence_number: "1534"
+nga_accession: []
+specifications: 5-color lithograph
+colors_or_sequence: (aluminum) 1. tu-way brown, 2. monastral blue, 3. stone royal blue, 4. oriental green,
+  5. red
+dimensions: 102.9 x 73.7 cm (40 1/2 x 29 in.)
+notes_on_dimensions: null
+weight: null
+support: Laurence Barker handmade gray
+edition: 54 plus 10 AP, RTP, PP II, 3 GEL, C, 2 RRF, 5 SP
+collaboration:
+  supervision: Darryl Pottorf, James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Kenneth Farley, Mark Mahaffey, Kyle Militzer, James Reid, Carmen
+    Schilaci, Mark Schultz, Claudio Stickar
+  edition_printing: Carmen Schilaci assisted by Stanley Baden
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 white paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0065/00651009.jpg
+  count: 1
 source:
   pdf_index: page 59
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1767

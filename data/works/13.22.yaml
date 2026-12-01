@@ -1,11 +1,44 @@
 catnum: "13.22"
-status: draft-pdf
+status: draft-archive
 sort: 234
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Dodecagon Cylinder and Cube
 dates:
+  start: "1974"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RD74-5079
+  sequence_number: "545"
+nga_accession:
+- "1991.74.20"
+specifications: 23-color screenprint
+colors_or_sequence: (screen) 1. yellow orange, 2. green, 3. light blue, 4. purple, 5. gray, 6. orange
+  red, 7. red brown, 8. gray purple, 9. red pink, 10. gray blue, 11. dark green, 12. dark pink, 13. gray
+  brown, 14. blue green, 15. light pink, 16. yellow green, 17. dark purple, 18. yellow black, 19. yellow
+  brown, 20. light green, 21. yellow brown, 22. light magenta, 23. light magenta, 24.dark magenta, 25.
+  overprint varnish
+dimensions: 50.8 x 106.8 cm (20 x 42 1/16 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 29 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Jeffrey Wasserman
+  edition_printing: Jeffrey Wasserman assisted by Richard Ewen
+  edition_production: null
+fabrication_notes: All screenprints were made from hand-cut stencils.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0084/00841019.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=234

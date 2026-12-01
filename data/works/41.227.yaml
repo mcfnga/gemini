@@ -1,11 +1,40 @@
 catnum: "41.227"
-status: draft-pdf
+status: draft-archive
 sort: 1792
 artist_no: 41
 artist: Robert Rauschenberg
+series: L.A. Uncovered
 title: 'L.A. Uncovered # 7'
 dates:
+  start: "1998"
+  signature: "1998"
   publication: "1998"
+  notes: null
+gemini:
+  work_number: RR98-5252
+  sequence_number: "1733"
+nga_accession:
+- "2000.177.62"
+specifications: 12-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. black, 5. dark black, 6. magenta, 7. lime
+  green, 8. blue, 9. muddy magenta, 10. ultramarine blue, 11. yellow, 12. black
+dimensions: 81.3 x 59.7 cm (32 x 23 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: John Koller HMP white
+edition: 58 plus 10 AP, TP, 3 CTP, RTP, PP II, 3 GEL, 10 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Matthew Jackson, Richad Kaz, James Reid, Aaron Turner, Jennifer Turner
+  edition_printing: James Reid, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1792

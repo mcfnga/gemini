@@ -1,11 +1,44 @@
 catnum: "51.65"
-status: draft-pdf
+status: draft-archive
 sort: 2215
 artist_no: 51
 artist: Frank Stella
+series: Newfoundland Series
 title: Bonne Bay
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: FS70-361
+  sequence_number: "275"
+nga_accession:
+- "1981.5.261"
+specifications: 13-color lithograph and screenprint
+colors_or_sequence: 1. violet (aluminum), 2. gray green (aluminum), 3. gold (aluminum), 4. orange (aluminum),
+  5. pink (aluminum), 6. light green (aluminum), 7. off-white (aluminum), 8. blue (aluminum), 9. red (aluminum),
+  10. gray tan (screen), 11. tan (screen), 12. purple (screen), 13. purple (screen - line)
+dimensions: 96.5 x 177.8 cm (38 x 70 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 58 plus 12 AP, 2 TP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Stuart Henderson, Ronald McPherson, Jeffrey Wasserman assisted by Robert Dressen
+  edition_production: null
+fabrication_notes: 'The first 8 colors were rolled in pairs and printed from the same plates: (1, 2),
+  (3, 4), (5, 6), (7, 8).'
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0076/00761016.jpg
+  count: 1
 source:
   pdf_index: page 74
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2215

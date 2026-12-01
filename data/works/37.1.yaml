@@ -1,11 +1,51 @@
 catnum: "37.1"
-status: draft-pdf
+status: draft-archive
 sort: 1435
 artist_no: 37
 artist: Isamu Noguchi
+series: null
 title: Black and Blue
 dates:
+  start: "1979"
+  signature: "1980"
   publication: "1980"
+  notes: The work is stamped 1959-1980.
+gemini:
+  work_number: IN79-2053
+  sequence_number: "879"
+nga_accession: []
+specifications: 2-part painted aluminum edition sculpture
+colors_or_sequence: null
+dimensions: 33.5 x 122.6 x 87.0 cm (13 3/16 x 48 1/4 x 34 1/4 in.)
+notes_on_dimensions: The above dimensions are for the black piece. The dimensions for the blue piece are
+  236.5 x 45.7 x 33.0 cm. (93 1/8 x 18 x 13 in.).
+weight: null
+support: null
+edition: 18 plus 6 FC, SP, 3 GEL, P
+collaboration:
+  supervision: Peter Carlson, Stanley Grinstein
+  experimentation_development: null
+  processing_proofing: Stanley Grinstein
+  edition_printing: null
+  edition_production: Peter Carlson
+fabrication_notes: 'The 5052-H34. 125 aluminum was cut to rough sizes and then trimmed on vacuum templates.
+  They were then heli-arched (welded) together in the fixtures to hold alignment of the surfaces. The
+  weld beads were removed by routing and the edges were hand-sanded to a finished surface. The blue piece
+  was then etched with Alumi-prep #33 and treated with Alodine #1201 to produce a chromate conversion
+  coating on the aluminum surface. It was primed with epoxy chromate and painted with catalyzed Durethane
+  #12908 (jet-blue Ditzler Aircraft finishes using a ration of 85% color to catalyst as flattener). All
+  surfaces on the black piece were shot-peened with #11 aluminum oxide in preparation for painting. The
+  piece was painted electrostatically with flat black epoxy powder #33350-4N (Armstrong Products). No
+  further treatment of either piece took place after painting. For the steel weight, 3/8 in. hot-rolled
+  mild steel was seared to size, then shot-peened to remove scale and painted electrostatically with flat
+  black epoxy powder #33350-4N.'
+remarks: Cancellation not applicable.
+copyright_line: © 2011 Isamu Noguchi / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0049/00491015.jpg
+  count: 1
 source:
   pdf_index: page 48
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1435

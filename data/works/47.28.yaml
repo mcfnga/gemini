@@ -1,11 +1,41 @@
 catnum: "47.28"
-status: draft-pdf
+status: draft-archive
 sort: 1946
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Alberta Hunter
 dates:
+  start: "1983"
+  signature: "1984"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RS83-5150
+  sequence_number: "1214"
+nga_accession:
+- "1989.55.67"
+specifications: 3-color screenprint and Paintstik on coated paper
+colors_or_sequence: (screen) 1. black (flat), 2. black (Paintstik), 3. black (Paintstik)
+dimensions: 133.3 x 152.4 cm (52 1/2 x 60 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 28 plus 7 AP, RTP, PP II, 3 GEL, 4 SP, NGA
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Ernie Garcia, Ronald McPherson
+  edition_printing: Totti d'Angelo, James McGowan, Ronald McPherson
+  edition_production: null
+fabrication_notes: The paper was coated with a clear catalyzed urethane prior to printing.
+remarks: No cancellation proof exists. The screen was washed out at the completion of edition printing.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0069/00691015.jpg
+  count: 1
 source:
   pdf_index: page 65
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1946

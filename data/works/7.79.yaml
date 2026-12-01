@@ -1,11 +1,41 @@
 catnum: "7.79"
-status: draft-pdf
+status: draft-archive
 sort: 152
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Portrait of My Father
 dates:
+  start: "1990"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: JB90-5197
+  sequence_number: "1574"
+nga_accession: []
+specifications: 10-color screenprint
+colors_or_sequence: 1. yellow (screen), 2. pink (screen), 3. green (screen), 4. blue (screen), 5. yellow
+  (screen - 4-color process), 6. magenta (4-color process), 7. cyan (4-color process), 8. black (4-color
+  process), 9. gold, black (screen)
+dimensions: 37.8 x 28.6 cm (14 7/8 x 11 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 125 plus 40 AP, RTP, PPII, 3 GEL, 10 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Carmen Schilaci
+  edition_printing: Stanley Baden, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: No Borofsky number is associated with this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0093/00931008.jpg
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=152

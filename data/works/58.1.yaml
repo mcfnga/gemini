@@ -1,11 +1,43 @@
 catnum: "58.1"
-status: draft-pdf
+status: draft-archive
 sort: 2261
 artist_no: 58
 artist: Chris Burden
+series: null
 title: What Is A Family?
 dates:
+  start: "2000"
+  signature: "2001"
   publication: "2001"
+  notes: null
+gemini:
+  work_number: CB00-5282
+  sequence_number: "1882"
+nga_accession: []
+specifications: 12-color lithograph and screenprint
+colors_or_sequence: 1. gray (aluminum), 2. black (aluminum), 3. red (screen), 4. full green (screen),
+  5. light green (screen), 6. orange pink (screen), 7. yellow (screen), 8. gray brown (screen), 9. brown
+  (screen), 10. blue (screen), 11. hot pink (screen), 12. orange (screen)
+dimensions: 66.0 x 91.4 cm (26 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 70 plus 14 AP, RTP, PP II, 2 GEL, 12 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Richard Kaz, Minyoung Park, James Reid, Amy Robinson, Carmen Schilaci,
+    Maureen M. Staley
+  edition_printing: Xavier Fumat, Richard Kaz, Minyoung Park, James Reid, Amy Robinson, Carmen Schilaci,
+    Maureen M. Staley, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: This print was published for the Democratic National Convention. The cancellation proof has not
+  yet been pulled.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 76
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2261

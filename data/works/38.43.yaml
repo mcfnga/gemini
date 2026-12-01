@@ -1,11 +1,40 @@
 catnum: "38.43"
-status: draft-pdf
+status: draft-archive
 sort: 1505
 artist_no: 38
 artist: Claes Oldenburg
+series: The Soft Screw
 title: Colossal Screw in Landscape - Type 2
 dates:
+  start: "1975"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: CO75-756
+  sequence_number: "704"
+nga_accession:
+- "1985.47.145"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - from original transfer drawing)
+dimensions: 171.4 x 102.9 cm (67 1/2 x 40 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches
+edition: 35 plus 11 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Charles Ritt
+  experimentation_development: null
+  processing_proofing: Charles Ritt
+  edition_printing: Charles Ritt assisted by Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0052/00521019.jpg
+  count: 1
 source:
   pdf_index: page 51
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1505

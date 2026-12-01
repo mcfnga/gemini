@@ -1,11 +1,39 @@
 catnum: "28.244"
-status: draft-pdf
+status: draft-archive
 sort: 920
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Green Curve
 dates:
+  start: "2002"
+  signature: "2002"
   publication: "2002"
+  notes: null
+gemini:
+  work_number: EK02-1497
+  sequence_number: "1929"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. green (aluminum)
+dimensions: 49.2 x 38.1 cm (19 3/8 x 15 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 100 plus 18 AP, TP, RTP, PP II, 2 GEL, 12 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Minyoung Park, James Reid, Carmen Schilaci
+  edition_printing: Minyoung Park, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit the Beyeler Museum, Basel, Switzerland in 2002. The cancellation
+  proof has not yet been pulled. The printing plate is being held open for possible other color edition(s).
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 31
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=920

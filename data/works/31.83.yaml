@@ -1,11 +1,45 @@
 catnum: "31.83"
-status: draft-pdf
+status: draft-archive
 sort: 1056
 artist_no: 31
 artist: Roy Lichtenstein
+series: Paintings Series
 title: Painting on Blue and Yellow Wall
 dates:
+  start: "1983"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: RL83-1087
+  sequence_number: "1147"
+nga_accession:
+- "1988.74.96"
+specifications: 11-color woodcut and lithograph
+colors_or_sequence: 1. yellow (aluminum - tusche wash transfer drawing), 2. pink (aluminum - tusche wash
+  transfer drawing), 3. blue (aluminum - tusche wash transfer drawing), 4. gray (aluminum - tusche wash
+  transfer drawing), 5. pink (aluminum - photo flat), 6. light green (aluminum - photo flat), 7. silver
+  (aluminum - tusche wash transfer drawing), 8. hansa yellow light (aluminum - photo), 9. blue/red (wood
+  block - 12-ply), 10. black (wood block - 11-ply - key block)
+dimensions: 119.4 x 80.0 cm (47 x 31 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Krystine Graziano, Michael Harrigan, Alan Holoubek, Serge Lozingot,
+    James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Serge Lozingot, Chris Sukimoto
+  edition_production: null
+fabrication_notes: All wood blocks were Baltic Birch.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431014.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1056

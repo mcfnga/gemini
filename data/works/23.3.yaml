@@ -1,11 +1,40 @@
 catnum: "23.3"
-status: draft-pdf
+status: draft-archive
 sort: 460
 artist_no: 23
 artist: David Hockney
+series: null
 title: Chair -- 38 The Colony, Malibu
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: DH73-497
+  sequence_number: "452"
+nga_accession:
+- "1991.74.57"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone)
+dimensions: 58.4 x 48.3 cm (23 x 19 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 60 plus 7 AP, TP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Donna Rae Hirt
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0021/00211002.jpg
+  count: 1
 source:
   pdf_index: page 16
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=460

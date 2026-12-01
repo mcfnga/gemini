@@ -1,11 +1,42 @@
 catnum: "47.25"
-status: draft-pdf
+status: draft-archive
 sort: 1943
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Alameda Black
 dates:
+  start: "1981"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: RS81-2064
+  sequence_number: "975"
+nga_accession: []
+specifications: Metal wall drawing
+colors_or_sequence: null
+dimensions: 182.9 x 182.9 x 1.4 cm (72 x 72 x 9/16 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 6 plus 3 AC
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: Ronald McPherson
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Robert Carlson, Barbara Dumhlan, Ernie Garcia, Ronald McPherson, Julie McPherson
+fabrication_notes: 'This work consists of a 1/8-in. #6061-T6 aluminum front with a 3/8-in. aluminum bar
+  stock on the back for structural support and hanging purposes. The aluminum surface is painted with
+  a mixture of pumice and catalyzed urethane paint and one undercoat of Paintstik.'
+remarks: Cancellation is not applicable.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0069/00691013.jpg
+  count: 1
 source:
   pdf_index: page 65
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1943

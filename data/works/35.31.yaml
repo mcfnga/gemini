@@ -1,11 +1,42 @@
 catnum: "35.31"
-status: draft-pdf
+status: draft-archive
 sort: 1337
 artist_no: 35
 artist: Elizabeth Murray
+series: null
 title: Something
 dates:
+  start: "1999"
+  signature: "2002"
   publication: "2002"
+  notes: null
+gemini:
+  work_number: EM01-1483
+  sequence_number: "1901"
+nga_accession: []
+specifications: 8-color lithograph
+colors_or_sequence: 1. yellow (stone), 2. green (stone), 3. red (stone), 4. blue (stone), 5. brown (aluminum),
+  6. red (aluminum), 7. red (aluminum), 8. green (aluminum)
+dimensions: 40.6 x 35.6 cm (16 x 14 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 45 plus 12 AP, TP, 4 CTP, RTP, PP II, 2 GEL, 7 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Matthew Jackson, James Reid, Amy Robinson, Carmen Schilaci, Maureen
+    M. Staley, Aaron Turner, Jennifer Turner
+  edition_printing: Xavier Fumat, Matthew Jackson, James Ried, Amy Robinson, Carmen Schilaci, Maureen
+    M. Staley, Aaron Turner, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 45
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1337

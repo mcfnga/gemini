@@ -1,11 +1,43 @@
 catnum: "7.68"
-status: draft-pdf
+status: draft-archive
 sort: 141
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Beyond good and bad, it's amazing to be alive.
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB90-1238
+  sequence_number: "1462"
+nga_accession: []
+specifications: 5-color lithograph and screenprint
+colors_or_sequence: 1. yellow (aluminum - photo plate), 2. red (aluminum - photo plate), 3. blue (aluminum
+  - positive plate), 4. green (aluminum - positive plate), black (screen)
+dimensions: 85.1 x 180.3 cm (33 1/2 x 71 in.)
+notes_on_dimensions: null
+weight: null
+support: Archivart rag board, 4-ply
+edition: 60 plus 10 AP, RTP, PPII, 3 GEL, 8 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Baughman, Kyle Militzer, James Reid, Mark Schultz, Claudio
+    Stickar
+  edition_printing: Stanley Baden, Christy Becker, Gary Chavez, Heather Kurlander, James Reid, Cecil Schmidt,
+    Mark Schultz, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: No Borofsky number is associated with this edition. The cancellation proof was executed with
+  JB90-1238A.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0006/00061018.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=141

@@ -1,11 +1,47 @@
 catnum: "37.26"
-status: draft-pdf
+status: draft-archive
 sort: 1460
 artist_no: 37
 artist: Isamu Noguchi
+series: null
 title: Tongue
 dates:
+  start: "1982"
+  signature: "1982"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: IN82-2107
+  sequence_number: "1091"
+nga_accession: []
+specifications: Galvanized steel edition sculpture
+colors_or_sequence: null
+dimensions: 44.5 x 57.8 x 26.0 cm (17 1/2 x 22 3/4 x 10 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 26 plus 5 FC, 3 GEL, P
+collaboration:
+  supervision: Peter Carlson, Stanley Grinstein
+  experimentation_development: Peter Carlson, Stanley Grinstein
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Peter Carlson
+fabrication_notes: The artist produced full-sized 1/4 in. foam core patterns from which ink on Mylar film
+  drawings were made. These drawings were used as a pattern to flame-cut the pieces. The plates were de-scaled
+  and beveled with a grinder in preparation for welding. They were then welded (heli-arched) together
+  using fixtures to hold alignment of the surfaces. Some welds and edges were ground prior to galvanizing.
+  The assembled pieces were then sandblasted to remove scale, hot-dipped galvanized with large drips of
+  galvanizing along the edges, filed down, and name tags applied. The tags were made from .065 in. aluminum
+  with all the information screenprinted in black, except the edition numbers, which were engraved. All
+  pieces also had "I.N." and the date "'82" welded onto the surface.
+remarks: Cancellation is not applicable.
+copyright_line: © 2011 Isamu Noguchi / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0050/00501019.jpg
+  count: 1
 source:
   pdf_index: page 49
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1460

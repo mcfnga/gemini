@@ -1,11 +1,42 @@
 catnum: "18.11"
-status: draft-pdf
+status: draft-archive
 sort: 319
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Speck
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: SF71-410
+  sequence_number: "319"
+nga_accession:
+- "1981.5.10"
+specifications: 7-color lithograph
+colors_or_sequence: 1. yellow/green (aluminum), 2. red/magenta (stone), 3. green blue (stone), 4. purple
+  (aluminum), 5. blue (stone)
+dimensions: 86.4 x 117.5 cm (34 x 46 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 42 plus 6 AP, 2 TP, RTP, PPII, 3 GEL, 5 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ronald Olds assisted by Ronald Adams, Stuart Henderson
+  edition_production: null
+fabrication_notes: null
+remarks: This work was signed and numbered on the back of the print.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0013/00131016.jpg
+  count: 1
 source:
   pdf_index: page 11
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=319

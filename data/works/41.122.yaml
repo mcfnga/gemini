@@ -1,11 +1,41 @@
 catnum: "41.122"
-status: draft-pdf
+status: draft-archive
 sort: 1687
 artist_no: 41
 artist: Robert Rauschenberg
+series: Rookery Mounds
 title: Rookery Mounds--Night Tork
 dates:
+  start: "1979"
+  signature: "1979"
   publication: "1979"
+  notes: null
+gemini:
+  work_number: RR79-891
+  sequence_number: "842"
+nga_accession:
+- "1981.5.242"
+specifications: 3-color lithograph
+colors_or_sequence: 1. dark brown (stone - photo-sensitized - tusche, rubbing crayon), 2. beige (aluminum
+  - photo-sensitized), 3. blue (aluminum - photo-sensitized)
+dimensions: 104.1 x 78.7 cm (41 x 31 in.)
+notes_on_dimensions: null
+weight: null
+support: Twinrocker handmade
+edition: 50 plus 11 AP, RTP, PP II, SP, 3 GEL, CI, C
+collaboration:
+  supervision: Timothy Isham, Serge Lozingot, Charles Ritt, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Charles Ritt, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Martin Klein, Mark Stock
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was signed in 1982 by Serge Lozingot and Sidney Felsen.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0061/00611006.jpg
+  count: 1
 source:
   pdf_index: page 57
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1687

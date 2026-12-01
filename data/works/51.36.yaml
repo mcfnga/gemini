@@ -1,11 +1,42 @@
 catnum: "51.36"
-status: draft-pdf
+status: draft-archive
 sort: 2186
 artist_no: 51
 artist: Frank Stella
+series: V Series
 title: Quathlamba II
 dates:
+  start: "1967"
+  signature: "1968"
   publication: "1968"
+  notes: null
+gemini:
+  work_number: FS67-156
+  sequence_number: "80"
+nga_accession:
+- "1991.74.224"
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum) 1. metallic green gray silver, 2. metallic gold, 3. metallic brown, 4.
+  varnish
+dimensions: 41.3 x 73.3 cm (16 1/4 x 28 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Lowell
+edition: 100 plus 16 AP, 7 TP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Daniel Gualdoni, George Page, James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0075/00751010.jpg
+  count: 1
 source:
   pdf_index: page 73
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2186

@@ -1,11 +1,40 @@
 catnum: "28.130"
-status: draft-pdf
+status: draft-archive
 sort: 804
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: (MOCA Print)
 dates:
+  start: "1983"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: EK83-1029
+  sequence_number: "1149"
+nga_accession:
+- "1988.74.85"
+specifications: 1-color lithograph
+colors_or_sequence: 1. blue (aluminum - photo)
+dimensions: 73.7 x 106.7 cm (29 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 250 plus 43 AP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, James Reid
+  edition_printing: Krystine Graziano, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0035/00351006.jpg
+  count: 1
 source:
   pdf_index: page 27
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=804

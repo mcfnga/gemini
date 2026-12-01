@@ -1,11 +1,41 @@
 catnum: "18.50"
-status: draft-pdf
+status: draft-archive
 sort: 358
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Fragrant Breath
 dates:
+  start: "1982"
+  signature: "1983"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: SF82-1066
+  sequence_number: "1154"
+nga_accession:
+- "1989.55.24"
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum - tusche wash) 1. black (plate A), 2. silver black (plate B)
+dimensions: 152.4 x 127.0 cm (60 x 50 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 22 plus 10 AP, RTP, PPII, 3 GEL, CTP, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Chris Sukimoto
+  edition_printing: Serge Lozingot, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0015/00151012.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=358

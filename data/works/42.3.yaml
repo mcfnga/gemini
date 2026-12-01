@@ -1,11 +1,44 @@
 catnum: "42.3"
-status: draft-pdf
+status: draft-archive
 sort: 1827
 artist_no: 42
 artist: Dorothea Rockburne
+series: null
 title: Devine Ray
 dates:
+  start: "1980"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: DR81-1019
+  sequence_number: "1096"
+nga_accession:
+- "1988.74.128"
+specifications: 9-color lithograph
+colors_or_sequence: (aluminum) 1. blue (line - front), 2. blue green (wash - front), 3. red (wash - back),
+  4. red (wash - front), 5. purple (wash - back), 6. red (flat - front), 7. purple (flat - front), 8.
+  green (flat - back), 9. red (flat - back)
+dimensions: 101.6 x 88.9 cm (40 x 35 in.)
+notes_on_dimensions: null
+weight: null
+support: Transpagra mounted on 100% ragboard
+edition: 44 plus 12 AP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Christine Fox, Krystine Graziano, Alan Holoubek, James Reid, Sarah Todd
+  edition_printing: Alan Holoubek, Chris Sukimoto, Sarah Todd, Anthony Zepeda
+  edition_production: null
+fabrication_notes: The Transpagra paper was printed on both sides and then cut, folded, and mounted onto
+  100% ragboard by Sarah Todd.
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © 2011 Dorothea Rockburne / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive:
+  - d0065/00651019.jpg
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1827

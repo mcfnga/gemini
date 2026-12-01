@@ -1,11 +1,50 @@
 catnum: "31.88"
-status: draft-pdf
+status: draft-archive
 sort: 1061
 artist_no: 31
 artist: Roy Lichtenstein
+series: Landscapes
 title: Road Before the Forest
 dates:
+  start: "1985"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RL85-1119
+  sequence_number: "1255"
+nga_accession:
+- "1989.55.47"
+specifications: 27-color lithograph, woodcut, and screenprint
+colors_or_sequence: 1. light green/light orange (aluminum), 2. medium green (aluminum), 3. transparent
+  blue (aluminum), 4. dark blue (aluminum), 5. medium green/salmon/medium red (woodblock), 6. green (woodblock),
+  7. Bocour blue/light blue (woodblock), 8. blue (woodblock), 9. black (woodblock - key block), 10. yellow
+  (screen), 11. transparent salmon (screen), 12. salmon (screen), 13. gray (screen), 14. transparent light
+  blue, 15. green (screen), 16. light blue (screen), 17. green (screen), 18. transparent black (screen),
+  19. black (screen), 20. transparent copper (screen), 21. copper (screen), 22. black (screen), 23. yellow
+  (screen)
+dimensions: 101.8 x 140.5 cm (40 1/16 x 55 5/16 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, 3 GEL, 5 SP, C
+collaboration:
+  supervision: Alan Holoubek, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Totti D'Angelo, Kenneth Farley, Alan Holoubek, James McGowan, Ronald McPherson,
+    Anthony Zepeda
+  edition_printing: Totti D'Angelo, Kenneth Farley, Alan Holoubek, Kevin Kennedy, Serge Lozingot, James
+    McGowan, Ronald McPherson, James Reid, Thomas Stubbs, Chris Sukimoto, Hope Weiss, Anthony Zepeda
+  edition_production: null
+fabrication_notes: Both the aluminum plates and the screens were created using powdered pigment with magna
+  medium applied to vellum, exposed in direct contact to positive photo plates and photo-sensitive screens.
+  The woodblocks were 5/8 in. 12-ply Finnish Birch.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431019.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1061

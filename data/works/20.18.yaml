@@ -1,11 +1,47 @@
 catnum: "20.18"
-status: draft-pdf
+status: draft-archive
 sort: 401
 artist_no: 20
 artist: Robert Graham
+series: null
 title: Untitled
 dates:
+  start: "1982"
+  signature: "1983"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: RG82-24
+  sequence_number: "1137"
+nga_accession: []
+specifications: Porcelain edition sculpture
+colors_or_sequence: null
+dimensions: 29.8 x 21.6 x 21.6 cm (11 3/4 x 8 1/2 x 8 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 7 unique works
+collaboration:
+  supervision: Sidney Felsen, Mineo Mizuno
+  experimentation_development: Mineo Mizuno
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Mineo Mizuno
+fabrication_notes: A cylinder was hand-thrown on a potter's wheel, then cast in plaster. Cylinders were
+  slip cast from the plaster mold. The head and body parts were slip cast from plaster molds that were
+  derived from the artist's wax originals. The body parts were joined to the cylinder with slip. Each
+  cylinder was fired at cone 7 (2250° F). Each piece consists of unique combinations of glazed and unglazed
+  sections. The white glazed sections consist of the porcelain clay body with a clear gloss ceramic glaze
+  sprayed on the surface and glaze-fired at cone 4 (1950° F). The black glazed sections consist of the
+  porcelain clay body with black oxide sprayed on the surface followed by a clear gloss ceramic glaze
+  and glaze-fired at cone 4 (1950° F). The head was joined to the top of the cylinder with epoxy.
+remarks: A signature plaque was adhered to the underside of each sculpture. Cancellation is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0017/00171006.jpg
+  - d0017/00171007.jpg
+  count: 2
 source:
   pdf_index: page 14
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=401

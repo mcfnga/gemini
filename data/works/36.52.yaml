@@ -1,11 +1,39 @@
 catnum: "36.52"
-status: draft-pdf
+status: draft-archive
 sort: 1433
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: Holding Hands All Thumbs
 dates:
+  start: "1998"
+  signature: "1998"
   publication: "1998"
+  notes: null
+gemini:
+  work_number: BN98-3268
+  sequence_number: "1754"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper)
+dimensions: 56.5 x 70.5 cm (22 1/4 x 27 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Gravure
+edition: 50 plus 10 AP, TP, RTP, PP II, 3 GEL, 10 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid, Matthew Jackson
+  edition_printing: Matthew Jackson
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 48
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1433

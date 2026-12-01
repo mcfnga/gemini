@@ -1,11 +1,50 @@
 catnum: "31.85"
-status: draft-pdf
+status: draft-archive
 sort: 1058
 artist_no: 31
 artist: Roy Lichtenstein
+series: Landscapes
 title: Seascape
 dates:
+  start: "1985"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RL85-1116
+  sequence_number: "1252"
+nga_accession:
+- "1989.55.46"
+specifications: 29-color lithograph, woodcut, and screenprint
+colors_or_sequence: 1. sand/orange (aluminum), 2. light orange/light yellow (aluminum), 3. gray/brown
+  (aluminum), 4. transparent blue (aluminum), 5. blue (aluminum), 6. blue/light blue/blue/medium green
+  (wood block), 7. black (wood block - key block), 8. transparent green (screen), 9. transparent light
+  blue (screen), 10. green (screen), 11. light blue (screen), 12. transparent black (screen), 13. black
+  (screen), 14. yellow (screen), 15. light yellow (screen), 16. transparent light Cerulean blue (screen),
+  17. light Sienna (screen), 18. Cerulean blue (screen), 19. red (screen), 20. red (screen), 21. transparent
+  red (screen), 22. silver (screen), 23. Cerulean blue (screen)
+dimensions: 102.2 x 140.7 cm (40 1/4 x 55 3/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, 3 GEL, 3 PP, 3 SP, C
+collaboration:
+  supervision: Alan Holubek, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Margot Andrew, Totti D'Angelo, Kenneth Farley, Mike Harrigan, Alan Holubek, Katherine
+    Leighnor, Serge Lozingot, James McGowan, Ronald McPherson, James Reid, Chris Sukimoto, Hope Weiss,
+    Anthony Zepeda
+  edition_printing: Totti D'Angelo, Krystine Graziano, Serge Lozingot, Edan McPherson, Ronald McPherson
+  edition_production: null
+fabrication_notes: Both the aluminum plates and the screens were created using powdered pigment with magna
+  medium applied to vellum, exposed in direct contact to positive photo plates and photo-sensitive screens.
+  The woodblocks were 5/8 in. 12-ply Finnish Birch.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431016.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1058

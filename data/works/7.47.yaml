@@ -1,11 +1,52 @@
 catnum: "7.47"
-status: draft-pdf
+status: draft-archive
 sort: 120
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Art is for the Spirit
 dates:
+  start: "1988"
+  signature: "1989"
   publication: "1989"
+  notes: null
+gemini:
+  work_number: JB88-5186
+  sequence_number: "1399"
+nga_accession:
+- "2000.177.1"
+specifications: 32-color screenprint
+colors_or_sequence: (screen) 1. medium brown (background), 2. dark purple (background), 3. gloss black
+  (background), 4. flat black, (background), 5. deep red (background), 6. yellow (lettering), 7. transparent
+  white (light burst), 8. white (light burst), 9. dark blue and medium blue (blend on large planet), 10.
+  green (continents on large planet), 11. transparent blue (oceans on large planet), 12. reddish brown
+  (continents on large planet), 13. peach tone (skin on figure), 14. khaki brown (pants), 15. purple (shirt),
+  16. black (hair), 17. gray (rendering on figure), 18. red (rendering on figure, 19. blue (rendering
+  on figure), 20. white (symbol on shirt), 21. magenta (ringed planet), 22. dark blue (ringed planet),
+  23. silver (ring on planet), 24. light blue (small planet), 25. medium blue (small planet), 26. white
+  (white planet), 27. silver (white planet), 28. dark brown (white planet), 29. light brown (white planet),
+  30. reddish brown (bottom left dot), 31. light green (top right dot), 32. yellow green (top right dot)
+dimensions: 121.0 x 96.8 cm (47 5/8 x 38 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper Technologies, Inc. Supra 100
+edition: 85 plus 10 AP, 3 TP, CTP, RTP, PPII, 3 GEL, 3 SP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Eric Garding, Kenneth Herrand, Ronald McPherson
+  edition_printing: Eric Garding, Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: Each print is numbered consecutively with a 7-digit "Borofsky number," conceived by the artist
+  and utilized in many of his Gemini works. Borofsky numbers 3143001 through 3143104 are associated with
+  this edition. TP1 through TP3 do not have Borofsky numbers. The same elements were used in JB86-83 through
+  JB86-155. No cancellation proof exists. The screen was washed out at completion of edition printing.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0094/00941003.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=120

@@ -1,11 +1,43 @@
 catnum: "24.4"
-status: draft-pdf
+status: draft-archive
 sort: 558
 artist_no: 24
 artist: Bryan Hunt
+series: null
 title: Untitled (Candlestick)
 dates:
+  start: "1986"
+  signature: null
   publication: "1987"
+  notes: Signature date is not applicable.
+gemini:
+  work_number: BH86-2148
+  sequence_number: "1323"
+nga_accession: []
+specifications: Edition sculpture in steel and copper with lead solder
+colors_or_sequence: null
+dimensions: 49.5 x 13.3 x 13.3 cm (19 1/2 x 5 1/4 x 5 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 200 plus 24 AC
+collaboration:
+  supervision: Stanley Grinstein, Joseph Helman
+  experimentation_development: Bryan Hunt
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Mari Andrews, Stanley Grinstein, Joseph Helman, David Henderson, Warren Kloner
+fabrication_notes: Twelve 1/8-in. bright steel rods were joined with the ends of the rods flattened at
+  the bottom and bent to a 90 degree angle to form the base of the candlestick. All the joints were braised.
+  A .025 in. concave copper disk was lead-soldered and attached to wires with a screw-on collar. At the
+  joint of rods and copper, 3/32 in. tin solder was wound on the outside surface of the copper and glued
+  to it. The steel was finished with gun bluing and the whole piece was coated with Incralac.
+remarks: Cancellation is not applicable.
+copyright_line: © 2011 Bryan Hunt / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0025/00251013.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=558

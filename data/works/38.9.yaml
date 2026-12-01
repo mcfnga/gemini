@@ -1,11 +1,42 @@
 catnum: "38.9"
-status: draft-pdf
+status: draft-archive
 sort: 1471
 artist_no: 38
 artist: Claes Oldenburg
+series: Notes
 title: Untitled (Tar Pits)
 dates:
+  start: "1968"
+  signature: "1968"
   publication: "1968"
+  notes: null
+gemini:
+  work_number: CO68-185
+  sequence_number: "112"
+nga_accession:
+- "1981.5.225"
+specifications: 6-color lithograph
+colors_or_sequence: (aluminum) 1. yellow, 2. deep red, 3. yellow green, 4. dark brown, 5. orange black,
+  6. orange red
+dimensions: 57.6 x 40.0 cm (22 11/16 x 15 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 100 plus 15 AP, 5 TP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb assisted by Daniel Gualdoni
+  edition_production: null
+fabrication_notes: null
+remarks: This is one sheet from a portfolio of 12 color prints and 13 pages of text plus title and colophon
+  pages in a handmade folio with text in letterpress.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0092/00921015.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1471

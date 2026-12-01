@@ -1,11 +1,43 @@
 catnum: "41.214"
-status: draft-pdf
+status: draft-archive
 sort: 1779
 artist_no: 41
 artist: Robert Rauschenberg
+series: Speculations
 title: Residence (Speculations)
 dates:
+  start: "1994"
+  signature: null
   publication: "1997"
+  notes: null
+gemini:
+  work_number: RR94-5211
+  sequence_number: "1712"
+nga_accession: []
+specifications: 21-color screenprint
+colors_or_sequence: (screen) 1. magenta (rooster), 2. yellow (rooster), 3. cyan (rooster), 4. black (rooster),
+  5. sepia (spot color), 6. gray (spot color), 7. gray (spot color), 8. magenta (firemen), 9. yellow (firemen),
+  10. cyan (firemen), 11. black (firemen), 12. sepia (spot color), 13. magenta (lamps), 14. yellow (lamps),
+  15. cyan (lamps), 16. black (lamps), 17. sepia (spot color), 18. magenta (wash), 19. yellow (wash),
+  20. cyan (wash), 21. sepia (wash)
+dimensions: 177.8 x 81.3 cm (70 x 32 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor 640 gram
+edition: 36 plus 12 AP, RTP, PPII, 2 GEL, C, CI,10 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Hirahara, James Reid
+  edition_printing: Kadie Davison, Richard Kaz
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0080/00801012.jpg
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1779

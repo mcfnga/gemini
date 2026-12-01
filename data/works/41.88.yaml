@@ -1,11 +1,47 @@
 catnum: "41.88"
-status: draft-pdf
+status: draft-archive
 sort: 1653
 artist_no: 41
 artist: Robert Rauschenberg
+series: Hoarfrost Editions
 title: Ringer
 dates:
+  start: "1974"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RR74-686
+  sequence_number: "569"
+nga_accession:
+- "1981.5.79"
+specifications: Offset lithograph and screenprint transferred to a collage of paper bag and fabric
+colors_or_sequence: null
+dimensions: 177.8 x 91.4 cm (70 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper bag, cheesecloth, China silk, silk, and satin
+edition: 31 plus 10 AP, 5 TP, RTP, PP II, 3 GEL, Master Proof, CI
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Robert Bigelow, Daniel Freeman
+  edition_printing: Robert Bigelow assisted by Edward Hamilton, Edward Henderson, Anthony Zepeda
+  edition_production: null
+fabrication_notes: 'The master proof was assembled by the artist and became the guide for the printers''
+  right to print proof. The process sequence is as follows: 1. an image of mounds of pigment printed in
+  offset was transferred to cheesecloth, 2. an image of a bull printed in offset and screenprint and an
+  image of a shell printed in offset were transferred to satin, cheescloth, and China silk, 3. satin,
+  cheesecloth, China silk, and a paper bag were glued with acrylic polymer matte medium; newspaper imagery
+  was transferred to layers of fabric including cheesecloth and China silk, 4. comics imagery was transferred
+  to cheesecloth, satin, and China silk. The two holes at the top right and top left were machine-stitched
+  to accommodate nails for hanging.'
+remarks: Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0059/00591009.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1653

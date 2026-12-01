@@ -1,11 +1,40 @@
 catnum: "31.28"
-status: draft-pdf
+status: draft-archive
 sort: 1001
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Litho/Litho
 dates:
+  start: "1969"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: RL70-329
+  sequence_number: "223"
+nga_accession:
+- "1985.47.120"
+specifications: 4-color lithograph
+colors_or_sequence: 1. yellow (aluminum), 2. red (aluminum), 3. blue (aluminum), 4. black (stone)
+dimensions: 88.9 x 121.9 cm (35 x 48 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 54 plus 7 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb assisted by Andrew Vlady
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0041/00411002.jpg
+  count: 1
 source:
   pdf_index: page 34
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1001

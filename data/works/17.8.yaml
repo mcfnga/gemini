@@ -1,11 +1,42 @@
 catnum: "17.8"
-status: draft-pdf
+status: draft-archive
 sort: 307
 artist_no: 17
 artist: Dan Flavin
+series: null
 title: (for Gina and DeWain) 1
 dates:
+  start: "1986"
+  signature: "1986"
   publication: "1987"
+  notes: null
+gemini:
+  work_number: DF86-3139
+  sequence_number: "1313"
+nga_accession:
+- 1990.27.10.a
+- 1990.27.10.b
+specifications: 1-color relief print
+colors_or_sequence: 1. yellow (copper)
+dimensions: 45.7 x 55.2 cm (18 x 21 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Twinrocker Willow green
+edition: 15 plus 5 AP, OKP, RTP, PPII, 2 GEL, SP, C
+collaboration:
+  supervision: Kenneth Farley
+  experimentation_development: null
+  processing_proofing: Kenneth Farley
+  edition_printing: Kenneth Farley, Diana Kingsley
+  edition_production: null
+fabrication_notes: null
+remarks: Both sides of the sheet are signed images.
+copyright_line: © 2011 Stephen Flavin / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0013/00131004.jpg
+  count: 1
 source:
   pdf_index: page 11
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=307

@@ -1,11 +1,43 @@
 catnum: "28.214"
-status: draft-pdf
+status: draft-archive
 sort: 890
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Untitled
 dates:
+  start: "1996"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: EK96-1401
+  sequence_number: "1702"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. green (aluminum)
+dimensions: 40.6 x 49.5 cm (16 x 19 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 75 plus 14 AP, RTP, PPII, 2 GEL, 15 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Patricia Mitchell, James Reid, Claudio Stickar
+  edition_printing: James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: Cancellation was taken with EK96-1400. The specifications for matting the print were determined
+  by the artist and are to be considered a critical part of the artwork. The print is to be matted in
+  8-ply white ragboard. The mat is to be 3 1/2 inches wide at the top and sides and 4 inches wide at the
+  bottom. There is to be a 1/4-in. float between the print and mat. The mat opening is to have a bevel
+  cut.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0078/00781014.jpg
+  count: 1
 source:
   pdf_index: page 30
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=890

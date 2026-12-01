@@ -1,11 +1,55 @@
 catnum: "31.98"
-status: draft-pdf
+status: draft-archive
 sort: 1071
 artist_no: 31
 artist: Roy Lichtenstein
+series: Imperfect Series
 title: Imperfect 63 3/8" x 88 7/8"
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: RL87-1157
+  sequence_number: "1365"
+nga_accession:
+- "1991.74.153"
+specifications: 23-color woodcut, screenprint, and collage
+colors_or_sequence: 1. Cadmium deep red (woodblock - puzzle piece block), 2. medium green (woodblock -
+  puzzle piece block), 3. light yellow (woodblock - puzzle piece block), 4. purple (woodblock - puzzle
+  piece block), 5. black (woodblock - key block), 6. black (woodblock - overprint), 7. red (photo screen),
+  8. black (photo screen), 9. black (photo screen) 10. clearcoat (hand-cut stencil - photo screen), 11.
+  clearcoat (screen - underprint), 12. silver (screen - hand-cut stencil), 13. silver (screen - hand-cut
+  stencil - 1st overprint), 14. silver (screen - hand-cut stencil - 2nd overprint),15. silver (screen
+  - hand-cut stencil - 2nd overprint), 16. silver (screen - hand-cut stencil - 3rd overprint), 17. silver
+  (screen - hand-cut stencil - 1st overprint), 18. silver (screen - hand-cut stencil - 2nd overprint),
+  19. silver (screen - hand-cut stencil - 3rd overprint), 20. silver (screen - hand-cut stencil), 21.
+  silver (screen - hand-cut stencil - 1st overprint), 22. silver (screen - hand-cut stencil - 2nd overprint),
+  23. silver (screen - hand-cut stencil - 3rd overprint)
+dimensions: 161.0 x 225.7 cm (63 3/8 x 88 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper Technologies, Inc. Supra 100 3-ply
+edition: 45 plus 14 AP, RTP, PP II, 3 GEL, 6 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Dierdre Austin, Kenneth Farley, Diana Kingsley, Serge Lozingot, Ryu Okabayashi,
+    Michelle Ries, Claudio Stickar, James Reid
+  edition_printing: Stanley Baden, Kenneth Herrand, Robert Hollister, Diana Kingsley, Larry Mantello,
+    James McGowan, Ronald McPherson, Ryu Okabayashi, William Padien, James Reid, Michelle Ries, Kieth
+    Stevens, Hope Weiss
+  edition_production: null
+fabrication_notes: The Supra 100 paper was laminated with a screenprinted adhesive and adhered under pressure
+  to create a 3-ply sheet of paper. Each sheet has an additional screenprinted coating on the reverse
+  for stabilization.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441009.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1071

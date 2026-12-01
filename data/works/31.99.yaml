@@ -1,11 +1,56 @@
 catnum: "31.99"
-status: draft-pdf
+status: draft-archive
 sort: 1072
 artist_no: 31
 artist: Roy Lichtenstein
+series: Imperfect Series
 title: Imperfect Diptych 57 7/8" x 93 3/4"
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: RL87-1158
+  sequence_number: "1366"
+nga_accession:
+- "1991.74.154"
+specifications: 21-color woodcut, screenprint, and collage
+colors_or_sequence: 1. green (woodblock - keyline), 2. blue (woodblock - keyline), 3. beige (woodblock
+  - puzzle piece block), 4. pink (woodblock - puzzle piece block), 5. gray (woodblock - puzzle piece block),
+  6. dark red (woodblock - puzzle piece block), 7. yellow (woodblock - puzzle piece block), 8. green (woodblock
+  - puzzle piece block), 9. blue (woodblock - puzzle piece block), 10. black (woodblock - keyline), 11.
+  black (woodblock - keyline), 12. clearcoat (hand-cut stencil - photo screen), 13. clearcoat (hand-cut
+  stencil - photo screen), 14. clearcoat (hand-cut stencil - photo screen), 15. clearcoat (hand-cut stencil
+  - photo screen), 16. blue (photo screen), 17. blue (photo screen), 18. blue (photo screen), 19. red
+  (photo screen), 20. silver Mylar collage, 21. galvanized Mylar (collage)
+dimensions: 147.0 x 238.1 cm (57 7/8 x 93 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Archivart rag board, 4-ply
+edition: 45 plus 14 AP, RTP, PP II, 3 GEL, 7 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Barrie Gosho, Serge Lozingot, James Reid, Michelle Reis, Andrew
+    Rubin
+  edition_printing: Stanley Baden, Kenneth Farley, Kenneth Herrand, Serge Lozingot, Larry Mantello, James
+    McGowan, Ronald McPherson, William Padien, Michelle Ries, Andrew Rubin, Kieth Stevens, Hope Weiss
+  edition_production: null
+fabrication_notes: The woodblocks were 12-ply Baltic Birch. For the 20th printing, the silver Mylar collage,
+  5 mil metalized Mylar was coated on the reverse with a pressure-sensitive adhesive and silicone release
+  paper. A protective clearcoat was screenprinted on the surface. The print has hand-cut Mylar that was
+  applied. For the 21st printing, the metalized Mylar was coated on the reverse with a pressure-sensitive
+  adhesive and silicone release paper. The surface has a screenprinted clearcoat and a silver photo screen
+  printed from a Mylar rubbing. The print was screenprinted with a clearcoat and the handcut Mylar was
+  applied and run through the litho press under pressure. Archivart 4-ply rag board has a screenprinted
+  coating on the reverse for stabilization.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441010.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1072

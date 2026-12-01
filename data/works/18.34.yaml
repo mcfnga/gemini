@@ -1,11 +1,56 @@
 catnum: "18.34"
-status: draft-pdf
+status: draft-archive
 sort: 342
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Living in Our Own Light
 dates:
+  start: "1976"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: SF76-800
+  sequence_number: "753"
+nga_accession:
+- "1985.47.43"
+- "1985.47.44"
+- "1985.47.45"
+- "1985.47.46"
+- "1985.47.47"
+- "1985.47.48"
+specifications: 6-panel lithograph, each panel printed with a 3-color rainbow roll
+colors_or_sequence: '(aluminum) 1. top left panel: black, silver/black, silver; 2. top center panel: black,
+  black/blue/silver, blue/silver; 3. top right panel: black, maroon/black/silver, maroon/silver; 4. bottom
+  left panel: black, yellow/black/silver, yellow/silver, 5. bottom center panel: black, brown/black/silver,
+  brown/silver; 6. bottom right panel: black, green/black/silver, green/silver'
+dimensions: 223.5 x 274.3 cm (88 x 108 in.)
+notes_on_dimensions: The above dimensions are for the assembled lithograph. Panels are placed touching
+  in two rows over and under, each row containing 3 panels side by side. Individual panels measure 44
+  x 36 in. Trial proof I, trial proof II, and trial proof III, are 6 panels each measuring 46 x 36 in.
+  Trial proof IV and trial proof V are each 1 piece of paper measuring 36 x 75 3/4 in. Trial proof VI
+  and trial proof VII are each 1 piece of paper measuring 36 x 75 3/4 in. Trial proof VIII is 1 piece
+  of paper measuring 46 x 36 in.
+weight: null
+support: Arches 88
+edition: 20 plus 6 AP, 8 TP, RTP, PPII, 2 GEL
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Serge Lozingot, Mark Stock, James Webb, Anthony Zepeda
+  edition_printing: James Webb, Anthony Zepeda, Mark Stock, Edward Henderson
+  edition_production: null
+fabrication_notes: null
+remarks: Plates for the top right panel and the bottom left panel were also used for SF76-801. Plates
+  for the top center panel and the bottom center panel were also used for SF76-802. Plates for the top
+  left panel and the bottom right panel were also used for SF76-803.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0014/00141016.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=342

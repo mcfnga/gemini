@@ -1,11 +1,40 @@
 catnum: "28.39"
-status: draft-pdf
+status: draft-archive
 sort: 713
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Yellow
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: EK73-645
+  sequence_number: "587"
+nga_accession:
+- "1983.71.20"
+specifications: 1-color lithograph
+colors_or_sequence: 1. yellow (aluminum - from hand-cut negative)
+dimensions: 98.1 x 96.5 cm (38 5/8 x 38 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 48 plus 11 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Ronald McPherson, Charles Ritt
+  edition_printing: Charles Ritt assisted by Barbara Thomason
+  edition_production: null
+fabrication_notes: null
+remarks: The same element was used for EK74-677 and EK74-678.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0031/00311014.jpg
+  count: 1
 source:
   pdf_index: page 24
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=713

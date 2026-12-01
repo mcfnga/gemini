@@ -1,11 +1,42 @@
 catnum: "55.6"
-status: draft-pdf
+status: draft-archive
 sort: 2253
 artist_no: 55
 artist: Allen Ginsberg
+series: null
 title: Harry Smith's Birthday Party
 dates:
+  start: "1996"
+  signature: null
   publication: "1998"
+  notes: Estate-stamped 1998.
+gemini:
+  work_number: AG96-5240
+  sequence_number: "1750"
+nga_accession: []
+specifications: 2-color lithograph and screenprint
+colors_or_sequence: 1. black (photo plate), 2. black (screen)
+dimensions: 81.9 x 62.2 cm (32 1/4 x 24 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 39 plus 8 AP, RTP, PPII, 2 GEL, 2 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid
+  edition_printing: Kadie Davison, Paul Gellman, Richard Kaz, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: James Reid was given a verbal approval on the right to print proof by telephone from Allen Ginsberg
+  in August 1996. Allen Ginsberg died on April 5, 1997, which was prior to the signing of the right to
+  print proof, the edition, and the documentation sheet. On January 14, 1998, the complete edition was
+  numbered by Gemini and screenprinted with an estate stamp authorized by the Allen Ginsberg Trust.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0078/00781010.jpg
+  count: 1
 source:
   pdf_index: page 76
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2253

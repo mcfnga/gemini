@@ -1,11 +1,44 @@
 catnum: "18.27"
-status: draft-pdf
+status: draft-archive
 sort: 335
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Always In and Out of Need
 dates:
+  start: "1975"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: SF75-726
+  sequence_number: "706"
+nga_accession:
+- "1983.71.6"
+specifications: 15-color lithograph
+colors_or_sequence: (stone) 1. blue/black (#8), green/black (#5), gray/silver (#5), red/maroon/black (#9),
+  brown black (#1), red/maroon/black (#6), gray/black (#4), green (#7), dark green (#7), blue/black (#2),
+  gray/black (#4), gray/silver (#3), gray/silver (#3), gray/silver (#3), black (#2)
+dimensions: 96.5 x 205.7 cm (38 x 81 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 35 plus 10 AP, 3 TP, 6 CTP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot and James Webb
+  edition_printing: Serge Lozingot assisted by James Webb
+  edition_production: null
+fabrication_notes: All of the stones were created using tusche wash.
+remarks: 'Cancellation was documented with SF75-729. There were 9 stones used for this print. Five of
+  them, stones #1 through #5, were also used for SF75-727 and SF75-729. Stone #6 was also used for SF75-727.'
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0014/00141012.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=335

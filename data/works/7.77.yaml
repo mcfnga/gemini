@@ -1,11 +1,52 @@
 catnum: "7.77"
-status: draft-pdf
+status: draft-archive
 sort: 150
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Heart Light
 dates:
+  start: "1989"
+  signature: null
   publication: "1991"
+  notes: Works in this edition were signed as fabricated.
+gemini:
+  work_number: JB90-2171
+  sequence_number: "1479"
+nga_accession: []
+specifications: Aluminum edition sculpture with electronic sound and light elements
+colors_or_sequence: null
+dimensions: 243.8 x 104.1 x 88.9 cm (96 x 41 x 35 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 18 plus 4 AC, 3 SP
+collaboration:
+  supervision: Tom Buechele, John Lilly, Octavio Molina
+  experimentation_development: John Lilly
+  processing_proofing: null
+  edition_printing: null
+  edition_production: John Lilly, Thomas Homsher, Michael Zarembsky of Practical Devices Inc.
+fabrication_notes: The fabrication of the sculpture began with the recording and transfer of the artist's
+  heartbeat to an E-prom electronic chip as digital information. A circuit board was produced to feed
+  the information to an audio amplifier connected to a 12" sub-woofer speaker and a neon exciter connected
+  to a neon tube. The sub- woofer is located in the metal dome at the base, and the neon tube is located
+  in the red, oblong form at the top. The speaker and neon tube emit the pulsing sound and light of the
+  sculpture simultaneously. The sculpture is rated at 110 volts/AC 50/60 hertz. The tripod base and center
+  column are made of aluminum tubing and chrome plated steel. Speaker housing is made of spun aluminum.
+  The wiring is contained in PVC tubing. The speaker is a 12" Pyle-driver brand plastic cone 180 watt
+  8 ohm with a 40 ounce magnet. The oblong form at the top of the sculpture is made of cast polyester
+  resin that slips onto the center column. The neon tube is made of frosted glass and is contained in
+  an acrylic protective sleeve.
+remarks: Each sculpture has electronic boxes that are screenprinted in black with a consecutive set of
+  three 7-digit "Borofsky numbers" that were conceived by the artist and utilized in many of his Gemini
+  works. "Borofsky numbers" 3257437 through 3257511 are associated with this edition. The signature tag
+  is located under the highest numbered electronic box.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0007/00071006.jpg
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=150

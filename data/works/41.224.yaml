@@ -1,11 +1,39 @@
 catnum: "41.224"
-status: draft-pdf
+status: draft-archive
 sort: 1789
 artist_no: 41
 artist: Robert Rauschenberg
+series: L.A. Uncovered
 title: 'L.A. Uncovered # 4'
 dates:
+  start: "1998"
+  signature: "1998"
   publication: "1998"
+  notes: null
+gemini:
+  work_number: RR98-5260
+  sequence_number: "1730"
+nga_accession: []
+specifications: 12-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. gray, 5. black, 6. peach, 7. brown, 8.
+  aqua, 9. warm gray, 10. black, 11. magenta, 12. cyan
+dimensions: 57.1 x 51.4 cm (22 1/2 x 20 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Umbria
+edition: 55 plus 10 AP, TP, RTP, PP II, 3 GEL, 10 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Matthew Jackson, Richard Kaz, James Reid, Aaron Turner
+  edition_printing: Matthew Jackson, Richard Kaz
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1789

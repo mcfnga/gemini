@@ -1,11 +1,43 @@
 catnum: "33.16"
-status: draft-pdf
+status: draft-archive
 sort: 1116
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Fokker DVII Tail
 dates:
+  start: "2001"
+  signature: "2001"
   publication: "2001"
+  notes: Each work is signed when it is fabricated.
+gemini:
+  work_number: MM01-2187
+  sequence_number: "1902"
+nga_accession: []
+specifications: Polished and painted stainless steel
+colors_or_sequence: null
+dimensions: 33.0 x 22.9 x 12.7 cm (13 x 9 x 5 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 25 plus 2 AC, 2 P, RTP, GEL, SP
+collaboration:
+  supervision: James Reid, Richard Kaz
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Sam Bernadeau, Richard Kaz, James Reid
+fabrication_notes: The imagery for this sculpture appears in the print Fokker DVII (MM01-1463). The tail
+  section is cut from a stainless steel rectangle and reattached by welding it into the desired location,
+  slightly off-square. Since the tail is rough cut from the rectangle and then polished, the inserted
+  section is smaller; this creates a "halo" effect around the tail shape. The sculpture’s recto is spray-painted
+  using a palette of 7 automotive lacquers. The verso, as well as the base, remains unpainted. Both surfaces
+  are finished with a high mirror polish.
+remarks: A cancellation procedure is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 38
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1116

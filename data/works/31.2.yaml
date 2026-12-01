@@ -1,11 +1,40 @@
 catnum: "31.2"
-status: draft-pdf
+status: draft-archive
 sort: 975
 artist_no: 31
 artist: Roy Lichtenstein
+series: Cathedral Series
 title: 'Cathedral #2'
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: RL69-226
+  sequence_number: "143"
+nga_accession:
+- "1991.74.141"
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum) 1. red, 2. blue
+dimensions: 123.2 x 82.5 cm (48 1/2 x 32 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 75 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Stuart Henderson assisted by Ronald Adams
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0039/00391017.jpg
+  count: 1
 source:
   pdf_index: page 33
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=975

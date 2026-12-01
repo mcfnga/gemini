@@ -1,11 +1,49 @@
 catnum: "53.1"
-status: draft-pdf
+status: draft-archive
 sort: 2246
 artist_no: 53
 artist: James Turrell
+series: null
 title: Roden Crater
 dates:
+  start: "1986"
+  signature: "1986"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: JT86-2129
+  sequence_number: "1437"
+nga_accession:
+- "2001.74.14"
+specifications: Edition sculpture consisting of a Philippine mahogany box with a topographical model of
+  Roden Crater, dirt from the site, a statement book, and a portfolio
+colors_or_sequence: null
+dimensions: 17.8 x 85.1 x 59.7 cm (7 x 33 1/2 x 23 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: "9"
+collaboration:
+  supervision: Mari Andrews
+  experimentation_development: Jack Brogan, Douglas Parker, John Coy
+  processing_proofing: null
+  edition_printing: Mari Andrews
+  edition_production: Jack Brogan, Douglas Parker, John Coy, Craig Adcock, Ajax Daniels, Mari Andrews
+fabrication_notes: A Philippine mahogany box was fabricated by Jack Brogan to the artist's specifications.
+  The artist's hand made the original model of the crater which was used to cast a fiberglass mold by
+  Jack Brogan. The surface material of red cinder and black silica that had been taken from the actual
+  crater in Arizona was applied to each model by the artist. The drawer contains a title page printed
+  on blue vellum, a table of contents, a site plan printed from an original drawing by the artist, 9 photographs,
+  a colophon page, and a statement book written by Craig Adcock. The aerial photo-mosaic consists of 30
+  collaged photographs taken by the artist with a T-12 camera from a Helio-Courier airplane. These were
+  placed on the inside lid of the box.
+remarks: A brass tag containing the artist's signature is screwed to the front of the box. Cancellation
+  is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0078/00781003.jpg
+  count: 1
 source:
   pdf_index: page 75
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2246

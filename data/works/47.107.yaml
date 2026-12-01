@@ -1,11 +1,40 @@
 catnum: "47.107"
-status: draft-pdf
+status: draft-archive
 sort: 2025
 artist_no: 47
 artist: Richard Serra
+series: null
 title: L.A.9.8.
 dates:
+  start: "1998"
+  signature: "1999"
   publication: "1999"
+  notes: null
+gemini:
+  work_number: RS98-3278
+  sequence_number: "1786"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 flat (sprayed onto entire surface)
+dimensions: 54.6 x 86.4 cm (21 1/2 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin tan 850 gram
+edition: 43 plus 10 AP, RTP, PP II, 3 GEL, 7 SP
+collaboration:
+  supervision: Matthew Jackson, James Reid
+  experimentation_development: null
+  processing_proofing: Matthew Jackson, Richard Kaz, Maureen M. Staley, Aaron Turner, Jennifer Turner
+  edition_printing: Matthew Jackson
+  edition_production: null
+fabrication_notes: null
+remarks: Special proofs 2 through 7 measure 21 1/8 x 33 1/2 in. and are printed on Somerset Velvet white
+  330 gram paper. The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 68
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2025

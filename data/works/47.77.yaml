@@ -1,11 +1,41 @@
 catnum: "47.77"
-status: draft-pdf
+status: draft-archive
 sort: 1995
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Eidid III
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RS90-3185
+  sequence_number: "1557"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper - crayon lift, flat bite, aquatint)
+dimensions: 64.1 x 78.1 cm (25 1/4 x 30 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Murillo
+edition: 54 plus 10 AP, 3 TP, RTP, PP II, 3 GEL, 2 C, 5 SP
+collaboration:
+  supervision: James Reid, Claudio Stickar
+  experimentation_development: null
+  processing_proofing: Mark Mahaffey, Claudio Stickar
+  edition_printing: Mark Mahaffey
+  edition_production: null
+fabrication_notes: null
+remarks: 'The trial proofs vary as follows: TP 1/3 is on Yoshio Kozo and measures 25 1/2 x 30 in.; TP
+  2/3 measures 25 1/4 x 30 3/4 in.; TP3/3 measures 21 x 25 3/4 in.'
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0072/00721004.jpg
+  count: 1
 source:
   pdf_index: page 67
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1995

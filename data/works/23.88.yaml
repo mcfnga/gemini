@@ -1,11 +1,50 @@
 catnum: "23.88"
-status: draft-pdf
+status: draft-archive
 sort: 545
 artist_no: 23
 artist: David Hockney
+series: Some New Prints
 title: Going Out
 dates:
+  start: "1993"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: DH93-1351
+  sequence_number: "1605"
+nga_accession:
+- "2006.120.3"
+specifications: 26-color lithograph and screenprint
+colors_or_sequence: 1. cobalt/ultramarine (aluminum - photo plate), 2. gray (aluminum - photo plate),
+  3. yellow (screen - photo screen, flat), 4. sand (screen - photo screen, flat), 5. green (aluminum -
+  photo plate), 6. green (aluminum - photo plate), 7. red (aluminum - photo plate), 8. black/gray (aluminum
+  - 2-color blend), 9. orange (screen - photo screen), 10. rust (aluminum - photo plate), 11. black (aluminum
+  - photo plate), 12. black (aluminum - photo plate), 13. green (screen - photo screen), 14. beige (screen
+  - photo screen), 15. black (screen - photo screen), 16. yellow (screen - photo screen), 17. orange (screen
+  - photo screen), 18. tan (screen - photo screen), 19. transparent gray (screen - photo screen), 20.
+  transparent white (screen - photo screen), 21. orange (screen - photo screen), 22. blue (screen - photo
+  screen, texture), 23. brown (screen - photo screen), 24. purple (screen - photo screen), 25. transparent
+  blue (screen - photo screen, wash)
+dimensions: 61.6 x 68.6 cm (24 1/4 x 27 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 68 plus 14 AP, TP, WP, 2 CTP, RTP, PPII, 3 GEL, 12 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, Mak Schultz, Claudio Stickar, Laurie Switzer
+  edition_printing: Jennifer Azzarone, Stanley Baden, James Hirahara, Claudio Stickar, Laurie Switzer,
+    Stephanie Wagner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0025/00251001.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=545

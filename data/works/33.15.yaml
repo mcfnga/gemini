@@ -1,11 +1,43 @@
 catnum: "33.15"
-status: draft-pdf
+status: draft-archive
 sort: 1115
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Erotic Fruitos
 dates:
+  start: "1989"
+  signature: "1989"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: MM89-3149
+  sequence_number: "1600"
+nga_accession:
+- "2000.177.43"
+specifications: 10-color intaglio
+colors_or_sequence: (copper) 1. yellow/ochre (liftground, spitbite aquatint), 2. napthol red/vermilion
+  red (liftground, spitbit aquatint), 3. transparent ultramarine blue/purple (spitbite), 4. transparent
+  olive green/viridian green (liftground, spitbite aquatint), 5. brown (liftground, spitbite aquatint)
+dimensions: 121.3 x 90.2 cm (47 3/4 x 35 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 49 plus 10 AP, 2 TP, RTP, PP II, 2 GEL, 4 SP
+collaboration:
+  supervision: Kenneth Farley
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Mark Mahaffey, Phil Silverman, Claudio Stickar
+  edition_printing: Kenneth Farley assisted by Kyle Miltzer
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled. The plate has been held open for use in state
+  editions.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0045/00451018.jpg
+  count: 1
 source:
   pdf_index: page 38
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1115

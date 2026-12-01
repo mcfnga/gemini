@@ -1,11 +1,67 @@
 catnum: "7.46"
-status: draft-pdf
+status: draft-archive
 sort: 119
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Art is for the Spirit
 dates:
+  start: "1988"
+  signature: "1989"
   publication: "1989"
+  notes: null
+gemini:
+  work_number: JB88-167
+  sequence_number: "1398"
+nga_accession:
+- "2000.177.72"
+specifications: Series of 88 unique multicolor screenprints
+colors_or_sequence: null
+dimensions: 170.2 x 138.4 cm (67 x 54 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper Technologies, Inc. Supra 100
+edition: 88 unique prints
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Kenneth Herrand, Ronald McPherson
+  edition_printing: Stanley Baden, Kenneth Herrand, Ronald McPherson.
+  edition_production: null
+fabrication_notes: 'The series consists of 88 unique multicolor screenprints with different border treatments
+  in the following variations: gold leafing (21 prints), silver leafing (49 prints), white enamel (16
+  prints), and 2 prints have no border (see remarks). Screen inks were applied in a variety of colors
+  unique to each print in the edition through an open screen prior to the printing of constant images.
+  The borders were coated with a clear urethane.'
+remarks: 'Each print is numbered consecutively with a 7-digit "Borofsky number," conceived by the artist
+  and utilized in many of his Gemini works. *Numbers in the title change with each work in the edition.
+  Borofsky numbers 3094220 through 3094307 are associated with this edition. Border treatments vary as
+  follows: 3094220 (silver leaf), 221 (gold leaf), 222 (white enamel), 223 (white enamel), 224 (gold leaf),
+  225 (gold leaf), 226 (gold leaf), 227 (gold leaf), 228 (gold leaf) 229 (gold leaf), 230 (gold leaf),
+  231 (gold leaf), 232 (gold leaf), 233 (gold leaf), 234 (gold leaf), 235 (gold leaf), 236 (gold leaf),
+  237 (gold leaf), 238 (gold leaf), 239 (gold leaf), 240 (gold leaf), 241 (gold leaf), 242 (gold leaf),
+  243 gold leaf, 244 (silver leaf), 245 (silver leaf), 246 (silver leaf), 247 (silver leaf), 248 (silver
+  leaf), 249 (silver leaf), 250 (silver leaf), 251 (silver leaf), 252 (silver leaf), 253 (silver leaf),
+  254 (silver leaf), 255 (silver leaf), 256 (silver leaf), 257 (white enamel), 258 (no border), 259 (white
+  enamel), 260 (white enamel), 261 (white enamel), 262 (white enamel), 263 (white enamel), 264 (white
+  enamel), 265 (white enamel), 266 (silver leaf), 267 (silver leaf), 268 (silver leaf), 269 (silver leaf),
+  270 (silver leaf), 271 (silver leaf), 272 (silver leaf), 273 (silver leaf), 274 (silver leaf), 275 (silver
+  leaf), 276 (silver leaf), 277 (silver leaf), 278 (silver leaf), 279 (silver leaf), 280 (silver leaf),
+  281 (silver leaf), 282 (silver leaf), 283 (silver leaf), 284 (silver leaf), 285 (silver leaf), 286 (silver
+  leaf), 287 (silver leaf), 288 (silver leaf), 289 (silver leaf), 290 (silver leaf), 291 (silver leaf),
+  292 (white enamel), 293 (white enamel), 294 (white enamel), 295 (white enamel), 296 (no border), 297
+  (white enamel), 298 (white enamel), 299 (silver leaf), 300 (silver leaf), 301 (silver leaf), 302 (silver
+  leaf), 303 (silver leaf), 303 (silver leaf), 304 (silver leaf), 305 (silver leaf), 306 (silver leaf),
+  307 (silver leaf). Sizes vary on the following prints: 3094257 (64" x 51 /2"), 258 (60 1/2" x 48"),
+  267 (66 1/4" x 53 1/4"), 284 (66" x 53 1/4"), 286 (64 1/2" x 52), 298 (52 1/4" x 65"), 296 (60 1/4"
+  x 48" - image is printed to the edge of the paper). No cancellation proof exists. The screen was washed
+  out at completion of edition printing.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0005/00051015.jpg
+  - d0005/00051016.jpg
+  count: 2
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=119

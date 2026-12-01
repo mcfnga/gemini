@@ -1,11 +1,49 @@
 catnum: "31.80"
-status: draft-pdf
+status: draft-archive
 sort: 1053
 artist_no: 31
 artist: Roy Lichtenstein
+series: Paintings Series
 title: Two Paintings
 dates:
+  start: "1983"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: RL83-1084
+  sequence_number: "1144"
+nga_accession:
+- "1986.90.21"
+specifications: 9-color woodcut, lithograph, screenprint, and collage
+colors_or_sequence: 1. hansa yellow light (aluminum - photo flat), 2. pink (aluminum - photo flat), 3.
+  red (aluminum - photo), 4.blue/light blue (wood block - 12-ply), 5. green (wood block - 12-ply), 6.
+  red (wood block - 12-ply), 7. black (wood block - 11-ply - key block), 8. silver (screen), 9. silver
+  foil (collage)
+dimensions: 116.2 x 99.1 cm (45 3/4 x 39 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Krystine Graziano, Ronald McPherson, Doris Simmelink, Chris Sukimoto,
+    Anthony Zepeda
+  edition_printing: Krystine Graziano, Richard Hammond, Kevin Kennedy, Ronald McPherson, James Reid, Anthony
+    Zepeda
+  edition_production: null
+fabrication_notes: 'The wood block was Baltic Birch. The 8th printing, the silver screenprint, consisted
+  of 5 printings: 2 flat white, 1 gloss white, and 2 silver. For the 9th printing, the silver foil, 2
+  mil clear Mylar was coated with acrylic pressure-sensitive adhesive and then a release paper. Using
+  a hot-stamping, metallic foil was rolled onto the Mylar. The foil was then die-cut, hand-applied and
+  run through the litho press.'
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431011.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1053

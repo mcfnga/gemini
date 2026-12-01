@@ -1,11 +1,44 @@
 catnum: "38.62"
-status: draft-pdf
+status: draft-archive
 sort: 1524
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Thrown Ink Bottle with Fly and Dropped Quill
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: CO90-1230
+  sequence_number: "1523"
+nga_accession: []
+specifications: 6-color lithograph
+colors_or_sequence: (aluminum) 1. transparent light blue (flat), 2. dark blue (wash), 3. light gray (flat),
+  4. dark gray (wash), 5. royal blue (flat), 6. black (line)
+dimensions: 114.3 x 88.9 cm (45 x 35 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 75 plus 18 AP, 2 TP, 6 CTP, RTP, PP II, 3 GEL, C, 8 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Baughman, Michael Cascadden, Kenneth Farley, Mark Mahaffey, James Reid, Carmen
+    Schilaci, Claudio Stickar
+  edition_printing: Carmen Schilaci assisted by Stanley Baden
+  edition_production: null
+fabrication_notes: null
+remarks: 'Paper and dimensions of the trial proofs and color trial proofs vary as follows: TP 1/2 John
+  Koller HMP white paper (46 1/2 x 32 1/2 in.), TP 2/2 Rives BFK white paper (45 x 35 in.), CTP 1/6 Arches
+  Cover white paper (41 3/4 x 34 3/8 in.), and CTP 2/6 through CTP 6/6 John Koller HMP white (46 1/2 x
+  32 1/2 in.).'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0053/00531018.jpg
+  count: 1
 source:
   pdf_index: page 51
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1524

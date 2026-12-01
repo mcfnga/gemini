@@ -1,11 +1,39 @@
 catnum: "47.110"
-status: draft-pdf
+status: draft-archive
 sort: 2028
 artist_no: 47
 artist: Richard Serra
+series: null
 title: T.E. Siegen
 dates:
+  start: "1998"
+  signature: "1999"
   publication: "1999"
+  notes: SP5/5 was signed 2000.
+gemini:
+  work_number: RS98-3291
+  sequence_number: "1789"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 flat (sprayed onto entire surface)
+dimensions: 151.1 x 121.0 cm (59 1/2 x 47 5/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin tan 850 gram
+edition: 40 plus 10 AP, RTP, PP II, 2 GEL, 5 SP
+collaboration:
+  supervision: Matthew Jackson, James Reid
+  experimentation_development: null
+  processing_proofing: Matthew Jackson, Carmen Schilaci
+  edition_printing: Matthew Jackson, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 68
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2028

@@ -1,11 +1,45 @@
 catnum: "18.56"
-status: draft-pdf
+status: draft-archive
 sort: 364
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Untitled
 dates:
+  start: "1984"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: SF84-3127
+  sequence_number: "1599"
+nga_accession:
+- "2000.177.105"
+specifications: 7-color aquatint
+colors_or_sequence: (copper) 1. black, 2. metallic gray, 3. light gray, 4. dark brown, 5. green, 6. medium
+  gray, 7. blue gray
+dimensions: 107.6 x 75.9 cm (42 3/8 x 29 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Zerkall Copperplate deluxe
+edition: 23 plus 6 AP, TP, 4 CTP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Kenneth Farley
+  experimentation_development: null
+  processing_proofing: Kenneth Farley
+  edition_printing: Kenneth Farley
+  edition_production: null
+fabrication_notes: All colors were printed in one press run.
+remarks: 'The color trial proofs measure as follows: color trial proof 1: 42 5/8 x 30 1/4 in., color trial
+  proof 2: 42 1/8 x 30 1/4 in., color trial proof 3: 42 1/8 x 29 1/2 in., and color trial proof 4: 42
+  1/4 x 29 1/2 in. Although the plate was destroyed, no cancellation proof exists. The same plate was
+  used for SF84-3126.'
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0015/00151018.jpg
+  count: 1
 source:
   pdf_index: page 13
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=364

@@ -1,11 +1,42 @@
 catnum: "18.7"
-status: draft-pdf
+status: draft-archive
 sort: 315
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Yunan State I
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: SF71-407A
+  sequence_number: "315"
+nga_accession:
+- "1991.74.33"
+specifications: 5-color lithograph
+colors_or_sequence: 1. yellow (aluminum), 2. red (stone), 3. magenta (aluminum), 4. green (stone), 5.
+  maroon (stone)
+dimensions: 106.7 x 72.4 cm (42 x 28 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 15 plus 4 AP, 3 TP, RTP
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Lloyd Baggs assisted by Ronald Adams
+  edition_production: null
+fabrication_notes: null
+remarks: The same stones and plates were used for edition printing SF71-405.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0013/00131012.jpg
+  count: 1
 source:
   pdf_index: page 11
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=315

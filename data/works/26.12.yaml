@@ -1,11 +1,42 @@
 catnum: "26.12"
-status: draft-pdf
+status: draft-archive
 sort: 571
 artist_no: 26
 artist: Jasper Johns
+series: Color Numerals Series
 title: Figure 0
 dates:
+  start: "1968"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: JJ68-202
+  sequence_number: "116"
+nga_accession:
+- "1990.71.7"
+specifications: 3-color lithograph
+colors_or_sequence: 1. red/yellow/blue (stone - colors rolled at once with color bleed), 2. transparent
+  red/yellow/blue (aluminum - colors rolled at once with color bleed), 3. opaque white (aluminum)
+dimensions: 96.5 x 78.7 cm (38 x 31 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 40 plus 11 AP, 8 TP, RTP, PPII, 3 GEL, 10 CTP, 4 PP, 2 WP, 2 C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Charles Ritt assisted by Daniel Freeman, James Webb, Richard Wilke
+  edition_production: null
+fabrication_notes: 'A crayon line drawing was printed over the first wash stone printing. Colors read
+  as: top - red, center - yellow, bottom - blue.'
+remarks: The same stone was used for printing the edition JJ68-193.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0025/00251016.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=571

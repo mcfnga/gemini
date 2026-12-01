@@ -1,11 +1,45 @@
 catnum: "26.27"
-status: draft-pdf
+status: draft-archive
 sort: 586
 artist_no: 26
 artist: Jasper Johns
+series: Lead Reliefs
 title: Flag
 dates:
+  start: "1968"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: JJ69-219
+  sequence_number: "131"
+nga_accession:
+- "1981.5.103"
+specifications: Lead relief with polystyrene and wood backing in an aluminum frame
+colors_or_sequence: null
+dimensions: 43.2 x 43.2 cm (17 x 17 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 60 plus 10 AP, RTP, 3 GEL
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: null
+  edition_production: null
+fabrication_notes: The models for the reliefs were created by the artist in either wax or plaster. From
+  these models, cast metal and epoxy forming molds were made. Very soft cold-rolled sheet lead (.015)
+  was formed in these molds to create the relief image. After forming, the metal embossment was adhered
+  to rigid polystyrene backings supported with wood. The three layers of materials were encased in a welded
+  aluminum frame. Each lead surface was cleaned to permit natural oxidation through the years.
+remarks: Each original was hand-signed and numbered by the artist with an electric steel stylus. The Gemini
+  chop was hand-stamped into the lead. The cancellation proof is not applicable.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0026/00261009.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=586

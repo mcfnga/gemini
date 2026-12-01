@@ -1,11 +1,43 @@
 catnum: "39.12"
-status: draft-pdf
+status: draft-archive
 sort: 1545
 artist_no: 39
 artist: Ken Price
+series: Interior Series
 title: Chairs, Table, Rug, Cup
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: KP71-5010
+  sequence_number: "335"
+nga_accession:
+- "1983.71.30"
+specifications: 14-color screenprint
+colors_or_sequence: (screen) 1. sign red, 2. purple, 3. transparent purple, 4. blue gray, 5. black, 6.
+  light brown, 7. medium brown, 8. yellow ochre, 9. dark brown, 10. lime green, 11. pink, 12. red, 13.
+  raw umber (photo - half tone), 14. transparent gloss varnish
+dimensions: 130.8 x 105.4 cm (51 1/2 x 41 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 75 plus 9 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Jeffrey Wasserman assisted by Richard Ewen
+  edition_production: null
+fabrication_notes: Each of the first 12 color screens were made from hand-cut stencils. The 13th was from
+  a photo halftone screen made from original art.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0054/00541014.jpg
+  count: 1
 source:
   pdf_index: page 52
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1545

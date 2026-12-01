@@ -1,11 +1,41 @@
 catnum: "23.58"
-status: draft-pdf
+status: draft-archive
 sort: 515
 artist_no: 23
 artist: David Hockney
+series: null
 title: Celia -- Adjusting Her Eyelash
 dates:
+  start: "1979"
+  signature: "1979"
   publication: "1979"
+  notes: null
+gemini:
+  work_number: DH79-904
+  sequence_number: "837"
+nga_accession:
+- "1983.71.9"
+- "1988.74.61"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - litho pencil)
+dimensions: 57.8 x 78.1 cm (22 3/4 x 30 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Twinrocker handmade
+edition: 100 plus 16 AP, RTP, PPII, 3 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Charles Ritt
+  edition_printing: Charles Ritt, Chris Sukimoto
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0023/00231012.jpg
+  count: 1
 source:
   pdf_index: page 18
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=515

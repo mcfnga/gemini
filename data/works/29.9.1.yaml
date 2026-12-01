@@ -1,11 +1,47 @@
 catnum: "29.9.1"
-status: draft-pdf
+status: draft-archive
 sort: 954
 artist_no: 29
 artist: Edward Kienholz and Nancy Reddin Kienholz
+series: null
 title: Coca-Cola
 dates:
+  start: "1979"
+  signature: "1980"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: EdK79-6
+  sequence_number: "894"
+nga_accession: []
+specifications: Series of 12 unique sculptures each consisting of a nickel-plated gasoline can with a
+  Fresnel lens system and a light bulb mounted on a wooden table with a fabric doily and plastic ashtray.
+  A cassette player with tapes is included.
+colors_or_sequence: null
+dimensions: 101.0 x 50.2 x 34.3 cm (39 3/4 x 19 3/4 x 13 1/2 in.)
+notes_on_dimensions: The size listed is approximate and varies among the works in the series.
+weight: null
+support: null
+edition: 12 plus P
+collaboration:
+  supervision: Jeffrey Sanders
+  experimentation_development: Wayne Nielsen, Jeffrey Sanders
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Ole George, Steve Katz, Linda Mack, Wayne Nielsen, Jeffrey Sanders
+fabrication_notes: The materials include a military gasoline can, television knobs, epoxy resin, electrical
+  components, a Fresnel Lens, a cassette tape player, specially produced tape cassettes, nickel plating,
+  and individually selected tables, doilies, and ashtrays. The artist created the original maquette and
+  collaborated with Jeffrey Sanders to develop the twelve nickel-plated pieces. The artist then selected
+  a table, an ashtray, and a doily, combining them to produce twelve individual sculptures. A printed
+  and engraved brass tag was signed by the artist and attached to the back of each sculpture prior to
+  the artist's hand-applying epoxy resin.
+remarks: The image shows Coca-Cola, one from a series of 12 unique works. Cancellation is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0039/00391005.jpg
+  count: 1
 source:
   pdf_index: page 32
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=954

@@ -1,11 +1,41 @@
 catnum: "45.13"
-status: draft-pdf
+status: draft-archive
 sort: 1896
 artist_no: 45
 artist: Ed Ruscha
+series: World Series
 title: It's Recreational
 dates:
+  start: "1982"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: ER82-1037
+  sequence_number: "1008"
+nga_accession:
+- "1988.74.140"
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum - litho crayon and litho pencil) 1. sky blue, 2. light blue, 3. stone process
+  red
+dimensions: 63.5 x 86.4 cm (25 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 40 plus 11 AP, 4 CTP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Alan Holoubek, Yasutoshi Ishibashi
+  edition_printing: Alan Holoubek, Yasutoshi Ishibashi
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0067/00671014.jpg
+  count: 1
 source:
   pdf_index: page 64
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1896

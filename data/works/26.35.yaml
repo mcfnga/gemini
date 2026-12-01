@@ -1,11 +1,42 @@
 catnum: "26.35"
-status: draft-pdf
+status: draft-archive
 sort: 594
 artist_no: 26
 artist: Jasper Johns
+series: Fragment-According to What Series
 title: Leg and Chair
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: JJ71-377
+  sequence_number: "287"
+nga_accession:
+- "1977.72.3"
+specifications: 7-color lithograph printed from stone and aluminum
+colors_or_sequence: 1. black to white (aluminum - blended colors in one printing), 2. black (stone), 3.
+  transparent gray (aluminum), 4. transparent warm gray (aluminum), 5. transparent gray (aluminum), 6.
+  white (aluminum; printed twice), 7. black (aluminum)
+dimensions: 88.9 x 76.2 cm (35 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches
+edition: 68 plus 12 AP, RTP, PPII, 3 GEL, 15 OP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb assisted by Timothy Huchthausen
+  edition_production: null
+fabrication_notes: null
+remarks: Among the 11 other proofs are 2 black proofs of each printing element made on edition paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0026/00261017.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=594

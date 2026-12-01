@@ -1,11 +1,41 @@
 catnum: "4.8"
-status: draft-pdf
+status: draft-archive
 sort: 47
 artist_no: 4
 artist: John Baldessari
+series: null
 title: Two Opponents (Blue & Yellow)
 dates:
+  start: "2004"
+  signature: "2004"
   publication: "2004"
+  notes: null
+gemini:
+  work_number: JBA04-5293
+  sequence_number: "2014"
+nga_accession:
+- "2005.97.1"
+specifications: null
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. black, 5. blue, 6. yellow, 7. green, 8.
+  blue
+dimensions: 30.5 x 30.5 cm (12 x 12 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 165 plus 24 AP, TP, RTP, PP II, 2 GEL, 12 SP, 10 PAP, C
+collaboration:
+  supervision: Richard Kaz, Jim Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz
+  edition_printing: Richard Kaz
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit America Coming Together (ACT) to help Democratic candidates
+  from the federal, state, and local levels during the 2004 campaign.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 2
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=47

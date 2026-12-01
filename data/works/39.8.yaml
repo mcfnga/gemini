@@ -1,11 +1,45 @@
 catnum: "39.8"
-status: draft-pdf
+status: draft-archive
 sort: 1541
 artist_no: 39
 artist: Ken Price
+series: Interior Series
 title: Coffee Shop at the Chicago Art Institute
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: KP71-5006
+  sequence_number: "331"
+nga_accession:
+- "1983.71.27"
+specifications: 12-color screenprint
+colors_or_sequence: (screen) 1. light purple (hand-cut stencil), 2. light blue (hand-cut stencil), 3.
+  dark purple (hand-cut stencil), 4. dark blue (hand-cut stencil), 5. light brown (hand-cut stencil),
+  6. medium brown (hand-cut stencil) (hand-cut stencil), 7. ochre (hand-cut stencil), 8. brown ochre (hand-cut
+  stencil), 9. dark brown (hand-cut stencil), 10. light green (hand-cut stencil), 11. light yellow (hand-cut
+  stencil), 12. brown (photo - halftone)
+dimensions: 101.6 x 152.4 cm (40 x 60 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 75 plus 9 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Richard Ewen assisted by Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: Except for the 12th, which was a photo halftone screen made from original art, each
+  of the first 11 color screens were made from hand-cut stencils.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0054/00541010.jpg
+  count: 1
 source:
   pdf_index: page 52
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1541

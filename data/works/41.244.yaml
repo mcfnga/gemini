@@ -1,11 +1,40 @@
 catnum: "41.244"
-status: draft-pdf
+status: draft-archive
 sort: 1809
 artist_no: 41
 artist: Robert Rauschenberg
+series: Marrakitch
 title: Next Room
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: RR99-5262
+  sequence_number: "1836"
+nga_accession: []
+specifications: 13-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. magenta touch, 3. yellow, 4. yellow touch, 5. cyan, 6. magenta
+  touch, 7. blue black, 8. cyan touch, 9. magenta touch, 10. cyan touch, 11. black touch, 12. yellow touch,
+  13. cyan touch
+dimensions: 80.0 x 59.7 cm (31 1/2 x 23 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: John Koller HMP tan canvas
+edition: 50 plus 8 AP, TP, RTP, PP II, 2 GEL, 6 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid, Amy Robinson
+  edition_printing: James Reid, Amy Robinson
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Rives BFK paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1809

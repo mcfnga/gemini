@@ -1,11 +1,39 @@
 catnum: "41.245"
-status: draft-pdf
+status: draft-archive
 sort: 1810
 artist_no: 41
 artist: Robert Rauschenberg
+series: Marrakitch
 title: Winner Spinner
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: RR99-5263
+  sequence_number: "1837"
+nga_accession: []
+specifications: 15-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. black, 5. cyan, 6. magenta, 7. yellow,
+  8. black, 9. magenta, 10. blue, 11. blue, 12. blue, 13. white, 14. black, 15. clear
+dimensions: 70.5 x 49.5 cm (27 3/4 x 19 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Rosapina
+edition: 50 plus 8 AP, TP, RTP, PP II, 2 GEL, 7 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Maureen M. Staley, Richard Kaz
+  edition_printing: Maureen M. Staley, Richard Kaz
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Rives BFK paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1810

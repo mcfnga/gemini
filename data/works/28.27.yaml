@@ -1,11 +1,40 @@
 catnum: "28.27"
-status: draft-pdf
+status: draft-archive
 sort: 701
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Two Blacks and White
 dates:
+  start: "1971"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: EK72-5031
+  sequence_number: "459"
+nga_accession:
+- "1985.47.69"
+specifications: 1-color screenprint with embossing
+colors_or_sequence: 1. black (hand-cut stencil), 2. black (hand-cut stencil), 3. embossing (plastic die)
+dimensions: 59.1 x 120.0 cm (23 1/4 x 47 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 75 plus 9 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Robert Knisel, Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0031/00311002.jpg
+  count: 1
 source:
   pdf_index: page 24
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=701

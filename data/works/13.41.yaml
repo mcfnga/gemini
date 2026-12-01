@@ -1,11 +1,43 @@
 catnum: "13.41"
-status: draft-pdf
+status: draft-archive
 sort: 253
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Block
 dates:
+  start: "1982"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: RD82-1060
+  sequence_number: "1113"
+nga_accession:
+- "1988.74.29"
+specifications: 7-color lithograph
+colors_or_sequence: (aluminum) 1. yellow (liquid tusche, transfer drawing), 2. pink (liquid tusche, transfer
+  drawing), 3. orange (liquid tusche, transfer drawing), 4. green (liquid tusche, transfer drawing), 5.
+  blue (liquid tusche, transfer drawing), 6. gold (photo plate shot from mezzotint screen), 7. white (white,
+  flat border)
+dimensions: 114.3 x 91.4 cm (45 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 39 plus 8 AP, TP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Richard Garst, Serge Lozingot, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Alan Holoubek, Serge Lozingot, Chris Sukimoto
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0010/00101006.jpg
+  count: 1
 source:
   pdf_index: page 9
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=253

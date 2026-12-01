@@ -1,11 +1,42 @@
 catnum: "13.18"
-status: draft-pdf
+status: draft-archive
 sort: 230
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Six Prong -- Color
 dates:
+  start: "1974"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RD74-5075
+  sequence_number: "541"
+nga_accession:
+- "1985.47.34"
+specifications: 13-color screenprint
+colors_or_sequence: (screen) 1. gray, 2. red brown, 3. tan, 4. green, 5. violet, 6. grayed blue green,
+  7. grayed red, 8. grayed blue, 9. green, 10. magenta, 11. medium blue, 12. vermilion, 13. orange yellow,
+  14. grayed blue green, 15. mud gray, 16. overprint varnish
+dimensions: 40.3 x 106.7 cm (15 7/8 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 25 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Robert Knisel
+  edition_printing: Robert Knisel
+  edition_production: null
+fabrication_notes: This screenprint was made in 16 runs. All screens were made from hand-cut stencils.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0084/00841015.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=230

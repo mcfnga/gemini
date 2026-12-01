@@ -1,11 +1,40 @@
 catnum: "23.64"
-status: draft-pdf
+status: draft-archive
 sort: 521
 artist_no: 23
 artist: David Hockney
+series: null
 title: William Burroughs
 dates:
+  start: "1980"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: DH80-948
+  sequence_number: "920"
+nga_accession:
+- "1988.74.54"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - litho crayon)
+dimensions: 52.1 x 44.5 cm (20 1/2 x 17 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: HMP Koller handmade
+edition: 100 plus 20 AP, RTP, PPII, SP, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Christine Fox, Chris Sukimoto
+  edition_printing: Christine Fox, Chris Sukimoto
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper. The special proof measures 20 x 13 3/4 in.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0023/00231018.jpg
+  count: 1
 source:
   pdf_index: page 18
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=521

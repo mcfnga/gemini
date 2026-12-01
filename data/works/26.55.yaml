@@ -1,11 +1,44 @@
 catnum: "26.55"
-status: draft-pdf
+status: draft-archive
 sort: 614
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Evian Black State
 dates:
+  start: "1971"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: JJ71-430A
+  sequence_number: "354"
+nga_accession: []
+specifications: 9-color lithograph
+colors_or_sequence: 1. transparent gray flat (aluminum), 2. transparent black (stone), 3. transparent
+  black (aluminum), 4. transparent gray (aluminum), 5. black (aluminum), 6. transparent red gray (aluminum
+  - 2 colors printed same time), 7. transparent blue gray, 8. transparent gray flat (aluminum), 9. black
+  (aluminum)
+dimensions: 111.8 x 76.2 cm (44 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 18 plus RTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ronald Olds assisted by James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: This print was titled "Evion Black State" on the original Gemini documentation sheet and in various
+  other references. However, Johns' catalogue raisonne of prints recognizes this work as "Evian Black
+  State" and the artist's studio confirms that the spelling follows that of the brand of bottled water.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0027/00271016.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=614

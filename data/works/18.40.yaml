@@ -1,11 +1,44 @@
 catnum: "18.40"
-status: draft-pdf
+status: draft-archive
 sort: 348
 artist_no: 18
 artist: Sam Francis
+series: Eight Lithographs to Benefit the Foundation for Contemporary Performance Arts, Inc.
 title: Falling Star
 dates:
+  start: "1981"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: SF81-1031
+  sequence_number: "953"
+nga_accession:
+- "1988.74.36"
+specifications: 3-color lithograph
+colors_or_sequence: 1. yellow (aluminum plate A - liquid tusche), 2. red (stone A - tusche transfer drawing),
+  3. blue (stone B - tusche transfer drawing)
+dimensions: 91.4 x 71.1 cm (36 x 28 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 50 plus 8 PAP, 11 AP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, James Reid
+  edition_printing: Alan Holoubek, Yasutoshi Ishibashi, Serge Lozingot
+  edition_production: null
+fabrication_notes: 2 aluminum plates and 2 stones, each identified as A or B, were drawn for use in this
+  edition and for SF81-1034. Selected elements were utilized in both editions. In this instance aluminum
+  plate A was used, but aluminum plate B was not.
+remarks: null
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0015/00151002.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=348

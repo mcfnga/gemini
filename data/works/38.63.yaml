@@ -1,11 +1,40 @@
 catnum: "38.63"
-status: draft-pdf
+status: draft-archive
 sort: 1525
 artist_no: 38
 artist: Claes Oldenburg
+series: Harvey Gantt Portfolio
 title: Butt for Gantt
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: CO90-1242
+  sequence_number: "1451"
+nga_accession: []
+specifications: 3-color lithograph with embossing
+colors_or_sequence: (aluminum) 1. tan, 2. gray line, 3. dark brown, 4. embossing (between two felts)
+dimensions: 48.3 x 45.7 cm (19 x 18 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 250 plus 50 AP, WP, RTP, PP II, 3 GEL, C, 12 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Baughman, James Reid
+  edition_printing: James Baughman, Sun Mi Choe, Carmen Schilaci, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit the campaign of Harvey Gantt, who ran for a U.S. Senate seat
+  in North Carolina in 1990. The working proof is on Arches Cover buff paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0053/00531019.jpg
+  count: 1
 source:
   pdf_index: page 51
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1525

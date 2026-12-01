@@ -1,11 +1,46 @@
 catnum: "16.6"
-status: draft-pdf
+status: draft-archive
 sort: 296
 artist_no: 16
 artist: Mark di Suvero
+series: null
 title: Rising (for Walt Whitman)
 dates:
+  start: "1979"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: MdS80-2056B
+  sequence_number: "934"
+nga_accession: []
+specifications: 5-piece edition sculpture of nickel-plated aluminum
+colors_or_sequence: null
+dimensions: 53.3 x 44.5 x 1.6 cm (21 x 17 1/2 x 5/8 in.)
+notes_on_dimensions: The configuration of the edition sculpture is variable and many sizes are possible.
+  The listed dimensions represent the sculpture in its most compact arrangement, fit together like a puzzle.
+weight: null
+support: null
+edition: 25 plus 7 AC, TP, 4 SP, GEL, NGA
+collaboration:
+  supervision: Peter Carlson, Stanley Grinstein, Nancy Jones
+  experimentation_development: Peter Carlson, Stanley Grinstein
+  processing_proofing: null
+  edition_printing: null
+  edition_production: John Carlson, John Diniakos, Nancy Jones
+fabrication_notes: The 5 pieces of each sculpture were cut from an aluminum plate on a 20-in. band saw
+  using a 3/16-in. blade with 4 teeth per inch. The burring of cut edges was done with a 9 carbide-cutter
+  and die-grinder. The surface of the 5/8-in. aluminum was shot-peened to achieve a non-reflective surface
+  that was rougher to the touch, then nickel-plated.
+remarks: The artist's signature was inscribed by hand on the face of one of the 5 sculpture pieces. Gemini
+  documentation information was stamped on the edge. The prototype has a rough steel finish. Cancellation
+  is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0012/00121011.jpg
+  - d0012/00121012.jpg
+  count: 2
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=296

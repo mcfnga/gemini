@@ -1,11 +1,41 @@
 catnum: "31.35"
-status: draft-pdf
+status: draft-archive
 sort: 1008
 artist_no: 31
 artist: Roy Lichtenstein
+series: Mirror Series
 title: 'Mirror #1'
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: RL72-435
+  sequence_number: "382"
+nga_accession:
+- "1985.47.121"
+specifications: 5-color embossed linecut and screenprint
+colors_or_sequence: 1. off-white (screen), 2. blue (plastic), 3. black (zinc), 4. embossing (plastic die),
+  5. silver foil (brass die)
+dimensions: 71.1 x 71.1 cm (28 x 28 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 80 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0041/00411008.jpg
+  count: 1
 source:
   pdf_index: page 34
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1008

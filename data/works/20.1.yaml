@@ -1,11 +1,40 @@
 catnum: "20.1"
-status: draft-pdf
+status: draft-archive
 sort: 384
 artist_no: 20
 artist: Robert Graham
+series: null
 title: Composite Head
 dates:
+  start: "1974"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: RG74-694
+  sequence_number: "746"
+nga_accession:
+- "1981.5.13"
+specifications: 1-color gravure
+colors_or_sequence: (copper) 1. warm black
+dimensions: 56.5 x 42.5 cm (22 1/4 x 16 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives LW (lightweight)
+edition: 24 plus 6 AP, 5 TP, RTP, 2 GEL, C
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Ronald McPherson, Barbara Thomason, Anthony Zepeda
+  edition_printing: Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0016/00161016.jpg
+  count: 1
 source:
   pdf_index: page 13
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=384

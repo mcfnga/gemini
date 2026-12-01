@@ -1,11 +1,41 @@
 catnum: "28.189"
-status: draft-pdf
+status: draft-archive
 sort: 865
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Yellow Curve
 dates:
+  start: "1988"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: EK88-1177
+  sequence_number: "1388"
+nga_accession:
+- "1991.74.132"
+specifications: 1-color lithograph
+colors_or_sequence: 1. yellow (aluminum - flat)
+dimensions: 66.0 x 213.4 cm (26 x 84 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 25 plus 8 AP, TP, 4 CTP, RTP, PP II, 3 GEL, 3 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Serge Lozingot, Ryu Okabayashi, Andrew Rubin, Claudio Stickar
+  edition_printing: James Reid, Kenneth Farley, Diana Kingsley, Ryu Okabayashi, Andrew Rubin, Claudio
+    Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0037/00371013.jpg
+  count: 1
 source:
   pdf_index: page 29
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=865

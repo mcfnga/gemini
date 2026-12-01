@@ -1,11 +1,40 @@
 catnum: "41.194"
-status: draft-pdf
+status: draft-archive
 sort: 1759
 artist_no: 41
 artist: Robert Rauschenberg
+series: Illegal Tender L.A.
 title: Rust Pursuit
 dates:
+  start: "1991"
+  signature: "1992"
   publication: "1992"
+  notes: null
+gemini:
+  work_number: RR91-1277
+  sequence_number: "1526"
+nga_accession: []
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum) 1. brown, 2. orange, 3. blue, 4. green
+dimensions: 76.2 x 111.8 cm (30 x 44 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK gray
+edition: 53 plus 10 AP, WP, RTP, PP II, 3 GEL, C, 2 RRF, 2 SP
+collaboration:
+  supervision: Darryl Pottorf, James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Kenneth Farley, Mark Mahaffey, Kyle Militzer, James Reid, Carmen
+    Schilaci, Mark Schultz, Claudio Stickar
+  edition_printing: Kenneth Farley assisted by Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 white paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0065/00651001.jpg
+  count: 1
 source:
   pdf_index: page 59
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1759

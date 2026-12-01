@@ -1,11 +1,51 @@
 catnum: "4.6"
-status: draft-pdf
+status: draft-archive
 sort: 45
 artist_no: 4
 artist: John Baldessari
+series: A French Horn Player, A Square Blue Moon, and Other Subjects
 title: Two Bowlers (with Questioning Person)
 dates:
+  start: "1991"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: JBA91-1271
+  sequence_number: "1610"
+nga_accession:
+- "2001.74.2"
+specifications: 2-panel, 13-color lithograph and screenprint
+colors_or_sequence: 'Panel A/B (left): 1. magenta (screen - audience), 2. yellow (screen - audience),
+  3. cyan (screen - audience), 4. black (screen - audience), 5. magenta (screen - face), 6. yellow (screen
+  - face), 7. cyan (screen - face), 8. black (screen - face, transparent), 9. blue-green (screen - transparent),
+  10. black (screen - transparent), 11. black (screen), 12. black (screen - bowler leg area), 14. red
+  (aluminum - figure, wash), 15. red (screen - figure, flat), 16. TW 4103 Clearcoat; Panel B/B (right):
+  17. magenta (screen - audience), 18. yellow (screen - audience), 19. cyan (screen - audience), 20. black
+  (screen - audience), 21. magenta (screen - face), 22. yellow (screen - face), 23. cyan (screen - face),
+  24. black (screen - face, transparent), 25. blue-green (screen - transparent), 26. black (screen), 27.
+  black (screen), 28. green (aluminum - figure, wash), 29. green (screen - figure, flat), 30. TW 4103
+  Clearcoat'
+dimensions: 121.9 x 92.7 cm (48 x 36 1/2 in.)
+notes_on_dimensions: The work consists of two panels, each of which measures 48 x 36 1/2 in.
+weight: null
+support: Arches 88
+edition: 43 plus 8 AP, RTP, PPII, 3 GEL, 6 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Mark Mahaffey, James Reid, Carmen Schilaci, Claudio Stickar, Mark
+    Schultz
+  edition_printing: Jennifer Azzarone, Stanley Baden, James Reid, Mark Schultz, Claudio Stickar, Laurie
+    Switzer, Stephanie Wagner
+  edition_production: null
+fabrication_notes: null
+remarks: The panels are displayed framed and side by side with 4 1/2 in. between the frames.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0003/00031003.jpg
+  count: 1
 source:
   pdf_index: page 2
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=45

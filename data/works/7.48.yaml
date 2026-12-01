@@ -1,11 +1,51 @@
 catnum: "7.48"
-status: draft-pdf
+status: draft-archive
 sort: 121
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Art is for the Spirit (State)
 dates:
+  start: "1988"
+  signature: "1989"
   publication: "1989"
+  notes: null
+gemini:
+  work_number: JB88-5186A
+  sequence_number: "1400"
+nga_accession:
+- "2000.177.2"
+specifications: 31-color screenprint
+colors_or_sequence: (screen) 1. light brown (background), 2. light olive (background), 3. dark olive (background),
+  4. light blue (background), 5. dark blue (background), 6. dark red (background), 7. yellow (lettering),
+  8. transparent white (light burst), 9. white (light burst), 10. dark blue and medium blue (blend on
+  large planet), 11. bright green (continents on large planet), 12. transparent blue (oceans on large
+  planet), 13. tan (continents on large planet), 14. peach tone (skin on figure), 15. khaki brown (pants),
+  16. purple (shirt), 17. black (hair), 18. reddish brown (rendering on figure), 19. white (symbol on
+  shirt), 20. dark gray (rendering on figure), 21. magenta (ringed planet), 22. dark blue (ringed planet),
+  23. silver (ring on planet), 24. light blue (small planet), 25. medium blue (small planet), 26. white
+  (white planet), 27. dark brown (white planet), 28. light brown (white planet), 29. reddish brown (bottom
+  left dot), 30. light green (top right dot), 31. yellow/green (top right dot)
+dimensions: 121.0 x 96.8 cm (47 5/8 x 38 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper Technologies, Inc. Supra 100
+edition: 50 plus 10 AP, TP, CTP, RTP, PPII, 3 GEL, 2 SP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Eric Garding, Kenneth Herrand, Ronald McPherson
+  edition_printing: null
+  edition_production: null
+fabrication_notes: null
+remarks: Each print is numbered consecutively with a 7-digit "Borofsky number," conceived by the artist
+  and utilized in many of his Gemini works. Borofsky numbers 3143106 through 3143174 are associated with
+  this edition. The screen was washed out at the completion of printing.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0005/00051018.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=121

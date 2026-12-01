@@ -1,11 +1,45 @@
 catnum: "49.14"
-status: draft-pdf
+status: draft-archive
 sort: 2133
 artist_no: 49
 artist: Keith Sonnier
+series: Wax-Wan '78
 title: Toiny Orbit
 dates:
+  start: "1977"
+  signature: "1978"
   publication: "1978"
+  notes: null
+gemini:
+  work_number: KS77-851
+  sequence_number: "785"
+nga_accession:
+- "1981.5.94"
+- "1981.5.95"
+specifications: 2-panel, 7-color lithograph
+colors_or_sequence: (aluminum) 1. red (magic marker), 2. green (magic marker), 3. transparent gray (photo
+  plate), 4. transparent gray (photo plate), 5. dark gray (tusche), 6. red (magic marker), 7. green (magic
+  marker)
+dimensions: 101.6 x 152.4 cm (40 x 60 in.)
+notes_on_dimensions: The dimensions listed above are for the two panels assembled side by side. Each panel
+  measures 40 x 30 in.
+weight: null
+support: Arches Cover black
+edition: 25 plus 10 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Mark Stock, Edward Henderson
+  edition_printing: Edward Henderson assisted by Serge Lozingot
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © 2011 Keith Sonnier / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0073/00731002.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2133

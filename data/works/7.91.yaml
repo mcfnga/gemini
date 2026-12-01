@@ -1,11 +1,39 @@
 catnum: "7.91"
-status: draft-pdf
+status: draft-archive
 sort: 164
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Male/Female
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: JB99-1428
+  sequence_number: "1829"
+nga_accession: []
+specifications: 5-color lithograph and screenprint
+colors_or_sequence: 1. dark gray (screen), 2. light gray (screen), 3. blue gray (screen), 4. charcoal
+  gray (screen), 5. black (aluminum)
+dimensions: 160.0 x 109.2 cm (63 x 43 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana 640 gram
+edition: 35 plus 8 AP, RTP, PP II, 2 GEL, 5 SP, C
+collaboration:
+  supervision: Richard Kaz, James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz
+  edition_printing: Xavier Fumat, Richard Kaz, Minyoung Park, Carmen Schilaci, Maureen M. Staley
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=164

@@ -105,7 +105,9 @@ section[id^="y"] h2 { border-top: 1px solid var(--rule); padding-top: 16px; }
 .prose { max-width: 42em; font: 1.075rem/1.7 var(--serif); }
 .prose h1, .prose h2 { font-family: var(--serif); }
 .prose li { margin-bottom: 0.4em; }
-.text-list { font: 1.15rem/1.9 var(--serif); }
+.text-list { font: 1.15rem/1.9 var(--serif); padding-left: 1.6em; }
+.text-list.plain { list-style: none; padding-left: 0; }
+.text-group h2 { margin-top: 1.4em; }
 
 .footer { border-top: 1px solid var(--rule); background: #fff; font-size: 0.85rem; color: var(--muted); }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; padding: 24px; }
@@ -126,3 +128,5 @@ section[id^="y"] h2 { border-top: 1px solid var(--rule); padding-top: 16px; }
   .record dt { border-bottom: 0; padding-bottom: 0; }
   .nga-objects td:last-child, .nga-objects th:last-child { display: none; }
 }
+.photo-pending { display: block; margin: 1.2em 0; padding: 14px 16px; border: 1px dashed #b9b4aa; background: var(--panel); font: 0.9rem/1.45 var(--sans); color: var(--muted); }
+.prose blockquote { margin: 1.4em 0; padding-left: 1em; border-left: 3px solid var(--accent); font-style: italic; }

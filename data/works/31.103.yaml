@@ -1,11 +1,44 @@
 catnum: "31.103"
-status: draft-pdf
+status: draft-archive
 sort: 1076
 artist_no: 31
 artist: Roy Lichtenstein
+series: Interior Series
 title: The Den
 dates:
+  start: "1990"
+  signature: "1990"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RL90-1222
+  sequence_number: "1501"
+nga_accession:
+- "2003.146.4"
+specifications: 7-color woodcut and screenprint
+colors_or_sequence: 1. yellow (woodblock), 2. medium green (woodblock), 3. medium red (woodblock), 4.
+  black (woodblock - key block), 5. light yellow (screen), 6. blue (screen), 7. black (screen)
+dimensions: 148.6 x 181.9 cm (58 1/2 x 71 5/8 in.)
+notes_on_dimensions: null
+weight: null
+support: PTI 4-ply Museum Board
+edition: 60 plus 14 AP, RTP, 2 PP, 3 GEL, 6 SP, C
+collaboration:
+  supervision: Mark Mahaffey, James Reid
+  experimentation_development: null
+  processing_proofing: James Baughman, Kenneth Farley, Steve Glassman, Mark Mahaffey, Carlos Moreno, James
+    Reid, Phil Silverman, Claudio Stickar
+  edition_printing: Stanley Baden, James Baughman, Christy Becker, Michael Cascadden, Kenneth Farley,
+    Diedre Keaveny, Heather Kurlander, Mark Mahaffey, Kyle Militzer, Carlos Moreno, James Reid, Carmen
+    Schilaci, Claudio Stickar, Robin Taylor
+  edition_production: null
+fabrication_notes: The woodblocks were Baltic Birch.
+remarks: The cancellation proof is on Supra 88.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441013.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1076

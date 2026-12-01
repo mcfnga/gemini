@@ -1,11 +1,47 @@
 catnum: "16.7"
-status: draft-pdf
+status: draft-archive
 sort: 297
 artist_no: 16
 artist: Mark di Suvero
+series: null
 title: Stainless
 dates:
+  start: "1979"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: MdS80-2057
+  sequence_number: "936"
+nga_accession: []
+specifications: 6-piece edition sculpture of nickel-plated aluminum
+colors_or_sequence: null
+dimensions: 66.0 x 40.6 x 1.3 cm (26 x 16 x 1/2 in.)
+notes_on_dimensions: The configuration of the edition sculpture is variable and many sizes are possible.
+  The listed dimensions represent the sculpture in its most compact arrangement, fit together like a puzzle.
+weight: null
+support: null
+edition: 45 plus 11 AC, 5 SP, 3 GEL, NGA, P
+collaboration:
+  supervision: Peter Carlson, Stanley Grinstein, Nancy Jones
+  experimentation_development: Peter Carlson, Stanley Grinstein
+  processing_proofing: null
+  edition_printing: null
+  edition_production: John Carlson, John Diniakos, Nancy Jones
+fabrication_notes: The 6 pieces of each sculpture were cut from an aluminum plate on a 20 in. band saw
+  using a 3/16 in. blade with 4 teeth per inch. The burring of cut edges was done with a 9 carbide-cutter
+  and die-grinder. The surface of the 1/2 in. aluminum was left with its natural finish, flash copper-plated,
+  and then oxidized with a liver of sulfur. It was then gently hand-burnished to shine the blackened surface.
+remarks: The artist originally planned the edition size to be 75 but reduced this number to 45 during
+  fabrication. The pieces are numbered 1/75 to 45/75. The artist's signature was inscribed by hand on
+  the face of one of the 6 sculpture pieces. Gemini documentation information was stamped on the edge.
+  The prototype is steel. Cancellation is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0012/00121013.jpg
+  - d0012/00121014.jpg
+  count: 2
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=297

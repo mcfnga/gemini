@@ -1,11 +1,43 @@
 catnum: "7.25"
-status: draft-pdf
+status: draft-archive
 sort: 98
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Berlin Dream
 dates:
+  start: "1984"
+  signature: "1986"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB84-3129A
+  sequence_number: "1272"
+nga_accession:
+- "1989.55.8"
+specifications: 1-color photogravure
+colors_or_sequence: 1. blue (copper)
+dimensions: 56.5 x 80.0 cm (22 1/4 x 31 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Barcham Green Crisbrook
+edition: 41 plus 6 AP, RTP, PPII, 3 GEL, SP
+collaboration:
+  supervision: Kenneth Farley
+  experimentation_development: null
+  processing_proofing: Kenneth Farley
+  edition_printing: Kenneth Farley
+  edition_production: null
+fabrication_notes: null
+remarks: 'The same plate was used in JB84-3129. Each print is signed and individually numbered in Red
+  Prismacolor stick #1923. In addition to the signature and edition number, each print is numbered consecutively
+  with a 7-digit "Borofsky number," conceived by the artist and utilized in many of his Gemini works.
+  Borofsky numbers 2978668 through 2978720 are associated with this edition.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0004/00041014.jpg
+  count: 1
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=98

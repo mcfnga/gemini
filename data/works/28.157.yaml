@@ -1,11 +1,44 @@
 catnum: "28.157"
-status: draft-pdf
+status: draft-archive
 sort: 833
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Untitled
 dates:
+  start: "1985"
+  signature: "1986"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: EK85-2128
+  sequence_number: "1260"
+nga_accession: []
+specifications: Edition sculpture wall relief of polished stainless steel
+colors_or_sequence: null
+dimensions: 76.2 x 62.9 x 1.0 cm (30 x 24 3/4 x 3/8 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 9 plus 4 AC, 2 SP, P
+collaboration:
+  supervision: Peter Carlson
+  experimentation_development: Peter Carlson
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Peter Carlson Enterprises
+fabrication_notes: The shape of the shield was developed by the artist with drawing and full-size cut
+  outs. 1/2-in. 316 alloy of French Super Bright stainless steel was plasma-cut to shape using the pattern.
+  The pieces were machine-milled. The surfaces and edges were sanded and polished while the back was cleaned
+  and left with the natural mill finish. An aluminum signature plaque was attached to the back with foam
+  double stick tape. Anodized black aluminum brackets are used to attach the shield to the wall.
+remarks: EK85-2128 is the correct identification number. All information tags on the reverse side of the
+  piece erroneously show EK86-2128. Cancellation is not applicable.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0036/00361003.jpg
+  count: 1
 source:
   pdf_index: page 28
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=833

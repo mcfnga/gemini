@@ -1,11 +1,48 @@
 catnum: "31.33"
-status: draft-pdf
+status: draft-archive
 sort: 1006
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Peace Through Chemistry Bronze
 dates:
+  start: "1970"
+  signature: null
   publication: "1971"
+  notes: null
+gemini:
+  work_number: RL70-2002
+  sequence_number: "222"
+nga_accession:
+- "1981.5.280"
+specifications: Bronze edition sculpture
+colors_or_sequence: null
+dimensions: 69.2 x 117.5 x 3.2 cm (27 1/4 x 46 1/4 x 1 1/4 in.)
+notes_on_dimensions: null
+weight: 190 lb.
+support: null
+edition: 38 plus 2 TP, SP
+collaboration:
+  supervision: Kenneth Tyler, Jeff Sanders assisted by Manuel Centeno, Hank Henry, Bob Kenzer, Guillermo
+    Lugo, Thomas Papaleo, Jim Tweddell, Rick Ruiz
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: The artist created the original cardboard and clay maquette and collaborated directly
+  with Gemini in the casting and hand-tooling of the plaster model. From this plaster model an aluminum
+  casting was made and hand-finished to a smooth surface. This casting served as the mold maker's pattern
+  for the bronze sand castings. Each bronze casting was individually sandblasted and hand-chased. After
+  a patina was hand-applied to the surface it was further treated with carbuba wax for protection. Additional
+  applications of carbuba wax may be rubbed into the surface with a soft rag to prevent future surface
+  oxidation.
+remarks: The signature, edition number, chop, and copyright were stamped on the lower right edge. The
+  pattern for the mold will be destroyed on completion of the edition's 38th casting.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0041/00411007.jpg
+  count: 1
 source:
   pdf_index: page 34
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1006

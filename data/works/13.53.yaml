@@ -1,11 +1,40 @@
 catnum: "13.53"
-status: draft-pdf
+status: draft-archive
 sort: 265
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Copper Block
 dates:
+  start: "1983"
+  signature: "1984"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: RD83-3091
+  sequence_number: "1124"
+nga_accession:
+- "1988.74.23"
+specifications: 1-color aquatint and collage
+colors_or_sequence: 1. black (copper - white ground aquatint)
+dimensions: 120.3 x 86.0 cm (47 3/8 x 33 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 31 plus 8 AP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Kenneth Farley
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Doris Simmelink
+  edition_printing: Kenneth Farley
+  edition_production: null
+fabrication_notes: 5 mil copper foil was collaged to each print. The same copper plate was used for RD83-9093.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0010/00101017.jpg
+  count: 1
 source:
   pdf_index: page 9
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=265

@@ -1,11 +1,39 @@
 catnum: "15.11"
-status: draft-pdf
+status: draft-archive
 sort: 280
 artist_no: 15
 artist: Richard Diebenkorn
+series: null
 title: Untitled
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RiDi90-1263
+  sequence_number: "1508"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - crayon drawing on Mylar/photo plate)
+dimensions: 40.6 x 35.6 cm (16 x 14 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 75 plus 20 AP, RTP, PPII, 3 GEL, 4 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid assisted by Claudio Sticklar
+  edition_printing: James Baughman assisted by Michael Cascadden
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0011/00111012.jpg
+  count: 1
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=280

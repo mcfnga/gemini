@@ -1,11 +1,42 @@
 catnum: "7.40"
-status: draft-pdf
+status: draft-archive
 sort: 113
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Male Aggression
 dates:
+  start: "1986"
+  signature: "1986"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: JB86-5160A
+  sequence_number: "1269"
+nga_accession:
+- "1991.74.7"
+specifications: 1-color screenprint
+colors_or_sequence: 1. pink (screen)
+dimensions: 108.0 x 116.8 cm (42 1/2 x 46 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: "28"
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: James McGowan, Ronald McPherson, Dirk Walters
+  edition_printing: James McGowan, Ronald McPherson, Dirk Walters
+  edition_production: null
+fabrication_notes: null
+remarks: Each print was numbered consecutively with a 7-digit "Borofsky number," conceived by the artist
+  and utilized in many of his Gemini works. Borofsky numbers 2978835 through 2978862 are associated with
+  this edition. The cancellation proof was executed with JB86-5160.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0005/00051009.jpg
+  count: 1
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=113

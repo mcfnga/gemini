@@ -1,11 +1,50 @@
 catnum: "26.102"
-status: draft-pdf
+status: draft-archive
 sort: 667
 artist_no: 26
 artist: Jasper Johns
+series: Eight Lithographs to Benefit the Foundation for Contemporary Performance Arts, Inc.
 title: Cicada
 dates:
+  start: "1979"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: JJ79-848
+  sequence_number: "956"
+nga_accession:
+- "1986.90.14"
+specifications: 7-color lithograph
+colors_or_sequence: (aluminum - liquid tusche and litho crayon) 1. orange, 2. purple, 3. green, 4. red
+  , 5. blue, 6. yellow, 7. red
+dimensions: 88.9 x 66.0 cm (35 x 26 in.)
+notes_on_dimensions: null
+weight: null
+support: Georges Duchêne, Moulin de Larroque Calcaire pale grey
+edition: 50 plus 8 PAP, 11 AP, 43 TP, RTP, PP II, 3 GEL, NGA, 5 WP, 14 EB, 2 C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Christine Fox, Richard Garst, Martin Klein, Serge Lozingot, James Reid, Charles
+    Ritt, Chris Sukimoto, Anthony Zepeda,
+  edition_printing: Richard Garst, Alan Holoubek, Anthony Zepeda
+  edition_production: null
+fabrication_notes: Element 1 is the reworked 2nd element from JJ81-1003. Element 2 is the reworked 3rd
+  element of JJ81-1003. Element 3 is the reworked 1st element from JJ81-1003.
+remarks: 'The 43 trial proofs vary in paper types and sizes as follows: 7 on Georges Duchêne Colombe paper
+  measure 34 3/4 x 25 3/4 in. 5 on Rives BFK white paper measure 30 x 22 1/4 in. 5 on Arches buff paper
+  measure 30 x 22 1/4 in. 4 on Rives BFK gray paper measure 30 x 22 1/4 in. 4 on Arches 88 paper measure
+  34 3/4 x 25 3/4 in. 3 on Arches 88 paper 30 x 22 1/4 in. 3 on Arches white paper measure 20 x 22 1/4
+  in. 2 on Arches 88 paper measure 38 x 29 in. 2 on Georges Duchêne Colombe paper measure 34 3/4 x 25
+  3/4 in. 2 on Georges Duchêne Calcaire paper measure 34 3/4 x 25 3/4 in. 2 on Rives BFK off-white paper
+  measure 30 x 22 1/4 in. 2 on Georges Duchêne Lys measure 34 3/4 x 25 3/4 in. 1 on Georges Duchêne Calcaire
+  paper measures 34 3/4 x 25 3/4 in. 1 on Rives Lightweight paper measures 30 x 22 1/4 in.'
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0029/00291016.jpg
+  count: 1
 source:
   pdf_index: page 23
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=667

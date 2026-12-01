@@ -1,11 +1,44 @@
 catnum: "35.11"
-status: draft-pdf
+status: draft-archive
 sort: 1234
 artist_no: 35
 artist: Elizabeth Murray
+series: The Bounding Dog Series
 title: Flying A
 dates:
+  start: "1994"
+  signature: "1995"
   publication: "1995"
+  notes: null
+gemini:
+  work_number: EM94-1371
+  sequence_number: "1664"
+nga_accession: []
+specifications: 6-color lithograph, screenprint, and intaglio
+colors_or_sequence: 1. yellow (aluminum), 2. red (aluminum), 3. green (aluminum), 4. blue (aluminum),
+  5. black (copper), 6. black (copper), 7. black (screen)
+dimensions: 42.5 x 39.1 cm (16 3/4 x 15 3/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor
+edition: 67 plus 14 AP, 4 TP, RTP, PP III, 3 GEL, 10 SP, WP, EE, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Hirahara, James Reid, Desiree Scott, Claudio Stickar, Stephanie
+    Wagner
+  edition_printing: Jennifer Azzarone, James Hirahara, Desiree Scott
+  edition_production: null
+fabrication_notes: null
+remarks: 'The following proofs vary in size from the edition: trial proof 1/4 (13 3/4 x 12 1/2 in.), trial
+  proof 2/4 (15 x 13 1/2 in.), trial proof 3/4 (15 x 13 1/2 in.), and an etching element (13 3/4 x 12
+  in.). The cancellation proof is on Rives BFK white paper.'
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive:
+  - d0047/00471006.jpg
+  count: 1
 source:
   pdf_index: page 42
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1234

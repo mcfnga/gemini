@@ -10,22 +10,33 @@ Safety rules (so re-running is always safe):
   * a file whose status is `draft-pdf` is upgraded when archive data is available
   * any other file (status `draft-archive`, `reviewed`, `published` ...) is never touched
 
+    python pipeline/seed_works.py --refresh-drafts
+also regenerates `draft-archive` files from the archive data. Use it only to apply an
+import fix BEFORE anyone edits entries: an edit that leaves status at draft-archive
+would be overwritten.
+
 Also writes data/works/candidates/*.yaml for Gemini editions in the NGA collection
 that are not in the 1966-2007 catalogue (status `candidate`, catnum blank). A curator
 accepts one by assigning a catalogue number, moving it to data/works/ and changing its status.
 """
+import argparse
 import csv
 import json
 import re
+import sys
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # works with python -I too
+from accessions import parse_accessions  # noqa: E402
 
 WORKS = Path("data/works")
 CAND = WORKS / "candidates"
 FIELD_ORDER = ["catnum", "status", "sort", "artist_no", "artist", "series", "title",
                "dates", "gemini", "nga_accession", "specifications", "colors_or_sequence",
-               "dimensions", "support", "edition", "collaboration", "copyright_line",
+               "dimensions", "notes_on_dimensions", "weight", "support", "edition",
+               "collaboration", "fabrication_notes", "remarks", "copyright_line",
                "images", "notes", "source"]
 
 
@@ -54,27 +65,38 @@ def from_pdf(row):
 
 
 def from_archive(row, arc):
-    f = arc["fields"]
+    # labels added to the parser after the first import may sit in extra_fields
+    extra = dict(arc.get("extra_fields") or {})
+    f = {**extra, **arc["fields"]}
     rec = from_pdf(row)
     rec.update({
         "status": "draft-archive",
         "artist": f.get("artist", rec["artist"]), "series": f.get("series"),
         "title": f.get("title", rec["title"]),
         "dates": {"start": f.get("start_date"), "signature": f.get("signature_date"),
-                  "publication": f.get("publication_date") or rec["dates"]["publication"]},
+                  "publication": f.get("publication_date") or rec["dates"]["publication"],
+                  "notes": f.get("notes_on_dates")},
         "gemini": {"work_number": f.get("gemini_work_number"),
                    "sequence_number": f.get("gemini_sequence_number")},
-        "nga_accession": [a.strip() for a in re.split(r"[;,]", f.get("nga_accession") or "") if a.strip()],
+        "nga_accession": parse_accessions(f.get("nga_accession")),
         "specifications": f.get("specifications"), "colors_or_sequence": f.get("colors_or_sequence"),
-        "dimensions": f.get("dimensions"), "support": f.get("support"), "edition": f.get("edition"),
+        "dimensions": f.get("dimensions"), "notes_on_dimensions": f.get("notes_on_dimensions"),
+        "weight": f.get("weight"), "support": f.get("support"),
+        "edition": re.sub(r"\s*\(\s*glossary of impressions\s*\)\s*$", "", f.get("edition") or "", flags=re.I) or None,
         "collaboration": {"supervision": f.get("collaboration_supervision"),
+                          "experimentation_development": f.get("experimentation_and_development"),
                           "processing_proofing": f.get("processing_proofing"),
-                          "edition_printing": f.get("edition_printing")},
+                          "edition_printing": f.get("edition_printing"),
+                          "edition_production": f.get("edition_production")},
+        "fabrication_notes": f.get("fabrication_notes"), "remarks": f.get("remarks"),
         "copyright_line": arc.get("copyright_line") or None,
         "images": {"archive": arc.get("images", []), "count": arc.get("image_count")},
     })
-    if arc.get("extra_fields"):
-        rec["extra_fields"] = arc["extra_fields"]
+    known = {"experimentation_and_development", "edition_production", "notes_on_dates",
+             "notes_on_dimensions", "weight", "fabrication_notes", "remarks"}
+    unknown = {k: v for k, v in extra.items() if k not in known}
+    if unknown:
+        rec["extra_fields"] = unknown
     if f.get("catnum") and f["catnum"] != row["catnum"]:
         rec["notes"] = f"CHECK: archive page shows catalogue number {f['catnum']}"
     return rec
@@ -101,6 +123,10 @@ def candidates(nga_path):
 
 
 def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--refresh-drafts", action="store_true",
+                    help="also regenerate draft-archive files (only before editing starts)")
+    a = ap.parse_args()
     rows = list(csv.DictReader(open("data/source/pdf_index.csv", encoding="utf-8")))
     arc_path = Path("data/source/archive_records.json")
     arcs = {r["position"]: r for r in json.loads(arc_path.read_text())} if arc_path.exists() else {}
@@ -111,7 +137,7 @@ def main():
         arc = arcs.get(int(row["position"]))
         if p.exists():
             status = (yaml.safe_load(p.read_text()) or {}).get("status")
-            if status == "draft-pdf" and arc:
+            if arc and (status == "draft-pdf" or (a.refresh_drafts and status == "draft-archive")):
                 p.write_text(dump(from_archive(row, arc)), encoding="utf-8")
                 upgraded += 1
             else:

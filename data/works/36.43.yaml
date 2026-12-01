@@ -1,11 +1,43 @@
 catnum: "36.43"
-status: draft-pdf
+status: draft-archive
 sort: 1424
 artist_no: 36
 artist: Bruce Nauman
+series: Fingers and Holes
 title: Untitled
 dates:
+  start: "1993"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: BN94-182
+  sequence_number: "1629"
+nga_accession: []
+specifications: 5-color screenprint
+colors_or_sequence: (screen) 1. black/red/blue/yellow, 2. transparent gray
+dimensions: 89.5 x 88.9 cm (35 1/4 x 35 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 90 unique prints, C
+collaboration:
+  supervision: Stanley Baden, James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, James Hirahara, Claudio Stickar
+  edition_printing: Stanley Baden assisted by James Hirahara
+  edition_production: null
+fabrication_notes: Each print is unique. The artist directed the printers to randomly apply red, yellow,
+  and blue inks to the screen. The inks were allowed to blend. However, after several printings, when
+  the screen became too muddied, it was washed clean and fresh inks were reapplied. The print was created
+  in 2 runs.
+remarks: null
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0049/00491013.jpg
+  count: 1
 source:
   pdf_index: page 48
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1424

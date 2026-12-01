@@ -1,11 +1,39 @@
 catnum: "28.67"
-status: draft-pdf
+status: draft-archive
 sort: 741
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Green Curve with Radius of 20'
 dates:
+  start: "1974"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: EK74-653
+  sequence_number: "527"
+nga_accession: []
+specifications: 1-color lithograph with embossing
+colors_or_sequence: 1. green (aluminum), 2. embossing (plastic die)
+dimensions: 93.3 x 91.4 cm (36 3/4 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 100 plus 3 TP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Ronald McPherson
+  edition_printing: Lithography by Charles Ritt. Embossing by Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published for the Meyer Schapiro Chair, Columbia University, New York, New York.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0032/00321004.jpg
+  count: 1
 source:
   pdf_index: page 25
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=741

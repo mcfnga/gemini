@@ -1,11 +1,42 @@
 catnum: "35.27"
-status: draft-pdf
+status: draft-archive
 sort: 1333
 artist_no: 35
 artist: Elizabeth Murray
+series: null
 title: Deep Blue C
 dates:
+  start: "2001"
+  signature: "2001"
   publication: "2001"
+  notes: null
+gemini:
+  work_number: EM01-1479
+  sequence_number: "1897"
+nga_accession: []
+specifications: 14-color lithograph and screenprint, hand cut
+colors_or_sequence: 1. yellow (aluminum), 2. yellow (aluminum), 3. green (aluminum), 4. green (aluminum),
+  5. light blue (aluminum), 6. dark blue (aluminum), 7. red (aluminum), 8. black (aluminum), 9. blue (screen),
+  10. pink (screen), 11. red (screen), 12. red (screen), 13. white (screen), 14. yellow (screen)
+dimensions: 74.3 x 112.4 cm (29 1/4 x 44 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Lanaquarelle
+edition: 50 plus 10 AP, TP, RTP, PP II, 2 GEL, 10 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, Minyoung Park, Amy Robinson, Maureen M. Staley, Jennifer Turner
+  edition_printing: Richard Kaz, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit the Friends of Art and Preservation in Embassies in 2001.
+  The cancellation proof is on Rives BFK paper.
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 45
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1333

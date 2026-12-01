@@ -1,11 +1,59 @@
 catnum: "41.141"
-status: draft-pdf
+status: draft-archive
 sort: 1706
 artist_no: 41
 artist: Robert Rauschenberg
+series: 7 Characters
 title: Change
 dates:
+  start: "1982"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: RR82-9
+  sequence_number: "1034"
+nga_accession:
+- "1988.74.121"
+specifications: Series of 71 unique paper and fabric collages
+colors_or_sequence: null
+dimensions: 77.5 x 67.3 cm (30 1/2 x 26 1/2 in.)
+notes_on_dimensions: 'Framed size including medallion and mirror: 43 x 31 x 2 3/8 in.'
+weight: null
+support: Chinese Xuan 30-ply
+edition: "71"
+collaboration:
+  supervision: null
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Mari Andrews, Terry Van Brunt, Chun-Wuei Su Chien, Elyse Grinstein, Stanley Grinstein,
+    Edward Koterba, Shi Song Lin, Elizabeth Mahoney, Bill Padien, Brad Read, Donald Saff, Ruth Saff, Sarah
+    Todd
+fabrication_notes: 'In June of 1982 Robert Rauschenberg and Gemini G.E.L. traveled to the city of Jingxian,
+  in the Anhui Province of the People''s Republic of China, where the China Collage series was conceived
+  and fabricated. Each piece started with a special handmade sheet of 30-ply Xuan paper measuring approximately
+  30 1/2 x 26 1/2". A piece of thin white silk fabric measuring 26 x 21 1/2" was laminated to the surface.
+  Various collage elements consisting of cut posters, fabric swatches, and silk ribbons were arranged
+  in unique configurations and glued to the surface. Seven different Chinese characters selected by the
+  artist were carved into cherry wood, cast in paper, and adhered to each piece. The following characters
+  were chosen for their meaning, as well as their aesthetic form: Individual, Change, Howl, Light, Trunk,
+  Red Heart, and Truth. A thin, transparent piece of Xuan paper was laid over the entire collage, sealing
+  in all of the elements. A randomly selected, two-sided medallion was suspended from each collage with
+  a brightly colored ribbon. Each 5 1/2" diameter medallion was cut from authentic silk wedding bed covers
+  and edge-stitched. The deckled paper edge of each collage was gold-leafed. A 12 x 7 1/4" mirror was
+  mounted to the silk-lined backing board and reflects the design on the reverse side of the embroidered
+  hanging medallion. Each piece was framed in a clear acrylic sheet box.'
+remarks: The image shown is one of 71 unique works. The Chinese symbols stamped in red represent the paper
+  mill, Robert Rauschenberg, and Gemini G.E.L. The mill stamp stating "Xuan Paper, Jing County, Anhui
+  Province" was applied in China. The artist's and publisher's stamps were applied in Los Angeles. Each
+  collage also bears the artist's signature and year date. The working series title for this group was
+  the "China Collage" series.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0062/00621005.jpg
+  count: 1
 source:
   pdf_index: page 57
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1706

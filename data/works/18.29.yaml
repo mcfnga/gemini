@@ -1,11 +1,43 @@
 catnum: "18.29"
-status: draft-pdf
+status: draft-archive
 sort: 337
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Pointing to the Future
 dates:
+  start: "1975"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: SF75-728
+  sequence_number: "708"
+nga_accession:
+- "1985.47.41"
+specifications: 5-color lithograph
+colors_or_sequence: '(aluminum) 1. black (plate #1 - tusche wash), 2. red/black (plate #4 - tusche wash),
+  3. green/black (plate #5 - tusche wash), 4. blue/black (plate #3 - tusche wash transfer), 5. green/black
+  (plate #3 - tusche wash transfer)'
+dimensions: 127.0 x 76.2 cm (50 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 26 plus 8 AP, 3 TP, RTP, PPII, 3 GEL, 10 PP
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, James Webb, Edward Henderson
+  edition_printing: Serge Lozingot assisted by Edward Henderson
+  edition_production: null
+fabrication_notes: null
+remarks: All of the plates were also used for SF75-730. Cancellation was documented with SF76-790.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0085/00851005.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=337

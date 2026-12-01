@@ -1,11 +1,41 @@
 catnum: "47.161"
-status: draft-pdf
+status: draft-archive
 sort: 2079
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Abu Ghraib
 dates:
+  start: "2004"
+  signature: "2004"
   publication: "2004"
+  notes: null
+gemini:
+  work_number: RS04-1517
+  sequence_number: "2023"
+nga_accession:
+- "2005.97.10"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 50.8 x 36.8 cm (20 x 14 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 250 plus 40 AP, TP, RTP, PP II, 2 GEL, 21 SP, 10 PAP, C
+collaboration:
+  supervision: Xavier Fumat, James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, James Reid
+  edition_printing: Xavier Fumat
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit America Coming Together (ACT) to help Democratic candidates
+  from the federal, state, and local levels during the 2004 campaign.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 70
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2079

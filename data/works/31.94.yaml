@@ -1,11 +1,56 @@
 catnum: "31.94"
-status: draft-pdf
+status: draft-archive
 sort: 1067
 artist_no: 31
 artist: Roy Lichtenstein
+series: Imperfect Series
 title: Imperfect 44 3/4" x 103"
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: RL87-1153
+  sequence_number: "1361"
+nga_accession:
+- "2003.146.1"
+specifications: 25-color woodcut, screenprint, and collage
+colors_or_sequence: 1. yellow (woodblock - 12-ply Baltic Birch), 2. black (woodblock - puzzle piece block),
+  3. black (woodblock - overprinting), 4. blue (woodblock - 12-ply Baltic Birch - key block), 5. black
+  (screen - photo stencil), 6. black (screen - photo stencil), 7. light green (hand-cut stencil - photo
+  screen), 8. light green (hand-cut stencil - photo screen), 9. light green (hand-cut stencil - photo
+  screen), 10. black (hand-cut stencil - photo screen), 11. black (screen - hand-cut stencil - 1st overprint),
+  12. black (screen - hand-cut stencil - 2nd overprint), 13. black (screen - hand-cut stencil), 14. black
+  (screen - hand-cut stencil - 1st overprint), 15. black (screen - hand-cut stencil - 2nd overprint),
+  16. black (screen - hand-cut stencil), 17. black (screen - hand-cut stencil 1st overprint), 18. black
+  (screen - hand-cut stencil 2nd overprint), 19. black (screen - hand-cut stencil), 20. black (screen
+  - hand-cut stencil - 1st overprint), 21. black (screen - hand-cut stencil - 2nd overprint), 22. black
+  (screen - hand-cut stencil), 23. black (screen - hand-cut stencil - 1st overprint), 24. black (screen
+  - hand-cut stencil - 2nd overprint), 25. silver Mylar (collage)
+dimensions: 113.7 x 261.6 cm (44 3/4 x 103 in.)
+notes_on_dimensions: null
+weight: null
+support: Archivart rag board, 4-ply
+edition: 45 plus 14 AP, RTP, PP II, 3 GEL, 7 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Diedre Austin, Barrie Gosho, Serge Lozingot, Ryu Okabayashi, James Reid
+  edition_printing: Stanley Baden, Barrie Goshko, Kenneth Herrand, Diana Kingsley, Larry Mantello, James
+    McGowan, Ronald McPherson, Ryu Okabayashi, William Padien, James Reid, Gordon Smith, Kieth Stevens,
+    Hope Weiss
+  edition_production: null
+fabrication_notes: For step 34, the silver Mylar collage, 5 mil metalized Mylar was coated on the reverse
+  with a pressure-sensitive adhesive and silicone release paper. A protective clearcoat was printed on
+  the surface. The print has hand-cut Mylar that was applied and run through the litho press. The Archivart
+  4-ply rag board has a screenprinted coating on the reverse for stabilization.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441005.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1067

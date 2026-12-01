@@ -1,11 +1,44 @@
 catnum: "35.35.7"
-status: draft-pdf
+status: draft-archive
 sort: 1364
 artist_no: 35
 artist: Elizabeth Murray
+series: The Metropolitan Series
 title: Broadway
 dates:
+  start: "2004"
+  signature: "2005"
   publication: "2005"
+  notes: null
+gemini:
+  work_number: EM04-216
+  sequence_number: "2025"
+nga_accession: []
+specifications: Hand-colored lithograph construction with collage
+colors_or_sequence: null
+dimensions: 71.1 x 88.9 cm (28 x 35 in.)
+notes_on_dimensions: null
+weight: null
+support: Lanaquarelle 640 gram and Rives BFK white 300 gram mounted on 4-ply ragboard in Plexiglas box
+edition: 24 unique works
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Beaumont Buck, Jonathan Cross, Michael Erickson, Xavier Fumat, James Reid, Carmen
+    Schilaci
+  edition_printing: Beaumont Buck, Jonathan Cross, Michael Erickson, Xavier Fumat, James Reid, Carmen
+    Schilaci
+  edition_production: null
+fabrication_notes: Each element was printed in lithograph and then cut out by the artist and assembled
+  using any combination of Duramount “R” and hot glue. Some elements are mounted to laminated museum board.
+  After assembly, each construction was hand colored by the artist using Lyra aquacolor water-soluable
+  crayons and Tombo felt-tip pens. Signature location varies from piece to piece.
+remarks: null
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 46
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1364

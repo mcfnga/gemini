@@ -1,11 +1,45 @@
 catnum: "8.1"
-status: draft-pdf
+status: draft-archive
 sort: 171
 artist_no: 8
 artist: Daniel Buren
+series: null
 title: The Rotating Square - In and Out of the Frame
 dates:
+  start: "1988"
+  signature: "1989"
   publication: "1989"
+  notes: null
+gemini:
+  work_number: DB88-1179
+  sequence_number: "1414"
+nga_accession: []
+specifications: Series of 36 unique 4-panel arrangements of 2-color lithographs
+colors_or_sequence: (aluminum) 1. gray (hand-cut Mylar, photo plate), 2. black (painted wash Mylar, photo
+  plate)
+dimensions: 245.1 x 245.1 cm (96 1/2 x 96 1/2 in.)
+notes_on_dimensions: Installed dimensions are 96 1/2 x 96 1/2 in. Each framed panel is 47 1/2 x 47 1/2
+  in. The unframed size is 45 1/2 x 45 1/2 in.
+weight: null
+support: Arches Cover white
+edition: 36 unique works
+collaboration:
+  supervision: Claudio Stickar
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Darlene Scramuzza
+  edition_printing: Mark Mahaffey, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: 'The image shown is one of 36 unique works. The following are included: A1, A2, B1-B8, C1-C8,
+  D1-D4, E1-E4, F1-F5, and G1-G5. The orientation code is on the verso of each panel with Panel A at upper
+  left, Panel B at upper right, Panel C at lower right, and Panel D at lower left. An 8 1/2 x 11-in.signature
+  certificate comes with each work. No cancellation proof has yet been pulled.'
+copyright_line: © 2011 Daniel Buren / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0007/00071008.jpg
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=171

@@ -1,11 +1,42 @@
 catnum: "42.6"
-status: draft-pdf
+status: draft-archive
 sort: 1830
 artist_no: 42
 artist: Dorothea Rockburne
+series: null
 title: 'W.I.M.P. #1 State I'
 dates:
+  start: "1998"
+  signature: "1999"
   publication: "1999"
+  notes: null
+gemini:
+  work_number: DR98-1410A
+  sequence_number: "1771"
+nga_accession:
+- "2006.120.7"
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum) 1. purple, 2. blue
+dimensions: 104.1 x 81.3 cm (41 x 32 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 38 plus 10 AP, RTP, PP II, 2 GEL, 4 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, James Reid, Aaron Turner
+  edition_printing: Richard Kaz, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: The title of this print derives from the scientific acronym for “weakly interacting massive particle.”
+  A "WIMP" is a subatomic particle with a large mass that interacts with other matter principally through
+  gravitation. Scientists believe these particles were created by the high energies of the early universe.
+copyright_line: © 2011 Dorothea Rockburne / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 62
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1830

@@ -1,11 +1,44 @@
 catnum: "7.80"
-status: draft-pdf
+status: draft-archive
 sort: 153
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Numbers in Space
 dates:
+  start: "1991"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB91-177
+  sequence_number: "1481"
+nga_accession: []
+specifications: 7-panel, 1-color screenprint printed on both sides
+colors_or_sequence: 1. black (screen - all panels)
+dimensions: 50.8 x 40.6 cm (20 x 16 in.)
+notes_on_dimensions: null
+weight: null
+support: 4-ply Museum Board bright white
+edition: 20 unique works
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Kyle Militzer
+  edition_printing: Stanley Baden, Carmen Schilaci, Mark Schultz
+  edition_production: null
+fabrication_notes: null
+remarks: The image shown is one of 20 unique works. As per the artist's instructions, panels are to be
+  displayed hanging from the ceiling evenly spaced in clear Plexiglas sleeves. Numbers change with each
+  unique work. Odd numbers are printed black on a white background; even numbers are white on a printed
+  black background. Numbers 3320765 through 3320804 were used for this edition. Each set consists of two
+  7-digit "Borofsky Numbers". Odd numbers are printed black on a white background; even numbers are white
+  on a printed black background.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0084/00841004.jpg
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=153

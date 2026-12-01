@@ -1,11 +1,45 @@
 catnum: "41.107"
-status: draft-pdf
+status: draft-archive
 sort: 1672
 artist_no: 41
 artist: Robert Rauschenberg
+series: Bones and Unions
 title: Quorum
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RR75-720
+  sequence_number: "645"
+nga_accession:
+- "1991.74.275"
+specifications: Rag-mud, rope, bamboo, and mud
+colors_or_sequence: null
+dimensions: 162.6 x 114.3 x 11.4 cm (64 x 45 x 4 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 13 plus 7 AP, RTP, PP II, 3 SP, 2 GEL, CI
+collaboration:
+  supervision: Charles Ritt
+  experimentation_development: Hisashika Takahashi, Das, Robert Rauschenberg, Robert Peterson
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Rosamund Felsen, Robert Rauschenberg, Charles Ritt, Sarabhai family
+fabrication_notes: Rag-mud is a mixture of paper pulp, fenugreek powder, ground tamarind seed, chalk powder,
+  gum powder, copper sulfate, gum powder mixed to a paste with water, and tamarind seed mixed to a paste
+  with water. The rag-mud was shaped by hand from the artist's drawing. Indian rope was looped and imbedded
+  to protrude for hanging. While the rag-mud was being shaped, seven holes were formed from a bamboo jig.
+  A length of rope was imbedded into the mud piece as it was shaped by the artist. The other end of the
+  rope slipped through the bamboo and was then knotted.
+remarks: Artist's proof I has 6 holes rather than 7. Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0060/00601008.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1672

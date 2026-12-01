@@ -1,11 +1,44 @@
 catnum: "7.67"
-status: draft-pdf
+status: draft-archive
 sort: 140
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Turtle
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB90-1237
+  sequence_number: "1478"
+nga_accession: []
+specifications: 13-color lithograph and screenprint with gold leaf, varnish, and embossing
+colors_or_sequence: 1. black (aluminum), 2. yellow (aluminum - texture), 3. green (aluminum - texture),
+  4. blue (aluminum - texture), 5. red (aluminum - texture), 6. yellow (aluminum - flat), 7. green (aluminum
+  - flat), 8. blue (aluminum - flat), 9. red (aluminum - flat), 10. black (screen), 11. white (screen
+  - primer for gold leaf), 12. varnish (hand applied - primer for gold leaf), 13. gold leaf (collage),
+  14. black (screen), 15. embossment (texture plate - paper texture surrounding turtle), 16. beige (screen)
+dimensions: 149.9 x 111.8 cm (59 x 44 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 35 plus 8 AP, RTP, PPII, 2 GEL, 6 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Baughman, Kenneth Farley, Mark Mahaffey, James Reid, Carmen
+    Schilaci, Mark Schultz, Claudio Stickar
+  edition_printing: Stanley Baden, Carmen Schilaci, Mark Schultz, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: No Borofsky number is associated with this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0006/00061017.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=140

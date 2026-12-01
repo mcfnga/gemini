@@ -1,11 +1,47 @@
 catnum: "41.72"
-status: draft-pdf
+status: draft-archive
 sort: 1637
 artist_no: 41
 artist: Robert Rauschenberg
+series: Horsefeathers Thirteen Series
 title: Horsefeathers Thirteen-XII
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: RR72-485
+  sequence_number: "730"
+nga_accession:
+- "1990.27.46"
+specifications: 9-color offset lithograph, screenprint, pochoir, collage, and embossing
+colors_or_sequence: 1. blue (screen - hand-cut stencil), 2. tan (screen - hand-cut stencil), 3. white
+  (screen - hand-cut stencil), 4. white (pochoir - ink applied with stencil and brush), 5. yellow (photo
+  offset), 6. red (photo offset), 7. blue (photo offset), 8. red (photo offset), 9. 7 magazine pieces
+  (collage - cut from artist's stencils and glued to paper), 10. gloss varnish (screen), 11. embossing
+  (engraved plates)
+dimensions: 73.7 x 84.8 cm (29 x 33 3/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Jeff Goodman handmade white
+edition: 51 plus 6 AP, 9 TP, RTP, PP II, 3 GEL, WP, CI, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Collage and embossing by Ronald McPherson. Screenprint by Gary Reams, Jeffrey Wasserman.
+  edition_production: null
+fabrication_notes: This is an edition of both fixed and variable elements. The fixed elements consist
+  of the screenprinting and embossing. The variables are the offset lithograph printing, the collage,
+  and the pochoir. The artist supervised the production of all photo offset lithograph plates and the
+  variations in color printing of the editions.
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0058/00581013.jpg
+  count: 1
 source:
   pdf_index: page 55
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1637

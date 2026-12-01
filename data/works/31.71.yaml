@@ -1,11 +1,40 @@
 catnum: "31.71"
-status: draft-pdf
+status: draft-archive
 sort: 1044
 artist_no: 31
 artist: Roy Lichtenstein
+series: Expressionist Woodcuts
 title: The Student (Black State)
 dates:
+  start: "1980"
+  signature: "1981"
   publication: "1980"
+  notes: null
+gemini:
+  work_number: RL80-942A
+  sequence_number: "891"
+nga_accession:
+- "1996.56.106"
+specifications: 4-color woodcut
+colors_or_sequence: (wood block) 1. black, 2. black, 3. silver, 4. black
+dimensions: 97.2 x 85.7 cm (38 1/4 x 33 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: "8"
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Richard Garst, Serge Lozingot, James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Chris Sukimoto, Anthony Zepeda
+  edition_production: null
+fabrication_notes: All wood blocks were 9-ply Baltic Birch.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431002.jpg
+  count: 1
 source:
   pdf_index: page 35
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1044

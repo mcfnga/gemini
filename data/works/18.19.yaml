@@ -1,11 +1,42 @@
 catnum: "18.19"
-status: draft-pdf
+status: draft-archive
 sort: 327
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Coral Lyre Nine
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: SF72-5026
+  sequence_number: "492"
+nga_accession:
+- "1991.74.26"
+specifications: 9-color screenprint
+colors_or_sequence: (screen) 1. ultra blue, 2. light blue, 3. yellow, 4. magenta, 5. red, 6. green, 7.
+  orange, 8. pink, 9. purple
+dimensions: 108.0 x 138.4 cm (42 1/2 x 54 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Italia
+edition: 50 plus 9 AP, 4 TP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Robert Dressen assisted by Robert Knisel
+  edition_production: null
+fabrication_notes: Tusche screens were hand-drawn by the artist.
+remarks: null
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0014/00141004.jpg
+  count: 1
 source:
   pdf_index: page 11
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=327

@@ -1,11 +1,41 @@
 catnum: "28.62"
-status: draft-pdf
+status: draft-archive
 sort: 736
 artist_no: 28
 artist: Ellsworth Kelly
+series: Third Curve Series
 title: Brioude
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: EK73-673
+  sequence_number: "693"
+nga_accession:
+- "1990.27.34"
+specifications: 1-color intaglio with debossing and embossing
+colors_or_sequence: 1. light gray tone (intaglio - printed from ball-grained aluminum), 2. debossing (hand-cut
+  plastic die - hand-burnished), 3. embossing (hand-cut plastic die - hand-burnished)
+dimensions: 104.1 x 86.4 cm (41 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 16 plus 9 AP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Daniel Freeman
+  edition_printing: Daniel Freeman
+  edition_production: null
+fabrication_notes: null
+remarks: The same element was used for EK73-671 and EK73-672. Cancellation was documented with EK73-671.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0087/00871018.jpg
+  count: 1
 source:
   pdf_index: page 25
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=736

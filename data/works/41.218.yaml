@@ -1,11 +1,44 @@
 catnum: "41.218"
-status: draft-pdf
+status: draft-archive
 sort: 1783
 artist_no: 41
 artist: Robert Rauschenberg
+series: Speculations
 title: Witness (Speculations)
 dates:
+  start: "1994"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: RR94-5215
+  sequence_number: "1676"
+nga_accession:
+- "2000.177.63"
+specifications: 20-color screenprint
+colors_or_sequence: (screen) 1. magenta (flag), 2. yellow (flag), 3. cyan (flag), 4. gray (flag - spot
+  color), 5. red (flag - spot color), 6. black (flag), 7. magenta (glasses), 8. cyan (glasses - second),
+  9. magenta (glasses), 10. yellow (glasses), 11. blue (glasses), 12. magenta (glasses - spot color),
+  13. black (glasses), 14. magenta (cows), 15. cyan (cows), 16. yellow (cows), 17. black (cows), 18. red
+  (flag - spot color), 19. blue (flag - spot color), 20. gray (flag - spot color)
+dimensions: 174.0 x 80.0 cm (68 1/2 x 31 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor 640 gram
+edition: 55 plus 12 AP, RTP, PPII, 3 GEL, 10 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Eric Donato, Robert Meyer, Carmen Schilaci
+  edition_printing: Eric Donato, Robert Meyer
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0080/00801016.jpg
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1783

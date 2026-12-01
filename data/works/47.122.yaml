@@ -1,11 +1,41 @@
 catnum: "47.122"
-status: draft-pdf
+status: draft-archive
 sort: 2040
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Shelter Benefit Print
 dates:
+  start: "2000"
+  signature: "2000"
   publication: "2000"
+  notes: 1/40 through 40/40 were signed in 2000; all other prints were signed in 2002.
+gemini:
+  work_number: RS00-3301
+  sequence_number: "1864"
+nga_accession: []
+specifications: 2-color lithograph and etching
+colors_or_sequence: 1. black (aluminum), 2. black (copper), 3. transparent 5103 flat (sprayed onto entire
+  surface)
+dimensions: 88.9 x 115.6 cm (35 x 45 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Lanaquarelle
+edition: 40 plus 10 AP, RTP, PP II, 2 GEL, 9 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, James Reid, Amy Robinson, Carmen Schilaci, Jennifer Turner
+  edition_printing: Amy Robinson, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit the Shelter Foundation (art against trafficking in women and
+  sexual exploitation) in 2000. The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 69
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2040

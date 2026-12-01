@@ -1,11 +1,41 @@
 catnum: "9.5"
-status: draft-pdf
+status: draft-archive
 sort: 178
 artist_no: 9
 artist: Vija Celmins
+series: null
 title: Jupiter Moon - Constellation
 dates:
+  start: "1982"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: VC82-3077
+  sequence_number: "1059"
+nga_accession:
+- "1988.74.14"
+specifications: 3-color mezzotint and etching
+colors_or_sequence: (copper) 1. black (soft ground lift), 2. black (mezzotint), 3. black (hard ground
+  etching)
+dimensions: 60.3 x 47.0 cm (23 3/4 x 18 1/2 in.)
+notes_on_dimensions: The trial proof measures 23 1/2 x 18 3/4 in.
+weight: null
+support: Fabriano Rosapina white
+edition: 48 plus 12 AP, TP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Doris Simmelink
+  experimentation_development: null
+  processing_proofing: Doris Simmelink
+  edition_printing: Patrick Foye
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches Cover paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0007/00071015.jpg
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=178

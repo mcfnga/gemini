@@ -1,11 +1,39 @@
 catnum: "41.35"
-status: draft-pdf
+status: draft-archive
 sort: 1600
 artist_no: 41
 artist: Robert Rauschenberg
+series: Stoned Moon Series
 title: Ghost
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: RR69-291
+  sequence_number: "204"
+nga_accession: []
+specifications: 2-color lithograph
+colors_or_sequence: 1. pale blue (stone), 2. transparent blue (aluminum - photo plate)
+dimensions: 86.4 x 64.8 cm (34 x 25 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 2 plus 3 AP, RTP
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Kenneth Tyler assisted by Ronald Adams
+  edition_production: null
+fabrication_notes: The stone was printed cracked.
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0056/00561019.jpg
+  count: 1
 source:
   pdf_index: page 54
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1600

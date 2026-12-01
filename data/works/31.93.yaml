@@ -1,11 +1,63 @@
 catnum: "31.93"
-status: draft-pdf
+status: draft-archive
 sort: 1066
 artist_no: 31
 artist: Roy Lichtenstein
+series: Imperfect Series
 title: Imperfect Diptych 46 1/4" x 91 3/8"
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: RL87-1152
+  sequence_number: "1360"
+nga_accession:
+- "1991.74.150"
+specifications: 35-color woodcut, screenprint, and collage
+colors_or_sequence: 1. dark green (woodblock - 12-ply Baltic Birch), 2. blue (woodblock - puzzle piece
+  block), 3. yellow (woodblock - puzzle piece block), 4. pink (woodblock - puzzle piece block), 5. black
+  (woodblock - 12-ply Baltic Birch - key block), 6. black (woodblock - overprinting), 7. clearcoat (hand-cut
+  stencil - photo screen), 8. clearcoat (hand-cut stencil - photo screen), 9. clearcoat (hand-cut stencil
+  - photo screen), 10. clearcoat (hand-cut stencil - photo screen), 11. black (photo screen), 12. black
+  (photo screen), 13. black (hand-cut stencil - photo screen), 14. green (hand-cut stencil - photo screen),
+  15. light green (hand-cut stencil - photo screen), 16. light green (hand-cut stencil - photo screen),
+  17. light green (hand-cut stencil - photo screen), 18. brown (hand-cut stencil - photo screen), 19.
+  brown (hand-cut stencil - overprint), 20. brown (hand-cut stencil - photo screen), 21. brown (hand-cut
+  stencil - overprinting), 22. white (hand-cut stencil - photo screen), 23. white (hand-cut stencil -
+  photo screen 2nd coat), 24. white (hand-cut stencil - photo screen), 25. white (hand-cut stencil - photo
+  screen 2nd coat), 26. silver (hand-cut stencil - photo screen), 27. silver (hand-cut stencil - 1st overprint),
+  28 silver (hand-cut stencil - 2nd overprint), 29. silver (hand-cut stencil - 3rd overprint), 30. silver
+  (hand-cut stencil), 31. silver (hand-cut stencil - 1st overprint), 32. silver (hand-cut stencil - 2nd
+  overprint), 33. silver (hand-cut stencil - 3rd overprint), 34. silver Mylar (collage), 35. galvanized
+  Mylar (collage)
+dimensions: 117.5 x 232.1 cm (46 1/4 x 91 3/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Archivart rag board, 4-ply
+edition: 45 plus 14 AP, RTP, PP II, 3 GEL, SP, C
+collaboration:
+  supervision: Ronald McPherson, James Reid
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Barrie Goshko, Kenneth Herrand, Diana Kingsley, Serge Lozingot,
+    Ryu Okabayashi, Michelle Ries, Andrew Rubin
+  edition_printing: Stanley Baden, Kenneth Farley, Barrie Goshko, Diana Kingsley, Ronald McPherson, Michelle
+    Ries, Andrew Rubin, Kieth Stevens
+  edition_production: null
+fabrication_notes: For step 34, the silver Mylar collage, 5 mil metalized Mylar was coated on the reverse
+  with a pressure-sensitive adhesive and silicone release paper. A protective clearcoat was printed on
+  the surface. The print has hand-cut Mylar that was applied and run through the litho press. For the
+  35th printing, the galvanized Mylar collage was coated on the reverse with a pressure-sensitive adhesive
+  and silicone release paper. The surface was screenprinted with a clearcoat and the hand-cut Mylar was
+  applied and run through the litho press under pressure. The Archivart 4-ply rag board has a screenprinted
+  coating on the reverse for stabilization.
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441004.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1066

@@ -1,11 +1,54 @@
 catnum: "26.58.4"
-status: draft-pdf
+status: draft-archive
 sort: 620
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Four Panels from Untitled 1972
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: JJ73-623
+  sequence_number: "557"
+nga_accession:
+- "1981.5.40"
+specifications: 1 panel from a 4-panel lithograph with debossing
+colors_or_sequence: 1. white (aluminum), 2. transparent cool gray green (aluminum), 3. transparent pink
+  flesh (aluminum), 4. transparent warm beige (aluminum), 5. warm tan pink (aluminum), 6. transparent
+  gray green (aluminum), 7. transparent brown (stone), 8. blue (aluminum), 9. purple (aluminum), 10. yellow
+  (aluminum), 11. orange (aluminum), 12. red (aluminum), 13. green (aluminum), 14. gray (aluminum), black,
+  15. embossing (zinc)
+dimensions: 101.6 x 72.4 cm (40 x 28 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Laurence Barker handmade gray
+edition: 'Panel D/D: 45 plus 10 AP, 24 TP, RTP, 3 PPII, 3 GEL, 28 EB, OK JJ'
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Charles Ritt, James Webb
+  edition_printing: Serge Lozingot, Charles Ritt, James Webb
+  edition_production: null
+fabrication_notes: Panel D/D is a 14-color lithograph.
+remarks: 'Panel D/D: 28 elements in black are 2 sets of 14 impressions in black of each element printed
+  on Roll Arches or Arches Moldmade buff paper. These sets were signed 1/2 and 2/2. The other proof was
+  the first proof accepted by the artist at the completion of the proofing period and was signed "OK JJ."
+  All OK JJ proofs were assigned to Jasper Johns while the right to print proofs were given to the printers.
+  The printer''s proofs were signed PPII, PP III, and PPIV. Of the trial proofs, 1 is on Arches buff,
+  1 on Angoumois a la Main, 2 on yellow Angoumois a la Main paper, 1 on brown John Koller handmade paper,
+  1 on light green John Koller handmade paper, 1 on Rives Mouldmade paper, 1 on white John Koller handmade
+  paper, 1 on Laurence Barker gray handmade paper, and 15 are on Mouldmade Copperplate Deluxe paper. The
+  cancellation proof was documented with JJ73-708. Panels may be displayed side by side in the following
+  4 arrangements: (A/D, B/D, C/D, D/D); (B/D, C/D, D/D, A/D); (C/D, D/D, A/D, B/D); (D/D, A/D, B/D, C/D).'
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0028/00281002.jpg
+  - d0094/00941004.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=620

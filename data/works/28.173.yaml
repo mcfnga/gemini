@@ -1,11 +1,40 @@
 catnum: "28.173"
-status: draft-pdf
+status: draft-archive
 sort: 849
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Untitled (Purple)
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: EK87-1171
+  sequence_number: "1374"
+nga_accession:
+- "1991.74.123"
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum) 1. purple (texture), 2. purple (transparent)
+dimensions: 129.5 x 116.8 cm (51 x 46 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 18 plus 6 AP, TP, RTP, PP II, 3 GEL, 5 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Diedre Austin, Kenneth Farley, Diana Kingsley, James Reid, Andrew Rubin
+  edition_printing: Diedre Austin, Robert Hollister, Andrew Rubin
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0036/00361018.jpg
+  count: 1
 source:
   pdf_index: page 29
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=849

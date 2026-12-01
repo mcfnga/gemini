@@ -1,11 +1,41 @@
 catnum: "33.3"
-status: draft-pdf
+status: draft-archive
 sort: 1103
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Coconut Grove (State)
 dates:
+  start: "1987"
+  signature: "1987"
   publication: "1987"
+  notes: null
+gemini:
+  work_number: MM87-1160A
+  sequence_number: "1336"
+nga_accession:
+- "2000.177.42"
+specifications: 9-color lithograph
+colors_or_sequence: (aluminum - tusche wash on Mylar - photo plate) 1. lavender, 2. light blue, 3. yellow
+  green, 4. orange, 5. yellow orange, 6. turquoise, 7. purple, 8. brown, 9. dark green
+dimensions: 87.6 x 71.1 cm (34 1/2 x 28 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: "26"
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Diedre Austin, Kenneth Farley
+  edition_printing: Michelle Ries
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was documented with MM87-1160.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0089/00891010.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1103

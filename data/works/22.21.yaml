@@ -1,11 +1,43 @@
 catnum: "22.21"
-status: draft-pdf
+status: draft-archive
 sort: 448
 artist_no: 22
 artist: Michael Heizer
+series: null
 title: 'Swiss Survey #1'
 dates:
+  start: "1980"
+  signature: "1984"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: MH80-975
+  sequence_number: "1226"
+nga_accession:
+- "1986.90.11"
+specifications: 14-color offset lithograph and screenprint
+colors_or_sequence: 1. tan (offset), 2. black (offset), 3. black/sepia (offset), 4. white (screen), 5.
+  light gray (screen), 6. yellow (screen), 7. light green (screen), 8. light yellow (screen), 9. ochre
+  (screen), 10. lavender (screen), 11. blue (screen), 12. red (screen), 13. silver (screen), 14. black
+  (screen)
+dimensions: 85.7 x 133.7 cm (33 3/4 x 52 5/8 in.)
+notes_on_dimensions: null
+weight: null
+support: St. Cuthberts Somerset Satin
+edition: 34 plus 8 AP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Richard Garst, Ronald McPherson, James Reid, Anthony Zepeda
+  edition_printing: Alan Lithography Inc., Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has been pulled but not signed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0020/00201012.jpg
+  count: 1
 source:
   pdf_index: page 15
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=448

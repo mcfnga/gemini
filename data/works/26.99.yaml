@@ -1,11 +1,43 @@
 catnum: "26.99"
-status: draft-pdf
+status: draft-archive
 sort: 664
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Two Flags (Whitney Anniversary)
 dates:
+  start: "1979"
+  signature: "1980"
   publication: "1980"
+  notes: null
+gemini:
+  work_number: JJ79-847
+  sequence_number: "854"
+nga_accession:
+- "1983.71.13"
+- "1988.74.70"
+specifications: 7-color lithograph
+colors_or_sequence: (aluminum) 1. red (tusche wash), 2. blue (tusche wash), 3. yellow (tusche wash) 4.
+  red (tusche wash), 5. blue (tusche wash), 6. yellow (tusche wash), 7. off-white (tusche)
+dimensions: 127.0 x 86.0 cm (50 x 33 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 51 plus 11 AP, 11 TP, RTP, PP II, 3 GEL, 14 EB, 2 C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Martin Klein, Serge Lozingot, Chris Sukimoto
+  edition_printing: Serge Lozingot assisted by Martin Klein
+  edition_production: null
+fabrication_notes: null
+remarks: 2 trial proofs A are on Koller HMP gray paper. 2 trial proofs B are on Koller HMP white paper.
+  3 trial proofs C and 4 trial proofs D are on Kurotani paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0029/00291013.jpg
+  count: 1
 source:
   pdf_index: page 23
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=664

@@ -1,11 +1,41 @@
 catnum: "47.123"
-status: draft-pdf
+status: draft-archive
 sort: 2041
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Galileo Galilei
 dates:
+  start: "2000"
+  signature: "2001"
   publication: "2001"
+  notes: 24/75 through 28/75, 30/75, 34/75 through 36/75, 40/75, 41/75, and 43/75 were signed in 2001;
+    all other prints were signed in 2002.
+gemini:
+  work_number: RS00-3311
+  sequence_number: "1865"
+nga_accession: []
+specifications: 1-color photogravure
+colors_or_sequence: 1. black (copper - photogravure)
+dimensions: 48.9 x 38.7 cm (19 1/4 x 15 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Velvet
+edition: 75 plus 10 AP, TP, CTP, RTP, PP II, 2 GEL, 3 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Amy Robinson, Jennifer Turner
+  edition_printing: Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: Color trial proof 1 is on Fabriano Artistico paper; color trial proof 2 is on Copperplate paper;
+  color trial proofs 3 and 4 are on Fabriano Tiepolo paper. The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 69
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2041

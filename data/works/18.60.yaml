@@ -1,11 +1,52 @@
 catnum: "18.60"
-status: draft-pdf
+status: draft-archive
 sort: 368
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Untitled
 dates:
+  start: "1986"
+  signature: "1987"
   publication: "1987"
+  notes: null
+gemini:
+  work_number: SF86-5169
+  sequence_number: "1298"
+nga_accession:
+- "1991.74.40"
+specifications: 36-color screenprint
+colors_or_sequence: (screen) 1. transparent yellow, 2. yellow orange (upper right), 3. yellow (lower left),
+  4. green shade yellow (lower right), 5. green shade yellow (lower right), 6. transparent light green
+  (upper left), 7. transparent red (lower right), 8. red (lower right), 9. red (lower right), 10. red
+  (lower right), 11. red (upper right), 12. red (upper right), 13. red (lower left), 14. red (lower left),
+  15. blue/green (right), 16. green, 17. orange (upper left), 18. red (upper left), 19. transparent blue
+  shade green (upper right), 20. emerald green, 21. transparent blue (lower right), 22. ultramarine (upper
+  left), 23. transparent blue (upper left), 24. ultramarine (upper left), 25. lavender (lower right),
+  26. pastel blue/green (upper right), 27. lavender (lower left), 28. purple (lower left), 29. pastel
+  blue/green (upper right), 30. dark cerulean blue (lower left), 31. dark blue (lower left), 32. dark
+  red (upper left), 33. green (upper left), 34. dark cerulean blue (lower right), 35. green (upper left),
+  36. dark cerulean blue (upper right)
+dimensions: 213.4 x 153.0 cm (84 x 60 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Inveresk Exeter cover
+edition: 56 plus 16 AP, 10 CTP, RTP, PPII, 3 GEL, 7 SP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Ronald McPherson
+  edition_printing: Stephanie du Tan, Kenneth Herrand, Ann Johnston, James McGowan, Edan McPherson, Patience
+    McPherson, Ronald McPherson, Kieth Stevens, Hope Weiss, Rush White
+  edition_production: null
+fabrication_notes: null
+remarks: No cancellation proof exists; the screens were washed out at the completion of edition printing.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0016/00161002.jpg
+  count: 1
 source:
   pdf_index: page 13
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=368

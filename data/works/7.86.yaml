@@ -1,11 +1,40 @@
 catnum: "7.86"
-status: draft-pdf
+status: draft-archive
 sort: 159
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Male/Female
 dates:
+  start: "1999"
+  signature: "1999"
   publication: "1999"
+  notes: null
+gemini:
+  work_number: JB99-5258
+  sequence_number: "1824"
+nga_accession: []
+specifications: 16-color screenprint
+colors_or_sequence: (screen) 1. light red, 2. light blue, 3. light green, 4. light yellow, 5. medium red,
+  6. medium green, 7. medium blue, 8. medium yellow, 9. dark red, 10. dark blue, 11. dark green, 12. dark
+  blue, 13. light beige, 14. medium beige, 15. dark beige, 16. dark red touch
+dimensions: 64.1 x 47.0 cm (25 1/4 x 18 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 45 plus 8 AP, RTP, PP II, GEL, 7 SP, C
+collaboration:
+  supervision: Richard Kaz, James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, James Reid, Maureen M. Staley
+  edition_printing: Richard Kaz, Maureen M. Staley
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=159

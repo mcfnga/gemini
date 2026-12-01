@@ -1,11 +1,42 @@
 catnum: "28.66"
-status: draft-pdf
+status: draft-archive
 sort: 740
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Spectrum
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: EK73-5067
+  sequence_number: "465"
+nga_accession:
+- "1981.5.55"
+specifications: 14-color screenprint
+colors_or_sequence: (screen - hand-cut stencil) 1. white, 2. yellow orange, 3. yellow green, 4. purple,
+  5. blue purple, 6. blue, 7. blue green, 8. green, 9. light green, 10. red purple, 11. magenta, 12. red,
+  13. red orange, 14. orange
+dimensions: 86.0 x 212.1 cm (33 7/8 x 83 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 34 plus 9 AP, 6 TP, RTP, PPII, 3 GEL, 2 SP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Robert Knisel assisted by Gary Reams
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0032/00321003.jpg
+  count: 1
 source:
   pdf_index: page 25
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=740

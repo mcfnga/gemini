@@ -1,11 +1,45 @@
 catnum: "18.32"
-status: draft-pdf
+status: draft-archive
 sort: 340
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Untitled
 dates:
+  start: "1976"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: SF76-790
+  sequence_number: "751"
+nga_accession:
+- "1981.5.108"
+specifications: 10-color lithograph
+colors_or_sequence: '(aluminum) 1. black (plate #1 - top triangle), 2. black (plate #1 - bottom triangle),
+  3. black (plate #5 - top triangle), 4. black (plate #5 - bottom triangle), 5. black (plate #4 - top
+  triangle), 6. black (plate #4 - bottom triangle), 7. black (plate #3 - top triangle), 8. black (plate
+  #3 - bottom triangle), 9. black (plate #2 - top triangle), 10. black (plate #2 - bottom triangle)'
+dimensions: 129.5 x 129.4 cm (51 x 50 15/16 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 25 plus 7 AP, TP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Mark Stock, James Webb
+  edition_printing: Edward Henderson assisted by Mark Stock, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: 'The cancellation proof also cancels SF75-728, SF75-730 and SF76-791. Plates #1, #3, #4, and
+  #5 were also used in SF75-728, SF75-730, and SF76-791. Plate #2 was also used in SF-75-730 and SF76-791.'
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0014/00141014.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=340

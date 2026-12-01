@@ -1,11 +1,40 @@
 catnum: "59.1"
-status: draft-pdf
+status: draft-archive
 sort: 2262
 artist_no: 59
 artist: Frank Gehry
+series: null
 title: Untitled
 dates:
+  start: "1998"
+  signature: "2002"
   publication: "2001"
+  notes: 6/12, AC 1/4 and AC 3/4 were signed in 2001.
+gemini:
+  work_number: FG99-213
+  sequence_number: "1896"
+nga_accession: []
+specifications: Laminated fiberglass with color pigment
+colors_or_sequence: 1. fiberglass resin and cloth
+dimensions: 76.2 x 116.8 x 157.5 cm (30 x 46 x 62 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 12 plus 4 AC
+collaboration:
+  supervision: James Reid
+  experimentation_development: Richard Kaz, Gaston Nogeles, Minyoung Park, Ralph Ramirez, James Reid,
+    Amy Robinson, Aaron Turner
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Ralph Ramirez, James Reid, Amy Robinson
+fabrication_notes: Layers of fiberglass resin and cloth were laid onto a collapsible rubber/plaster of
+  paris matrix mold. The pigment color varies with each piece.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 76
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2262

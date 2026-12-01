@@ -1,11 +1,43 @@
 catnum: "31.121"
-status: draft-pdf
+status: draft-archive
 sort: 1094
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Modern Art II
 dates:
+  start: "1995"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: RL95-5223
+  sequence_number: "1671"
+nga_accession:
+- "2000.177.93"
+specifications: 15-color screenprint
+colors_or_sequence: (screen) 1. gray , 2. dark green, 3. light yellow, 4. light orange, 5. yellow, 6.
+  orange, 7. light blue (eye), 8. light green (eye), 9. new light green (solid stripe), 10. medium green
+  (stripes), 11. ultramarine blue, 12. ultramarine blue, 13. ultramarine blue, 14. green, 15. red, 16.
+  red (solid), 17. red (solid), 18. medium blue, 19. black
+dimensions: 122.6 x 97.2 cm (48 1/4 x 38 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor
+edition: 50 plus 10 AP, 1 RTP, PPII, 2 GEL, C, 8 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Hirahara, Robert Meyer, Wendy Nield, Desiree Scott
+  edition_printing: Paul Gellman, James Reid, Matthew Thomason
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0079/00791006.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1094

@@ -1,11 +1,39 @@
 catnum: "43.17"
-status: draft-pdf
+status: draft-archive
 sort: 1851
 artist_no: 43
 artist: James Rosenquist
+series: null
 title: Fireworks for President Clinton
 dates:
+  start: "1996"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: JR96-5243
+  sequence_number: "1704"
+nga_accession: []
+specifications: 5-color screenprint
+colors_or_sequence: (screen) 1. ultramarine dark, 2. rose red, 3. ultramarine light, 4. orange, 5. yellow
+dimensions: 71.1 x 71.1 cm (28 x 28 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Royal white
+edition: 75 plus 25 AP, RTP, PPII, 3 GEL, 26 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid
+  edition_printing: Aiko Baden, Stanley Baden
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © James Rosenquist and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0082/00821002.jpg
+  count: 1
 source:
   pdf_index: page 62
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1851

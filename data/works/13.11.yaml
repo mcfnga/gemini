@@ -1,11 +1,44 @@
 catnum: "13.11"
-status: draft-pdf
+status: draft-archive
 sort: 223
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Six Frame
 dates:
+  start: "1972"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RD72-5033
+  sequence_number: "526"
+nga_accession:
+- "1985.47.30"
+specifications: 8-color screenprint
+colors_or_sequence: 1. marbleized background (screen - hand-drawn by the artist), 2. blue yellow red spectrum
+  (screen - hand-drawn by the artist), 3. purple yellow green spectrum (screen - hand-drawn by the artist),
+  4. brown (screen - hand-drawn by the artist), 5. blue (screen - hand-drawn by the artist), 6. dark blue
+  black (screen - hand-drawn by the artist), 7. gloss varnish (screen - hand-cut stencil), 8. gloss varnish
+  (screen - hand-cut stencil)
+dimensions: 73.0 x 106.4 cm (28 3/4 x 41 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 50 plus 8 AP, 8 TP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Ronald McPherson, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Jeffrey Wasserman
+  edition_printing: Jeffrey Wasserman assisted by Robert Dressen, Robert Knisel
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0009/00091004.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=223

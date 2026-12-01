@@ -1,11 +1,45 @@
 catnum: "15.2"
-status: draft-pdf
+status: draft-archive
 sort: 271
 artist_no: 15
 artist: Richard Diebenkorn
+series: null
 title: M
 dates:
+  start: "1984"
+  signature: "1984"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: RiDi84-1100
+  sequence_number: "1192"
+nga_accession:
+- "1991.74.21"
+specifications: 12-color lithograph
+colors_or_sequence: 1. off-white (stone), 2. transparent red (aluminum), 3. light blue (aluminum), 4.
+  transparent red (aluminum), 5. yellow (aluminum), 6. blue black (stone), 7. brown (aluminum), 8. transparent
+  ochre (aluminum), 9. warm gray (aluminum), 10. warm gray (aluminum), 11. neutral gray (aluminum), 12.
+  blue (aluminum)
+dimensions: 78.1 x 56.8 cm (30 3/4 x 22 3/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 10 AP, RTP, PPII, 3 GEL, 7 CTP, 4 TP, SP, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Kevin Kennedy, Serge Lozingot, James Reid, Chris Sukimoto
+  edition_printing: Mari Andrews, Alan Holoubek, Serge Lozingot, James Reid, Rachel Smookler, Chris Sukimoto,
+    Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: Sizes vary slightly among the color trial proof and trial proof impressions. Trial proof 3, color
+  trial proof 4, and color trial proof 7 are printed on Laurence Barker paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0011/00111003.jpg
+  count: 1
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=271

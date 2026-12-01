@@ -1,11 +1,41 @@
 catnum: "41.21"
-status: draft-pdf
+status: draft-archive
 sort: 1586
 artist_no: 41
 artist: Robert Rauschenberg
+series: Stoned Moon Series
 title: Horn
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: RR69-276
+  sequence_number: "162"
+nga_accession:
+- "1991.74.239"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone)
+dimensions: 112.4 x 86.4 cm (44 1/4 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives Special
+edition: 58 plus 6 AP, 3 TP, RTP, PP II, 3 GEL, RRF , C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Charles Ritt assisted by Timothy Isham
+  edition_production: null
+fabrication_notes: The stone cracked in the lower section of the image during proofing. The edition was
+  printed with the stone in this condition.
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0056/00561010.jpg
+  count: 1
 source:
   pdf_index: page 53
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1586

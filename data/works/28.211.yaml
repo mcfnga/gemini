@@ -1,11 +1,42 @@
 catnum: "28.211"
-status: draft-pdf
+status: draft-archive
 sort: 887
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Red Curve (for Joel)
 dates:
+  start: "1993"
+  signature: "1993"
   publication: "1993"
+  notes: The edition was signed in 1993 and proofs were signed in 1995.
+gemini:
+  work_number: EK93-1344
+  sequence_number: "1583"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. red (aluminum)
+dimensions: 55.9 x 40.6 cm (22 x 16 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 130 plus 20 AP, TP, RTP, PP II, 3 GEL, 20 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid, Carmen Schilaci
+  edition_printing: James Reid assisted by Jennifer Azzarone and Desiree Scott
+  edition_production: null
+fabrication_notes: null
+remarks: 'This work was created in support of the campaign of Los Angeles City Councilman Joel Wachs.
+  The artist has specified the following for the framing of this particular work: 700 clear maple with
+  an 8-ply white rag mat, 4-in. spacing at top, sides, and bottom and a 4-ply white rag float, archival
+  corrugated strainer and UF3 Plexiglas face. Frame size: 30 7/8 x 24 3/8 in.'
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0038/00381015.jpg
+  count: 1
 source:
   pdf_index: page 30
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=887

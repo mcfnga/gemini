@@ -1,11 +1,40 @@
 catnum: "41.27"
-status: draft-pdf
+status: draft-archive
 sort: 1592
 artist_no: 41
 artist: Robert Rauschenberg
+series: Stoned Moon Series
 title: Sky Rite
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: RR69-283
+  sequence_number: "184"
+nga_accession:
+- "1985.47.157"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone)
+dimensions: 83.8 x 58.4 cm (33 x 23 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 56 plus 6 AP, RTP, PP II, 3 GEL, RRF, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ronald Adams assisted by Timothy Isham
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0090/00901007.jpg
+  count: 1
 source:
   pdf_index: page 54
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1592

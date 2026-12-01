@@ -1,11 +1,50 @@
 catnum: "37.2"
-status: draft-pdf
+status: draft-archive
 sort: 1436
 artist_no: 37
 artist: Isamu Noguchi
+series: null
 title: Pylon
 dates:
+  start: "1980"
+  signature: "1980"
   publication: "1981"
+  notes: The work is stamped 1959-1980.
+gemini:
+  work_number: IN80-2059
+  sequence_number: "924"
+nga_accession: []
+specifications: Galvanized steel edition sculpture
+colors_or_sequence: null
+dimensions: 285.0 x 36.0 x 33.0 cm (112 3/16 x 14 3/16 x 13 in.)
+notes_on_dimensions: The dimensions listed above are for the column of the sculpture. The base measures
+  20 x 20 x 1 1/4 in.
+weight: null
+support: null
+edition: 18 plus 6 FC, 2 TP, 2 SP, 3 GEL, NGA, P
+collaboration:
+  supervision: Peter Carlson, Stanley Grinstein
+  experimentation_development: null
+  processing_proofing: Peter Carlson, Stanley Grinstein
+  edition_printing: Peter Carlson
+  edition_production: null
+fabrication_notes: Full-size paper patterns were made from the artist's maquette and used as a basis to
+  flame-cut the four steel plates that make up the sculpture. The .250" hot-rolled mild steel plates were
+  then de-scaled and beveled with a grinder in preparation for welding. The four parts were heli-arched
+  (welded) together in the fixtures to hold alignment of the surfaces. The weld beads were removed by
+  hand-grinding to a finished surface. The assembled pieces were then sandblasted to remove all scale
+  in preparation for galvanizing. The piece was hot-dipped, galvanized, and treated with 50% water / 50%
+  metal prep and a coating of light oil. The base was manufactured from 1.250" hot rolled mild steel,
+  flame-cut to 20 x 20" with four 1/2-13 threaded holes for mounting the piece. After some hand-grinding
+  of the edges to remove the scale, the remaining processes were the same as those of the column of the
+  sculpture as listed above.
+remarks: Cancellation is not applicable.
+copyright_line: © 2011 Isamu Noguchi / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0049/00491016.jpg
+  count: 1
 source:
   pdf_index: page 48
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1436

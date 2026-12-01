@@ -1,11 +1,43 @@
 catnum: "22.12"
-status: draft-pdf
+status: draft-archive
 sort: 439
 artist_no: 22
 artist: Michael Heizer
+series: Lashonda Series
 title: Edition Six
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: MH75-5144
+  sequence_number: "651"
+nga_accession:
+- "1981.5.177"
+specifications: 1-color screenprint with drawing
+colors_or_sequence: (polyester screen) 1. silver, 2. black
+dimensions: 106.7 x 106.7 cm (42 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 14 plus 6 AP, RTP, PPII, SP, 2 GEL, C, all unique prints
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Robert Knisel, Jeffrey Wasserman
+  edition_printing: Robert Knisel assisted by Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: The artist executed each unique drawing through an open screen using a variety of screenprint
+  inks. Although the line element is consistent, the color varies throughout the edition and in accompanying
+  proofs.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0019/00191007.jpg
+  - d0019/00191008.jpg
+  count: 2
 source:
   pdf_index: page 15
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=439

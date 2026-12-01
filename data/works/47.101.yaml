@@ -1,11 +1,39 @@
 catnum: "47.101"
-status: draft-pdf
+status: draft-archive
 sort: 2019
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Mojo
 dates:
+  start: "1998"
+  signature: "1999"
   publication: "1999"
+  notes: SP2/5 through SP5/5 and TP1 and 2 were signed in 2000.
+gemini:
+  work_number: RS98-3272
+  sequence_number: "1780"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 flat (sprayed onto entire surface)
+dimensions: 90.2 x 110.5 cm (35 1/2 x 43 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin white 850 gram
+edition: 31 plus 10 AP, 2 TP, RTP, PP II, 2 GEL, 5 SP
+collaboration:
+  supervision: Matthew Jackson, James Reid
+  experimentation_development: null
+  processing_proofing: Matthew Jackson, Carmen Schilaci, Maureen M. Staley, Jennifer Turner
+  edition_printing: Matthew Jackson, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 68
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2019

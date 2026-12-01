@@ -1,11 +1,47 @@
 catnum: "41.94"
-status: draft-pdf
+status: draft-archive
 sort: 1659
 artist_no: 41
 artist: Robert Rauschenberg
+series: Hoarfrost Editions
 title: Scrape
 dates:
+  start: "1974"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RR74-691
+  sequence_number: "575"
+nga_accession:
+- "1981.5.81"
+specifications: Offset lithograph transferred to collage of paper bags and fabric
+colors_or_sequence: null
+dimensions: 193.0 x 91.4 cm (76 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper bag, China silk, and silk chiffon
+edition: 32 plus 10 AP, 4 TP, RTP, PP II, 3 GEL, Master Proof, CI
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Ronald McPherson, Charles Ritt, Barbara Thomason, James Webb
+  edition_printing: Edward Henderson assisted by Robert Bigelow, Edward Hamilton, Serge Lozingot
+  edition_production: null
+fabrication_notes: 'The master proof was assembled by the artist and became the guide for the printers''
+  right to print proof. The process sequence is as follows: 1. a sunset image printed in offset and newspaper
+  imagery were transferred to chiffon, 2. paper bags were glued to China silk with acrylic polymer matte
+  medium,3. a shell image printed in offset was transferred to pink China silk, 4. silk chiffon was glued
+  to pink China silk with acrylic polymer matte medium, 5. images of a stone figure and an ostrich egg
+  in offset, as well as newspaper imagery were transferred to tan China silk, 6. tan China silk with an
+  image of an airplane was glued to pink China silk with acrylic polymer matte medium. The two holes at
+  the top right and top left were machine-stitched to accommodate nails for hanging.'
+remarks: Cancellation not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0059/00591015.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1659

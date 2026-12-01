@@ -1,11 +1,42 @@
 catnum: "50.8"
-status: draft-pdf
+status: draft-archive
 sort: 2145
 artist_no: 50
 artist: Saul Steinberg
+series: null
 title: Gogol II
 dates:
+  start: "1984"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: ST83-3109
+  sequence_number: "1185"
+nga_accession:
+- "1989.55.78"
+specifications: 6-color etching, aquatint, and engraving
+colors_or_sequence: 1. red (copper - aquatint), 2. green (copper - aquatint), 3. umber (copper - aquatint),
+  4. gray (copper - aquatint), 5. black (copper - aquatint), 6. blue (magnesium - photoengraving)
+dimensions: 69.8 x 50.8 cm (27 1/2 x 20 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 52 plus 10 AP, RTP, PP II, 3 GEL, NGA, 2 C
+collaboration:
+  supervision: Kenneth Farley, Doris Simmelink
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Doris Simmelink
+  edition_printing: Kenneth Farley, Doris Simmelink
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 The Saul Steinberg Foundation / Artists Rights Society (ARS), New York; © Gemini
+  G.E.L. and the Artist
+images:
+  archive:
+  - d0073/00731012.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2145

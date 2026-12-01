@@ -1,11 +1,40 @@
 catnum: "41.4"
-status: draft-pdf
+status: draft-archive
 sort: 1569
 artist_no: 41
 artist: Robert Rauschenberg
+series: Booster and 7 Studies
 title: 'Test Stone #4'
 dates:
+  start: "1967"
+  signature: "1967"
   publication: "1967"
+  notes: null
+gemini:
+  work_number: RR67-104
+  sequence_number: "29"
+nga_accession:
+- "1991.74.246"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone)
+dimensions: 61.0 x 86.4 cm (24 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 46 plus 5 AP, 5 TP, RTP, PP II, 2 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0055/00551015.jpg
+  count: 1
 source:
   pdf_index: page 53
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1569

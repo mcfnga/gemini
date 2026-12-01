@@ -1,11 +1,40 @@
 catnum: "4.7"
-status: draft-pdf
+status: draft-archive
 sort: 46
 artist_no: 4
 artist: John Baldessari
+series: A French Horn Player, A Square Blue Moon, and Other Subjects
 title: Two Sunsets (one with Square Blue Moon)
 dates:
+  start: "1991"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: JBA91-1272
+  sequence_number: "1613"
+nga_accession: []
+specifications: 6-color screenprint
+colors_or_sequence: (screen) 1. black, 2. magenta, 3. yellow, 4. cyan, 5. black, 6. yellow, 7. magenta,
+  8. cyan, 9. light blue, 10. TW 4103 Clearcoat
+dimensions: 121.9 x 81.3 cm (48 x 32 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 49 plus 8 AP, RTP, PPII, 3 GEL, 7 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Reid, Carmen Schilaci, Claudio Stickar, Mark Mahaffey
+  edition_printing: Jennifer Azzarone, Stanley Baden, James Hirahara
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0003/00031004.jpg
+  count: 1
 source:
   pdf_index: page 2
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=46

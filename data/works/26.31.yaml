@@ -1,11 +1,42 @@
 catnum: "26.31"
-status: draft-pdf
+status: draft-archive
 sort: 590
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Target
 dates:
+  start: "1971"
+  signature: "1970"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: JJ71-373
+  sequence_number: "276"
+nga_accession: []
+specifications: 3-color lithograph with collage in a wooden box
+colors_or_sequence: 1. gray (stone), 2. black (rubber stamp)
+dimensions: 31.1 x 25.4 cm (12 1/4 x 10 in.)
+notes_on_dimensions: The dimensions listed above represent the size of the print. The box size is 13 3/8
+  x 11 1/8 x 1 in.
+weight: null
+support: Hahnemühle Copperplate
+edition: 50 plus 6 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: Kenneth Tyler
+  edition_production: null
+fabrication_notes: A red brush and cakes of red, yellow, and blue watercolor were glued to the surface
+  of the print.
+remarks: An edition of 22,500 in offset lithography with collage was created for the exhibition catalogue
+  Technics and Creativity [Gemini G.E.L., The Museum of Modern Art] (New York, 1971).
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0026/00261013.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=590

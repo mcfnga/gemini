@@ -1,11 +1,58 @@
 catnum: "31.97"
-status: draft-pdf
+status: draft-archive
 sort: 1070
 artist_no: 31
 artist: Roy Lichtenstein
+series: Imperfect Series
 title: Imperfect 67 5/8" x 91 1/2"
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: RL87-1156
+  sequence_number: "1364"
+nga_accession: []
+specifications: 21-color woodcut, screenprint, and collage
+colors_or_sequence: 1. yellow (woodblock - puzzle piece block), 2. medium orange (woodblock - puzzle piece
+  block), 3. light orange (woodblock - puzzle piece block), 4. black (woodblock - puzzle piece block),
+  5. gloss black (woodblock - puzzle piece block), 6. orange (woodblock - key block), 7. yellow (woodblock
+  - key block), 8. red (woodblock - key block), 9. gray (woodblock - key block), 10. red (photo screen),
+  11. turquoise (hand-cut stencil - photo screen), 12. dark blue (hand-cut stencil - photo screen), 13.
+  dark blue (screen - hand-cut stencil - 1st overprint), 14. dark blue (screen - hand-cut stencil - 2nd
+  overprint), 15. clearcoat (screen - hand-cut stencil - underprint), 16. silver (screen - hand-cut stencil),
+  17. silver (screen - hand-cut stencil - 1st overprint), 18. silver (screen - hand-cut stencil - 2nd
+  overprint), 19. silver (screen - hand-cut stencil - 3rd overprint), 20. silver Mylar (screen), 21. galvanized
+  Mylar
+dimensions: 171.8 x 232.4 cm (67 5/8 x 91 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper Technologies, Inc. Supra 100
+edition: 45 plus 14 AP, RTP, PP II, 3 GEL, 6 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Diedre Austin, Kenneth Farley, Serge Lozingot, James Reid, Michelle Ries, Claudio
+    Stickar
+  edition_printing: Stanley Baden, Kenneth Herrand, Diana Kingsley, Ronald McPherson, Ryu Okabayashi,
+    James Reid, Kieth Stevens, Hope Weiss
+  edition_production: null
+fabrication_notes: The woodblocks were 12-ply Baltic Birch. For the 20th printing, the silver Mylar collage,
+  5 mil metalized Mylar was coated on the reverse with a pressure-sensitive adhesive and silicone release
+  paper. A protective clearcoat was screenprinted on the surface. The print has hand-cut Mylar that was
+  applied. For the 21st printing, the galvanized Mylar collage was coated on the reverse with a pressure-sensitive
+  adhesive and silicone release paper. The surface has a screenprinted clear coat and a silver photo screen
+  printed from a Mylar rubbing. The print was screenprinted with a clearcoat and the hand-cut Mylar was
+  applied and run through the litho press under pressure. The Supra 100 paper was laminated with a screenprinted
+  adhesive and adhered under pressure to create a 3-ply sheet of paper. Each sheet has an additional screenprinted
+  coating on the reverse for stabilization.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441008.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1070

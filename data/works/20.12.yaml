@@ -1,11 +1,48 @@
 catnum: "20.12"
-status: draft-pdf
+status: draft-archive
 sort: 395
 artist_no: 20
 artist: Robert Graham
+series: null
 title: Untitled
 dates:
+  start: "1982"
+  signature: "1983"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: RG82-18
+  sequence_number: "1131"
+nga_accession: []
+specifications: Porcelain edition sculpture
+colors_or_sequence: null
+dimensions: 12.7 x 25.4 x 25.4 cm (5 x 10 x 10 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 8 unique works
+collaboration:
+  supervision: Sidney Felsen, Mineo Mizuno
+  experimentation_development: Mineo Mizuno
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Mineo Mizuno
+fabrication_notes: Eight porcelain bowls were hand-thrown on a potter's wheel. A section was cut out of
+  the top edge of each bowl. Figures were slip cast from a plaster mold that was derived from the artist's
+  wax original. The figures were inserted into the cut-out section of the bowl and joined with clay slip.
+  Each piece was fired at cone 7 (2250° F).
+remarks: 'Each sculpture has a unique surface as follows: 1. Unglazed porcelain clay body, 2. Porcelain
+  clay body with a clear gloss ceramic glaze sprayed on and glaze-fired at cone 04 (1950 degrees F.),
+  3. Porcelain clay body with black oxide sprayed on the surface. A clear gloss ceramic glaze was sprayed
+  over the black oxide. The piece was glaze-fired at 04 cone (1950 degrees F.)., 4. Unglazed porcelain
+  clay body, 5. Unglazed porcelain clay body, 6. Unglazed porcelain clay body with sides straighter than
+  others, 7. Unglazed porcelain clay body, 8. Unglazed porcelain clay body. A signature plaque was adhered
+  to the underside. Cancellation is not applicable.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0085/00851014.jpg
+  count: 1
 source:
   pdf_index: page 14
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=395

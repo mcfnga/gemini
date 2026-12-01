@@ -1,11 +1,41 @@
 catnum: "49.11"
-status: draft-pdf
+status: draft-archive
 sort: 2130
 artist_no: 49
 artist: Keith Sonnier
+series: null
 title: Air to Air
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: KS75-5131A
+  sequence_number: "618"
+nga_accession:
+- "1990.27.55"
+specifications: Black plastic stereo LP record in album cover
+colors_or_sequence: 1. record production, 2. label (offset lithography), 3. album cover (offset lithography)
+dimensions: 31.8 x 31.8 cm (12 1/2 x 12 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: "1000"
+collaboration:
+  supervision: Ronald McPherson, Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Jeffrey Wasserman
+  edition_printing: Keysor-Century Records
+  edition_production: null
+fabrication_notes: null
+remarks: The same master was used for KS75-5131.
+copyright_line: © 2011 Keith Sonnier / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0072/00721020.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2130

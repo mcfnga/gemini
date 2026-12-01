@@ -1,11 +1,43 @@
 catnum: "44.12"
-status: draft-pdf
+status: draft-archive
 sort: 1863
 artist_no: 44
 artist: Susan Rothenberg
+series: null
 title: Uncorked (State)
 dates:
+  start: "2002"
+  signature: "2004"
   publication: "2004"
+  notes: null
+gemini:
+  work_number: SR02-1496A
+  sequence_number: "1943"
+nga_accession: []
+specifications: 3-color lithograph and screenprint
+colors_or_sequence: 1. silver (aluminum), 2. white (screen), 3. (screen)
+dimensions: 66.0 x 55.9 cm (26 x 22 in.)
+notes_on_dimensions: null
+weight: null
+support: Lenderink Cork mounted on Rives BFK tan
+edition: 20 plus 4 AP, RTP, PP II, GEL, 3 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, James Reid
+  edition_printing: Richard Kaz, James Reid
+  edition_production: null
+fabrication_notes: The cork support utilized in this edition was created by Gemini G.E.L., in cooperation
+  with Lenderink Inc., a manufacturer of specialty papers. In the original formulation, cork was applied
+  to a thin, non-archival support. For the present project, an archival sheet was developed wherein cork
+  was laminated to a a sheet of Rives BFK tan 250 gram paper using an acrylic heat-set membrane.
+remarks: The cancellation proof is on Rives BFK white paper. The plate was cancelled with the cancellation
+  of SR02-1496.
+copyright_line: © 2011 Susan Rothenberg / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 63
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1863

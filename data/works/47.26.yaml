@@ -1,11 +1,41 @@
 catnum: "47.26"
-status: draft-pdf
+status: draft-archive
 sort: 1944
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Goslar
 dates:
+  start: "1981"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: RS81-3056
+  sequence_number: "952"
+nga_accession:
+- "1988.74.151"
+specifications: 1-color aquatint
+colors_or_sequence: 1. black (copper)
+dimensions: 68.6 x 59.7 cm (27 x 23 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: 'HMP Koller #112'
+edition: 25 plus 7 AP, RTP, PP II, SP, 3 GEL, NGA, C
+collaboration:
+  supervision: Jacob Samuel
+  experimentation_development: null
+  processing_proofing: Jacob Samuel
+  edition_printing: William Padien, Jacob Samuel
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches Cover White paper.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0069/00691014.jpg
+  count: 1
 source:
   pdf_index: page 65
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1944

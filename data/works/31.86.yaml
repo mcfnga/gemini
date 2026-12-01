@@ -1,11 +1,48 @@
 catnum: "31.86"
-status: draft-pdf
+status: draft-archive
 sort: 1059
 artist_no: 31
 artist: Roy Lichtenstein
+series: Landscapes
 title: The Sower
 dates:
+  start: "1985"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RL85-1117
+  sequence_number: "1253"
+nga_accession: []
+specifications: 34-color lithograph, woodcut, and screenprint
+colors_or_sequence: 1. light yellow /yellow (aluminum), 2. blue/blue (aluminum), 3. transparent green
+  (aluminum), 4. medium green (aluminum), 5. red/blue/orange (aluminum), 6. gray (aluminum), 7. yellow/brown/green/blue
+  (wood block), 8. red/orange/blue (wood block), 9. green (wood block), 10. black (woodblock - key block),
+  11. pink (screen), 12. transparent copper (screen), 13. bright copper (screen), 14. transparent copper
+  (screen), 15. bright copper (screen), 16. yellow (screen), 17. transparent green (screen), 18. green
+  (screen), 19. transparent black (screen), 20. black (screen), 21. transparent black (screen), 22. black
+  (screen), 23. transparent light blue (screen), 24. light blue (screen), 25. light blue (screen)
+dimensions: 101.9 x 141.0 cm (40 1/8 x 55 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, 3 GEL, 2 SP, C
+collaboration:
+  supervision: Alan Holoubek, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Alan Holoubek, James Reid, Chris Sukimoto, Ronald McPherson, Anthony Zepeda, Serge
+    Lozingot, Kevin Kennedy, Kenneth Farley, Margot Andrew, James McGowan, Raul Mendez, Hope Weiss
+  edition_printing: Margot Andrew, Ronald McPherson, James Reid, Chris Sukimoto
+  edition_production: null
+fabrication_notes: Both the aluminum plates and the screens were created using powdered pigment with magna
+  medium applied to vellum, exposed in direct contact to positive photo plates and photo-sensitive screens.
+  The woodblocks were 5/8 in. 12-ply Finnish Birch.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431017.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1059

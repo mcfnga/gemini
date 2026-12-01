@@ -1,11 +1,40 @@
 catnum: "23.29"
-status: draft-pdf
+status: draft-archive
 sort: 486
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Michael Crichton
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: DH76-766
+  sequence_number: "716"
+nga_accession:
+- "1981.5.26"
+specifications: 2-color lithograph
+colors_or_sequence: 1. black (aluminum - litho crayon), 2. black (stone)
+dimensions: 105.4 x 27.9 cm (41 1/2 x 11 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff
+edition: 93 plus 18 AP, 6 TP, RTP, PPII, 2 SP, 4 GEL
+collaboration:
+  supervision: James Webb
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: Edward Henderson
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proofs V through VI are on Okawara paper. No cancellation proof has been documented yet.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0022/00221005.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=486

@@ -1,11 +1,41 @@
 catnum: "51.16"
-status: draft-pdf
+status: draft-archive
 sort: 2166
 artist_no: 51
 artist: Frank Stella
+series: Black Series I
 title: Die Fahne Hoch!
 dates:
+  start: "1967"
+  signature: "1967"
   publication: "1967"
+  notes: null
+gemini:
+  work_number: FS67-131
+  sequence_number: "50"
+nga_accession:
+- "1985.47.201"
+specifications: 1-color lithograph
+colors_or_sequence: 1. metallic black gray (aluminum)
+dimensions: 38.1 x 55.9 cm (15 x 22 in.)
+notes_on_dimensions: null
+weight: null
+support: Barcham green
+edition: 100 plus 9 AP, RTP, PPII, 2 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Kenneth Tyler, Yann Samson
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0074/00741010.jpg
+  count: 1
 source:
   pdf_index: page 73
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2166

@@ -1,11 +1,43 @@
 catnum: "39.11"
-status: draft-pdf
+status: draft-archive
 sort: 1544
 artist_no: 39
 artist: Ken Price
+series: Interior Series
 title: French Figurine Cup
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: KP71-5009
+  sequence_number: "334"
+nga_accession:
+- "1985.47.150"
+specifications: 8-color screenprint
+colors_or_sequence: (screen) 1. light green, 2. red brown, 3. medium brown, 4. dark brown, 5. light purple,
+  6. pink, 7. blue, 8. black (photo - half tone)
+dimensions: 101.6 x 76.2 cm (40 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 75 plus 9 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Robert Dressen assisted by Richard Ewen
+  edition_production: null
+fabrication_notes: All color screens were made from hand-cut stencils with the exception of the 8th screen,
+  which was a photo linecut stencil made from original art. The figurine cup of each print was colored
+  in light purple and pink pencil by the artist.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0054/00541013.jpg
+  count: 1
 source:
   pdf_index: page 52
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1544

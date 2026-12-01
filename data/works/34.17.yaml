@@ -1,11 +1,42 @@
 catnum: "34.17"
-status: draft-pdf
+status: draft-archive
 sort: 1141
 artist_no: 34
 artist: Robert Motherwell
+series: null
 title: 'Soot-Black Stone, #4'
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RM73-534
+  sequence_number: "599"
+nga_accession:
+- "1985.47.130"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone)
+dimensions: 91.4 x 61.0 cm (36 x 24 in.)
+notes_on_dimensions: null
+weight: null
+support: Georges Duchêne, Moulin de Larroque Hawthorne
+edition: 50 plus 11 AP, 4 TP, RTP, PP II, 3 GEL, WP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler, Serge Lozingot
+  edition_printing: Serge Lozingot
+  edition_production: null
+fabrication_notes: null
+remarks: 'The proofs are signed in pencil by the artist as follows: artist''s proofs: ap I/X, ap II/X,
+  ap III/X, ap IV/X, ap V/X, ap VI/X, ap VII/X, ap VIII/X, ap IX/X, ap X/X, and ap XI; trial proofs: trial
+  proof, trial proof I, trial proof II, trial proof III. working proof: work proof.'
+copyright_line: © Dedalus Foundation, Inc./ VAGA, New York, NY; © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0046/00461015.jpg
+  count: 1
 source:
   pdf_index: page 39
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1141

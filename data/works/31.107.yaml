@@ -1,11 +1,45 @@
 catnum: "31.107"
-status: draft-pdf
+status: draft-archive
 sort: 1080
 artist_no: 31
 artist: Roy Lichtenstein
+series: Interior Series
 title: Yellow Vase
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RL90-1226
+  sequence_number: "1505"
+nga_accession:
+- "2003.146.11"
+specifications: 11-color woodcut, screenprint, and lithograph
+colors_or_sequence: 1. transparent green (aluminum), 2. green (aluminum), 3. yellow (woodblock), 4. medium
+  green (woodblock), 5. green (woodblock), 6. black (woodblock - key block), 7. light yellow (screen),
+  8. light blue (screen), 9. blue (screen), 10. yellow (screen), 11. black (screen)
+dimensions: 141.0 x 214.6 cm (55 1/2 x 84 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: PTI 4-ply Museum Board
+edition: 60 plus 14 AP, RTP, 2 PP, 3 GEL, 8 SP, C
+collaboration:
+  supervision: Mark Mahaffey, James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Baughman, Kenneth Farley, Steve Glassman, Mark Mahaffey, Kyle
+    Militzer, Carlos Moreno, James Reid, Carmen Schilaci, Phil Silverman
+  edition_printing: Stanley Baden, James Baughman, Christy Becker, Michael Cascadden, Susan Cornish, Kenneth
+    Farley, Scott Griffith, Mark Mahaffey, Kyle Militzer, Carlos Moreno, Carmen Schilaci, Cecil Schmidt,
+    Mark Schultz, Claudio Stickar
+  edition_production: null
+fabrication_notes: The woodblocks were Baltic Birch.
+remarks: The cancellation proof is on Supra 88.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441017.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1080

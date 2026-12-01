@@ -1,11 +1,39 @@
 catnum: "28.213"
-status: draft-pdf
+status: draft-archive
 sort: 889
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Tropical Plant
 dates:
+  start: "1981"
+  signature: "1995"
   publication: "1995"
+  notes: null
+gemini:
+  work_number: EK95-1397
+  sequence_number: "1655"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 74.3 x 61.0 cm (29 1/4 x 24 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Royale bright white
+edition: 30 plus 10 AP, RTP, 3 GEL, 6 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Eric Donato, James Reid
+  edition_printing: null
+  edition_production: James Reid
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0088/00881013.jpg
+  count: 1
 source:
   pdf_index: page 30
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=889

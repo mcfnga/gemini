@@ -1,11 +1,41 @@
 catnum: "23.26"
-status: draft-pdf
+status: draft-archive
 sort: 483
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Brooke Hopper
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: DH76-762
+  sequence_number: "713"
+nga_accession:
+- "1981.5.183"
+specifications: 2-color lithograph
+colors_or_sequence: 1. black (stone - litho crayon), 2. black (aluminum)
+dimensions: 96.5 x 71.1 cm (38 x 28 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff
+edition: 92 plus 16 AP, 9 TP, RTP, PPII, 2 SP, 4 GEL, C
+collaboration:
+  supervision: James Webb
+  experimentation_development: null
+  processing_proofing: Barbara Thomason, James Webb
+  edition_printing: James Webb, Anthony Zepeda assisted by Mark Stock
+  edition_production: null
+fabrication_notes: null
+remarks: Trail proofs I through III are on Arches Cover buff paper. Trial proofs IV and IX are on Rives
+  BFK Roll paper. Color trial proofs V through VIII are on Rives Lightweight paper.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0022/00221002.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=483

@@ -1,11 +1,49 @@
 catnum: "28.105"
-status: draft-pdf
+status: draft-archive
 sort: 779
 artist_no: 28
 artist: Ellsworth Kelly
+series: Painted Wall Sculptures
 title: Yellow Panel
 dates:
+  start: "1981"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: EK81-2065
+  sequence_number: "982"
+nga_accession: []
+specifications: Painted aluminum sculpture
+colors_or_sequence: null
+dimensions: 76.8 x 84.1 x 0.5 cm (30 1/4 x 33 1/8 x 3/16 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 9 plus 4 AC, NGA, P
+collaboration:
+  supervision: Peter Carlson
+  experimentation_development: John Carlson, Peter Carlson, Brendt Kadlatz
+  processing_proofing: null
+  edition_printing: null
+  edition_production: John Carlson, Peter Carlson, Robert Carlson, Brendt Kadlatz, Steve Miller, Jeff
+    Roger
+fabrication_notes: 'Each piece was cut from 3/16 in. 6061-T6 aluminum. The aluminum was sandblasted and
+  then shot-peened (grit-blasted) with glass shot. The piece was chemically cleaned with Alum Prep (DX533),
+  treated with Alodine 1201 (D503), and then primed with acrylic lacquer at which point each color was
+  designated. This sculpture''s color was designated DDL Kelly yellow. The colors were specially mixed
+  and formulated by the artist in collaboration with Gemini G.E.L. and Peter Carlson Enterprises. Two
+  aluminum brackets were attached to the back of each piece: the top bracket hangs on a wooden bracket
+  attached to the wall and the lower bracket acts as a spacer to maintain a parallel relationship of 1
+  1/2 in. between the sculpture and the wall.'
+remarks: Cancellation is not applicable. Attached to the back of each sculpture is an aluminum tag bearing
+  the artist's signature, title, the edition number, copyright information, and Gemini G.E.L.'s identification
+  number.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0034/00341001.jpg
+  count: 1
 source:
   pdf_index: page 26
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=779

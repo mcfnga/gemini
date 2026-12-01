@@ -1,11 +1,42 @@
 catnum: "13.5"
-status: draft-pdf
+status: draft-archive
 sort: 217
 artist_no: 13
 artist: Ronald Davis
+series: Rectangle Series
 title: Two Circle
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: RD71-415
+  sequence_number: "361"
+nga_accession:
+- "1985.47.27"
+specifications: 8-color lithograph and screenprint with embossing
+colors_or_sequence: 1. ochre (stone), 2. transparent green (stone), 3. light red (aluminum), 4. red (stone),
+  5. purple (stone), 6. green (aluminum), 7. transparent gray (aluminum), 8. gloss varnish (screen), 9.
+  embossing (plastic die)
+dimensions: 50.8 x 103.8 cm (20 x 40 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 75 plus 9 AP, RTP, PPII, 3 GEL, 4 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: George Page assisted by Ronald Adams, Ronald McPherson, Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0008/00081018.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=217

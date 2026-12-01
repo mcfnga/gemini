@@ -1,11 +1,40 @@
 catnum: "23.53"
-status: draft-pdf
+status: draft-archive
 sort: 510
 artist_no: 23
 artist: David Hockney
+series: null
 title: Celia -- Musing
 dates:
+  start: "1979"
+  signature: "1979"
   publication: "1979"
+  notes: null
+gemini:
+  work_number: DH79-888
+  sequence_number: "832"
+nga_accession:
+- "1981.5.30"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - tusche wash)
+dimensions: 101.6 x 73.7 cm (40 x 29 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Toyoshi 80
+edition: 100 plus 16 AP, RTP, PPII, 3 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot
+  edition_printing: Serge Lozingot, Chris Sukimoto
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0023/00231007.jpg
+  count: 1
 source:
   pdf_index: page 18
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=510

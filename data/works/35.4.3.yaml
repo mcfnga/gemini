@@ -1,11 +1,42 @@
 catnum: "35.4.3"
-status: draft-pdf
+status: draft-archive
 sort: 1196
 artist_no: 35
 artist: Elizabeth Murray
+series: 'Dictionary #2'
 title: Big Top
 dates:
+  start: "1994"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: EM94-184
+  sequence_number: "1617"
+nga_accession: []
+specifications: 2-color etching and screenprint with hand coloring
+colors_or_sequence: 1. black (copper - hardground), 2. hand-coloring (various - see fabrication notes),
+  3. black (screen)
+dimensions: 40.3 x 40.3 cm (15 7/8 x 15 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor
+edition: 11 works with unique hand-coloring
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, James Hirahara, Claudio Stickar, Stephanie Wagner
+  edition_printing: Stanley Baden, James Hirahara
+  edition_production: null
+fabrication_notes: 'Step 2 consisted of unique painting and hand-coloring by the artist using the following
+  products: Shiva casein, Berol Prismacolor pencil, and Dieu Donné Aqueous-dispersed pigments.'
+remarks: This series consists of 11 individual works with unique hand-painting and -coloring by the artist.
+  The series was cancelled with EM94-1369.
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 0
 source:
   pdf_index: page 40
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1196

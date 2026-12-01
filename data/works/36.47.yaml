@@ -1,11 +1,41 @@
 catnum: "36.47"
-status: draft-pdf
+status: draft-archive
 sort: 1428
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: Partial Truth
 dates:
+  start: "1997"
+  signature: null
   publication: "1997"
+  notes: Sandblasted on the reverse as completed
+gemini:
+  work_number: BN97-2181
+  sequence_number: "1716"
+nga_accession: []
+specifications: Hand-carved Black Absolute granite
+colors_or_sequence: null
+dimensions: 45.7 x 61.0 x 5.1 cm (18 x 24 x 2 in.)
+notes_on_dimensions: null
+weight: null
+support: Black Absolute granite
+edition: 25 plus 9 AC, 5 SC
+collaboration:
+  supervision: Marcel Machler, James Reid
+  experimentation_development: Marcel Machler
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Marcel Machler
+fabrication_notes: The artist designed the image in a Roman lettering style. The lettering was then hand-carved
+  into a Black Absolute granite tablet. The surface of the stone was finished with a high polish prior
+  to carving. The sides and bottom remain rough cut as received from the quarry.
+remarks: Cancellation is not applicable.
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 48
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1428

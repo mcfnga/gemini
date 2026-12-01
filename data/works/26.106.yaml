@@ -1,11 +1,41 @@
 catnum: "26.106"
-status: draft-pdf
+status: draft-archive
 sort: 671
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Untitled
 dates:
+  start: "1992"
+  signature: "1992"
   publication: "1992"
+  notes: null
+gemini:
+  work_number: JJ92-1305
+  sequence_number: "1572"
+nga_accession: []
+specifications: 8-color lithograph
+colors_or_sequence: (aluminum) 1. red, 2. olive green/bright green, 3. light blue, 4. blue/tape brown,
+  5. transparent brown, 6. dark brown
+dimensions: 98.4 x 79.1 cm (38 3/4 x 31 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Twinrocker handmade
+edition: 74 plus 12 AP, 9 TP, 10 P, 1 RTP, 3 PP II, 3 GEL, 12 E, 8 SP
+collaboration:
+  supervision: Bill Goldston, James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Bill Goldston, James Reid, Doug Volle
+  edition_printing: Stanley Baden, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: 12 elements are on Rives BFK white paper. Images were initially proofed at Universal Limited
+  Art Editions (U.L.A.E.) in West Islip, New York. The cancellation proof has not yet been pulled.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0029/00291020.jpg
+  count: 1
 source:
   pdf_index: page 23
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=671

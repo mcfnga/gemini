@@ -1,11 +1,46 @@
 catnum: "38.44"
-status: draft-pdf
+status: draft-archive
 sort: 1506
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Profiterole
 dates:
+  start: "1988"
+  signature: null
   publication: "1990"
+  notes: Signed as fabricated up to June, 1991
+gemini:
+  work_number: CO88-2152
+  sequence_number: "1457"
+nga_accession:
+- "1990.104.17"
+specifications: Cast aluminum edition sculpture hand-painted by the artist
+colors_or_sequence: null
+dimensions: 15.2 x 20.6 x 21.9 cm (6 x 8 1/8 x 8 5/8 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 75 plus 25 AP, RTP, PP II, SP 12
+collaboration:
+  supervision: null
+  experimentation_development: Frank Grasso, James Reid
+  processing_proofing: James Reid
+  edition_printing: null
+  edition_production: Michael Cascadden, Richard Garst, Stephen Glassman
+fabrication_notes: 'The original model was formed with Roma Plastilina over a styrene armature. A latex
+  mold was made from the original and a plaster form cast. The form was painted with white latex and another
+  mold was made to cast the waxes. Aluminum casts were made from the waxes employing the lost wax method.
+  The center of the casts were hollowed by machine to reduce the weight. The pieces were coated with an
+  oil-base primer and painted with white latex paint. The artist hand-painted the works in three colors:
+  off-white, brown, and dark brown. A hard mineral spirit acrylic varnish with a UV stabilizer protects
+  the piece. A brass signature tag was epoxied to the bottom of the base.'
+remarks: The mold was destroyed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0052/00521020.jpg
+  count: 1
 source:
   pdf_index: page 51
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1506

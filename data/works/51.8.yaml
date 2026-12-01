@@ -1,11 +1,45 @@
 catnum: "51.8"
-status: draft-pdf
+status: draft-archive
 sort: 2158
 artist_no: 51
 artist: Frank Stella
+series: null
 title: Sunapee
 dates:
+  start: "1967"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: FS67-117
+  sequence_number: "546"
+nga_accession:
+- "1981.5.263"
+specifications: 14-color lithograph and screenprint
+colors_or_sequence: 1. gray line (polyester screen - hand-cut lacquer stencil), 2. brown (aluminum), 3.
+  olive green (aluminum), 4. transparent green gray (aluminum), 5. gray (aluminum), 6. pink (aluminum),
+  7. peach (aluminum), 8. transparent magenta (aluminum) , 9. magenta (aluminum), 10. green (aluminum),
+  11. transparent brown glaze (aluminum), 12. transparent green glaze (aluminum), 13. transparent salmon
+  glaze (aluminum), 14. transparent magenta glaze (aluminum)
+dimensions: 56.5 x 43.8 cm (22 1/4 x 17 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 300 gram
+edition: 100 plus 12 AP, 3 TP, RTP, PP II, 3 GEL, 7 CTP, C
+collaboration:
+  supervision: Ronald McPherson and Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Ronald McPherson, Kenneth Tyler, Serge Lozingot, Daniel Freeman and Bruce Porter.
+  edition_printing: Lithography by Serge Lozingot. Screenprinting by Jeffrey Waserman.
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0074/00741002.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2158

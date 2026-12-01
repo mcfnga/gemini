@@ -1,11 +1,49 @@
 catnum: "41.189"
-status: draft-pdf
+status: draft-archive
 sort: 1754
 artist_no: 41
 artist: Robert Rauschenberg
+series: Borealis Shares
 title: Borealis Shares I
 dates:
+  start: "1990"
+  signature: "1990"
   publication: "1990"
+  notes: null
+gemini:
+  work_number: RR90-172
+  sequence_number: "1459"
+nga_accession: []
+specifications: Screenprinted brass and Lexan edition sculpture with patina hand-painted by the artist
+colors_or_sequence: null
+dimensions: 190.5 x 103.5 x 58.4 cm (75 x 40 3/4 x 23 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 26 unique
+collaboration:
+  supervision: Stanley Baden, James Reid, Darryl Pottorf
+  experimentation_development: Darryl Pottorf, Lawrence Voytek
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Stanley Baden, James Baughman, Michael Cascadden, Kenneth Farley, Scott Griffith,
+    Mark Mahaffey, Kyle Militzer, Carlos Moreno, James Reid, Carmen Schilaci, Mark Schultz, Claudio Stickar,
+    Robin Taylor
+fabrication_notes: 52 brass panels were individually painted by the artist with different acid/salt patinas
+  including liver of sulphur, blue oxidizer, green, silver, and black. Photographic images were then screenprinted
+  with epoxy inks onto the panels that had been clear-coated to reduce oxidation. 26 front panels were
+  screenprinted with one set of images while the same number of back panels were screenprinted with a
+  second set of images. Each one of the panels was epoxied into an aluminum frame that was then press
+  fitted into the fabricated brass chair. The chairs were fabricated from welded solid and tube brass.
+  Brass carriage bolts were set to hold the Lexan seat and protective surface in place.
+remarks: The chair frames were fabricated by Peter Carlson. The final assembly of brass panels into frames
+  is ongoing. The screens were washed out at the conclusion of the project.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0064/00641015.jpg
+  - d0064/00641016.jpg
+  count: 2
 source:
   pdf_index: page 59
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1754

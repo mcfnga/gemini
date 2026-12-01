@@ -1,11 +1,41 @@
 catnum: "28.190"
-status: draft-pdf
+status: draft-archive
 sort: 866
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Purple/Red/Gray/Orange
 dates:
+  start: "1988"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: EK87-1178
+  sequence_number: "1389"
+nga_accession:
+- "2001.74.1"
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum) 1. red, 2. gray, 3. purple, 4. orange
+dimensions: 131.4 x 572.8 cm (51 3/4 x 225 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 18 plus 8 AP, 6 TP, RTP, PP II, 3 GEL, SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Diana Kingsley, James Reid, Claudio Stickar
+  edition_printing: Diana Kingsley, Maggie Parr, James Reid, Andrew Rubin, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: Four proofs, one of each color, were pulled as cancellations. The six trial proofs measure 51
+  3/4 x 168 in. Trial proof I and II are Red/Gray/Orange while trial proof III through VI are Purple/Red/Gray.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0037/00371014.jpg
+  count: 1
 source:
   pdf_index: page 29
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=866

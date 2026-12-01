@@ -1,11 +1,45 @@
 catnum: "41.235"
-status: draft-pdf
+status: draft-archive
 sort: 1800
 artist_no: 41
 artist: Robert Rauschenberg and Darryl Pottorf
+series: Quattro Mani
 title: Quattro Mani III
 dates:
+  start: "1998"
+  signature: "1998"
   publication: "1998"
+  notes: null
+gemini:
+  work_number: DP/RR98-5248
+  sequence_number: "1741"
+nga_accession: []
+specifications: 27-color screenprint
+colors_or_sequence: (screen) 1. magenta (bottom image), 2. yellow (bottom image), 3. cyan (bottom image),
+  4. transparent black (bottom image), 5. black (bottom image), 6. transparent magenta (bottom image),
+  7. red (bottom image), 8. brown (bottom image), 9. gray (bottom image), 10. cyan (bottom image), 11.
+  cyan (bottom image), 12. blue/black (bottom image), 13. magenta (top image), 14. yellow (top image),
+  15. cyan (top image), 16. transparent black (top image), 17. black (top image), 18. orange (top image),
+  19. purple (top image), 20. green (top image), 21. cyan (top image), 22. brown/black (top image), 23.
+  transparent brown (top image), 24. black (top image), 25. transparent brown (top image), 26. black (top
+  image), 27. black (top image)
+dimensions: 101.6 x 101.6 cm (40 x 40 in.)
+notes_on_dimensions: null
+weight: null
+support: Lanaquarelle
+edition: 40 plus 10 AP, TP, RTP, PP II, 2 GEL, 10 SP, CI
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Matthew Jackson, Richard Kaz, James Reid, Aaron Turner, Jennifer Turner
+  edition_printing: James Reid, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: DP/RR98-5248 was cancelled with the cancellations of DP98-5248A and RR98-5248A.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY; © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1800

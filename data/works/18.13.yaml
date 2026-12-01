@@ -1,11 +1,41 @@
 catnum: "18.13"
-status: draft-pdf
+status: draft-archive
 sort: 321
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Turn
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: SF72-5019
+  sequence_number: "405"
+nga_accession:
+- "1981.5.12"
+specifications: 7-color screenprint
+colors_or_sequence: (screen) 1. red, 2. yellow, 3. blue, 4. magenta, 5. green, 6. orange, 7. blue
+dimensions: 71.1 x 88.9 cm (28 x 35 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 70 plus 9 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Jeffrey Wasserman assisted by Bruce Walker
+  edition_production: null
+fabrication_notes: Tusche screens were hand-drawn by the artist.
+remarks: null
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0013/00131018.jpg
+  count: 1
 source:
   pdf_index: page 11
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=321

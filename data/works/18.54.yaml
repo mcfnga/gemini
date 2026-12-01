@@ -1,11 +1,42 @@
 catnum: "18.54"
-status: draft-pdf
+status: draft-archive
 sort: 362
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Green Buddha
 dates:
+  start: "1982"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: SF82-1070
+  sequence_number: "1157"
+nga_accession:
+- "1989.55.26"
+specifications: 6-color lithograph
+colors_or_sequence: (aluminum - tusche wash) 1. black (plate B), 2. silver black (plate B), 3. green black
+  (plate C), 4. silver gray (plate C), 5. blue (plate A), 6. green (plate G)
+dimensions: 127.0 x 149.9 cm (50 x 59 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 20 plus 6 AP, TP, RTP, PPII, 2 GEL, 8 CTP, TP, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Alan Holoubek, Serge Lozingot, James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Serge Lozingot, Chris Sukimoto, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: The same printing plates were used for SF82-1057. Cancellation was documented with that edition.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0015/00151016.jpg
+  count: 1
 source:
   pdf_index: page 13
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=362

@@ -1,11 +1,54 @@
 catnum: "6.1.15"
-status: draft-pdf
+status: draft-archive
 sort: 73
 artist_no: 6
 artist: Wallace Berman
+series: null
 title: Radio/Aether Series 1966/1974
 dates:
+  start: "1974"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: WB74-683
+  sequence_number: "568"
+nga_accession:
+- "1981.5.144"
+- "1981.5.145"
+- "1981.5.146"
+- "1981.5.147"
+- "1981.5.148"
+- "1981.5.149"
+- "1981.5.150"
+- "1981.5.151"
+- "1981.5.152"
+- "1981.5.153"
+- "1981.5.154"
+- "1981.5.155"
+- "1981.5.156"
+specifications: Screenprinted box cover from a portfolio of 13 2-color offset lithographs
+colors_or_sequence: 1. white (screen)
+dimensions: 31.1 x 33.7 cm (12 1/4 x 13 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabric mounted on box
+edition: 50 plus 10 AP, RTP, C
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Blair Litho and Ronald McPherson
+  edition_printing: Blair Litho
+  edition_production: null
+fabrication_notes: null
+remarks: The image shown is the screenprinted box cover from a portfolio of 13 offset lithographs with
+  title page. The box cover is an unaccessioned part of 1981.5.144 - 156. Assembly by Nancy Brett and
+  Anthony Zepeda.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0083/00831019.jpg
+  count: 1
 source:
   pdf_index: page 3
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=73

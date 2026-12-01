@@ -1,11 +1,46 @@
 catnum: "41.98"
-status: draft-pdf
+status: draft-archive
 sort: 1663
 artist_no: 41
 artist: Robert Rauschenberg
+series: Bones and Unions
 title: Snake Eyes
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RR75-711
+  sequence_number: "636"
+nga_accession:
+- "1991.74.270"
+specifications: Handmade paper, bamboo, and fabric
+colors_or_sequence: null
+dimensions: 85.7 x 66.7 x 3.8 cm (33 3/4 x 26 1/4 x 1 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: 100% cotton rag pulp and cotton fabric
+edition: 33 plus 11 AP, RTP, PP II, 3 SP, 3 GEL, 2 CI
+collaboration:
+  supervision: Charles Ritt
+  experimentation_development: Charles Ritt
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Rosamund Felsen, Sidney Felsen, Robert Petersen, Christopher Rauschenberg, Charles
+    Ritt
+fabrication_notes: All rag paper pulp was poured into a wooden mold crafted to the artist's specifications.
+  Pieces of fabric and bamboo strips were pre-cut, tied to the artist's specifications, and then laid
+  onto the lower layer of paper pulp. A second layer of paper pulp was poured. Each work was then pressed
+  and dried.
+remarks: Snake Eyes was completed on location at Ahmedabad, India. Carpentry was by Das and the papermakers
+  assisting from the paper mill were Ram and Khilji. The wooden paper mold was destroyed at the conclusion
+  of the edition production.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0059/00591019.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1663

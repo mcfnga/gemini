@@ -1,11 +1,40 @@
 catnum: "23.63"
-status: draft-pdf
+status: draft-archive
 sort: 520
 artist_no: 23
 artist: David Hockney
+series: null
 title: Celia in the Director's Chair
 dates:
+  start: "1980"
+  signature: "1980"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: DH80-947
+  sequence_number: "916"
+nga_accession:
+- "1988.74.64"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - tusche wash)
+dimensions: 106.7 x 96.5 cm (42 x 38 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Kurotani
+edition: 100 plus 20 AP, RTP, PPII, 4 SP, 4 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, James Reid
+  edition_printing: Christine Fox, Richard Garst
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0023/00231017.jpg
+  count: 1
 source:
   pdf_index: page 18
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=520

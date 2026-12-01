@@ -1,11 +1,39 @@
 catnum: "28.20"
-status: draft-pdf
+status: draft-archive
 sort: 694
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Green/White
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: EK71-338
+  sequence_number: "340"
+nga_accession: []
+specifications: 2-color embossed lithograph
+colors_or_sequence: 1. green (aluminum), 2. white (aluminum), 3. embossing (mylar)
+dimensions: 69.8 x 112.7 cm (27 1/2 x 44 3/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 60 plus 9 AP, TP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Stuart Henderson assisted by Ronald Olds
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0030/00301018.jpg
+  count: 1
 source:
   pdf_index: page 24
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=694

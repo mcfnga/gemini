@@ -1,11 +1,39 @@
 catnum: "28.249"
-status: draft-pdf
+status: draft-archive
 sort: 925
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Dark Purple
 dates:
+  start: "2003"
+  signature: "2003"
   publication: "2003"
+  notes: The RTP proof and the printer's proof were signed in 2004.
+gemini:
+  work_number: EK03-1505
+  sequence_number: "1991"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. dark purple (aluminum)
+dimensions: 73.7 x 56.8 cm (29 x 22 3/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 35 plus 8 AP, TP, RTP, PP II, 2 GEL, 8 SP, 2 C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, James Reid
+  edition_printing: Richard Kaz, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation of this plate also effectively cancels EK03-1501, EK03-1502, EK03-1503, and
+  EK03-1504.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 31
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=925

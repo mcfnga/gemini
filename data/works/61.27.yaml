@@ -1,11 +1,49 @@
 catnum: "61.27"
-status: draft-pdf
+status: draft-archive
 sort: 2295
 artist_no: 61
 artist: Ann Hamilton
+series: reach
 title: '#7'
 dates:
+  start: "2004"
+  signature: "2005"
   publication: "2007"
+  notes: Hamilton approved the standard in 2005 and casting continued through 2006.
+gemini:
+  work_number: AH04-2210
+  sequence_number: "2051"
+nga_accession: []
+specifications: Cast and rusted 8620 steel
+colors_or_sequence: null
+dimensions: 71.1 x 5.1 x 2.5 cm (28 x 2 x 1 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 15, 2 AC, 1 GEL, 3 SC
+collaboration:
+  supervision: James Reid
+  experimentation_development: Stuart Einhorn, Kristan Marvell, James Reid
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Stuart Einhorn, Kristan Marvell Studio
+fabrication_notes: 'Beginning in April 2004, Ann Hamilton crafted eight models for the project using non-hardening,
+  sulfur-free Plasteline, with only seven models being realized by project’s end. Working at Kristan Marvell
+  Studio, reach #3 (AH04-2206) was used for the original tests, in which a latex mold was made and wax
+  casts were poured in preparation for the lost wax process. The first trial casts were made in silver,
+  bronze, and aluminum. As an experiment, the opening in the bowl was highly polished, but this approach
+  was rejected. A fourth casting in steel was allowed to rust in a solution of ferric chloride. Iron was
+  also considered, but was eliminated over concerns of the metal being too brittle. All seven pieces were
+  cast in steel alloy 8620. The rusting of the steel alloy was accelerated using a bath of muriatic acid.
+  Various presentations were considered, with the display container fabricated by Stuart Einhorn at Portfoliobox
+  Inc. being selected.'
+remarks: No signature; AH 05 @ II stamped on underside of handle, opposite the bowl. Ann Hamilton has
+  designated the primary title of this work to be a symbol in the outline shape of the hole seen at the
+  center of the bowl of the spoon. The numeric title was the original working title.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 77
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2295

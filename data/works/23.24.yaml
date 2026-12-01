@@ -1,11 +1,41 @@
 catnum: "23.24"
-status: draft-pdf
+status: draft-archive
 sort: 481
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Henry Geldzahler with Hat
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: DH76-760
+  sequence_number: "711"
+nga_accession:
+- "1983.71.12"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone - litho crayon)
+dimensions: 36.8 x 30.5 cm (14 1/2 x 12 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff
+edition: 96 plus 16 AP, 3 TP, RTP, PPII, 3 SP, 4 GEL
+collaboration:
+  supervision: James Webb
+  experimentation_development: null
+  processing_proofing: Barbara Thomason, James Webb
+  edition_printing: Barbara Thomason
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proofs I and II are on Washi paper. Trial proof III is on Yellow Arjomari à la main paper.
+  Cancellation was documented with DH76-816. The same element was used for that edition.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0021/00211020.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=481

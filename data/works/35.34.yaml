@@ -1,11 +1,41 @@
 catnum: "35.34"
-status: draft-pdf
+status: draft-archive
 sort: 1357
 artist_no: 35
 artist: Elizabeth Murray
+series: null
 title: Tybid
 dates:
+  start: "2004"
+  signature: "2004"
   publication: "2004"
+  notes: null
+gemini:
+  work_number: EM04-1508
+  sequence_number: "2019"
+nga_accession:
+- "2005.97.6"
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. red, 2. red, 3. black
+dimensions: 40.6 x 32.4 cm (16 x 12 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 150 plus 26 AP, 4 TP, CTP, RTP, PP II, 2 GEL, 19 SP, 10 PAP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Baumont Buck, Xavier Fumat, James Reid
+  edition_printing: Xavier Fumat, Holly Rittenhouse
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit America Coming Together (ACT) to help Democratic candidates
+  from the federal, state, and local levels during the 2004 campaign.
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 46
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1357

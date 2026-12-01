@@ -1,11 +1,41 @@
 catnum: "41.204"
-status: draft-pdf
+status: draft-archive
 sort: 1769
 artist_no: 41
 artist: Robert Rauschenberg
+series: Double Feature
 title: Bird Dock
 dates:
+  start: "1992"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: RR92-1323
+  sequence_number: "1585"
+nga_accession: []
+specifications: 6-color lithograph
+colors_or_sequence: (aluminum) 1. pearlescent and silver (wash plate), 2. green and blue (drawing plate),
+  3. brown (drawing plate), 4. beige (photo plate - dots), 5. orange (drawing plate)
+dimensions: 81.3 x 61.6 cm (32 x 24 1/4 in.)
+notes_on_dimensions: Size is approximate due to the irregular edges of the paper.
+weight: null
+support: HMP Koller handmade antique cream
+edition: 43 plus 10 AP, RTP, PP II, 3 GEL, C, 6 SP, 2 EB
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Reid, Carmen Schilaci, Claudio Stickar
+  edition_printing: James Reid assisted by Stephanie Wagner
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper. Element in black 1/2 is on Rives BFK paper and
+  measures 24 x 31 3/4 in. Element in black 2/2 is on Lana white paper and measures 22 1/2 x 30 in.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0065/00651011.jpg
+  count: 1
 source:
   pdf_index: page 59
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1769

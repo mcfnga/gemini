@@ -1,11 +1,43 @@
 catnum: "60.1"
-status: draft-pdf
+status: draft-archive
 sort: 2264
 artist_no: 60
 artist: Robert Gober
+series: null
 title: Untitled
 dates:
+  start: "1997"
+  signature: "1997"
   publication: "1997"
+  notes: null
+gemini:
+  work_number: RoGo97-1404
+  sequence_number: "1743"
+nga_accession: []
+specifications: 2-color lithograph, printed on both sides
+colors_or_sequence: (aluminum) 1. custom black; side A, 2. custom black; side B
+dimensions: 28.6 x 35.6 cm (11 1/4 x 14 in.)
+notes_on_dimensions: null
+weight: null
+support: French Durotone
+edition: 40 plus 12 AP, TP, RTP, PP II, 2 GEL, 19 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Kadie Davison, Richard Kaz, James Reid
+  edition_printing: Kadie Davison, James Reid, Aaron Turner
+  edition_production: null
+fabrication_notes: 'The specifications for matting this print were determined by Robert Gober and are
+  required by the artist. They are as follows: The print is to be matted in 4-ply white matboard with
+  a beveled window. The overall mat size is to be 11 1/4 x 14 inches and the window 4 1/2 x 6 1/4 inches.
+  The window should be located 3 inches from the top, 3 7/8 inches from either side and 3 3/4 inches from
+  the bottom. Please note that this is a two-sided print (each side is the front) and that two identical
+  mats will be needed.'
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 2
 source:
   pdf_index: page 76
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2264

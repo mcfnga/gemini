@@ -1,11 +1,40 @@
 catnum: "45.10"
-status: draft-pdf
+status: draft-archive
 sort: 1893
 artist_no: 45
 artist: Ed Ruscha
+series: Various Cheeses
 title: Cheese Oval
 dates:
+  start: "1975"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: ER75-734
+  sequence_number: "723"
+nga_accession:
+- "1981.5.251"
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum) 1. orange (litho pencil), 2. black (lacquer spray)
+dimensions: 37.1 x 52.1 cm (14 5/8 x 20 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 39 plus 11 AP, CTP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: James Webb
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Charles Ritt, Barbara Thomason, James Webb
+  edition_printing: Serge Lozingot, Barbara Thomason assisted by Timothy Isham
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Rives Roll paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0067/00671011.jpg
+  count: 1
 source:
   pdf_index: page 64
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1893

@@ -1,11 +1,41 @@
 catnum: "26.22"
-status: draft-pdf
+status: draft-archive
 sort: 581
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: 'No'
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: JJ69-210
+  sequence_number: "128"
+nga_accession:
+- "1978.92.9"
+specifications: 4-color lithograph with embossing and lead collage
+colors_or_sequence: 1. dark gray (stone), 2. gray flat (aluminum), 3. dark gray shadow (aluminum), 4.
+  silver (aluminum)
+dimensions: 142.2 x 88.9 cm (56 x 35 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 80 plus 10 AP, 2 TP, RTP, PPII, 3 GEL, WP, 2 PP, 2 C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Charles Ritt assisted by Daniel Freeman, Richard Wilke
+  edition_production: null
+fabrication_notes: The sheet was stretched on a wood frame. Then the lead "NO" was glued down.
+remarks: null
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0026/00261006.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=581

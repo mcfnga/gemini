@@ -1,11 +1,45 @@
 catnum: "44.20"
-status: draft-pdf
+status: draft-archive
 sort: 1871
 artist_no: 44
 artist: Susan Rothenberg
+series: 17 Heads
 title: '17 Heads # 7'
 dates:
+  start: "2002"
+  signature: "2002"
   publication: "2003"
+  notes: null
+gemini:
+  work_number: SR02-2198
+  sequence_number: "1951"
+nga_accession: []
+specifications: Cast solid sterling silver
+colors_or_sequence: null
+dimensions: 5.7 x 3.8 x 4.4 cm (2 1/4 x 1 1/2 x 1 3/4 in.)
+notes_on_dimensions: The sculpture weighs 350 grams.
+weight: 0.772 lb.
+support: null
+edition: 6 plus 2 AC
+collaboration:
+  supervision: James Reid
+  experimentation_development: Jessie Barrios, Kristan Marvell, Ralph Ramirez, James Reid
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Jessie Barrios, Beaumont Buck, Xavier Fumat, Richard Kaz, Kristan Marvell, Andrew
+    Modlin, Ralph Ramirez, James Reid, Aili Schmeltz
+fabrication_notes: The artist created 17 original pieces using clay found in a natural ancient deposit
+  on her property in New Mexico. Latex molds were made at R&A mold shop in Torrance, California, from
+  which waxes would be poured to be used in the "lost wax" casting process. Each wax was signed by the
+  artist prior to casting in sterling silver. The casting gates were removed and chased at Gemini, as
+  was the final polish of each piece. All polishing was completed to match a set of 17 pieces approved
+  by the artist. A fractional number identifying each piece was then stamped on the bottom.
+remarks: The sculpture's mold was destroyed to cancel the edition. Two prototype Heads were not editioned.
+copyright_line: © 2011 Susan Rothenberg / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 63
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1871

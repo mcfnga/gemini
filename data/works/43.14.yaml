@@ -1,11 +1,40 @@
 catnum: "43.14"
-status: draft-pdf
+status: draft-archive
 sort: 1848
 artist_no: 43
 artist: James Rosenquist
+series: The Glass Wishes
 title: While the Earth Revolves at Night
 dates:
+  start: "1982"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: JR82-3046
+  sequence_number: "1022"
+nga_accession:
+- "1988.74.133"
+specifications: 5-color aquatint
+colors_or_sequence: (copper) 1. burnt umber, 2. vermilion, 3. thalo green, 4. red, 5. blue
+dimensions: 85.1 x 67.3 cm (33 1/2 x 26 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: St. Cuthberts Somerset Satin
+edition: 59 plus 12 AP, RTP, PP II, 4 SP, 3 GEL, 8 PP, NGA, C
+collaboration:
+  supervision: Charles Levine, Kenneth Farley, Patrick Foye
+  experimentation_development: null
+  processing_proofing: Charles Levine, Kenneth Farley, Patrick Foye
+  edition_printing: Kenneth Farley, Patrick Foye
+  edition_production: null
+fabrication_notes: null
+remarks: The 8 progressive proofs measure 37 1/2 x 30 1/8 in.
+copyright_line: © James Rosenquist and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0066/00661014.jpg
+  count: 1
 source:
   pdf_index: page 62
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1848

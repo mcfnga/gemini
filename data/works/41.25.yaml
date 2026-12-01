@@ -1,11 +1,41 @@
 catnum: "41.25"
-status: draft-pdf
+status: draft-archive
 sort: 1590
 artist_no: 41
 artist: Robert Rauschenberg
+series: Stoned Moon Series
 title: Arena II State II
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: RR69-280B
+  sequence_number: "165"
+nga_accession:
+- "1985.47.155"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone)
+dimensions: 119.4 x 81.3 cm (47 x 32 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 50 plus 8 AP, TP, RTP, PP II, 3 GEL, RRF, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Daniel Freeman assisted by Andrew Vlady
+  edition_production: null
+fabrication_notes: In developing the stone into a state II printing the artist made considerable crayon
+  additions to the existing image areas.
+remarks: This is a second state printing of the first state RR69-280A.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0056/00561013.jpg
+  count: 1
 source:
   pdf_index: page 54
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1590

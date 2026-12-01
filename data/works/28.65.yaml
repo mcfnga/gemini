@@ -1,11 +1,40 @@
 catnum: "28.65"
-status: draft-pdf
+status: draft-archive
 sort: 739
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Black and White Pyramid
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: EK73-5032
+  sequence_number: "461"
+nga_accession:
+- "1985.47.71"
+specifications: 1-color screenprint with embossing
+colors_or_sequence: 1. black (screen), 2. embossing (plastic die)
+dimensions: 82.7 x 116.8 cm (32 9/16 x 46 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 50 plus 9 AP, RTP, PPII, 3 GEL, 2 SP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Gary Reams
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0032/00321002.jpg
+  count: 1
 source:
   pdf_index: page 25
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=739

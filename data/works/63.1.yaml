@@ -1,11 +1,41 @@
 catnum: "63.1"
-status: draft-pdf
+status: draft-archive
 sort: 2297
 artist_no: 63
 artist: Brice Marden
+series: null
 title: L.A. Muses
 dates:
+  start: "1999"
+  signature: "1999"
   publication: "1999"
+  notes: PAP1/8 through PAP8/8 were signed in 2000.
+gemini:
+  work_number: BM99-1430
+  sequence_number: "1802"
+nga_accession: []
+specifications: 3-color etching and lithograph
+colors_or_sequence: 1. medium gray (copper), 2. transparent black (aluminum), 3. red (aluminum)
+dimensions: 55.9 x 76.2 cm (22 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Velvet white 330 gram
+edition: 80 plus 20 AP, 8 PAP, TP, RTP, PP II, 3 GEL, 13 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Matthew Jackson, Richard Kaz, James Reid, Maureen M. Staley, Jennifer
+    Turner
+  edition_printing: Xavier Fumat, Minyoung Park, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published as part of the Museum of Contemporary Art, Los Angeles, California (MOCA's)
+  20th Anniversary portfolio in 1999-2000. The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Brice Marden / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 77
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2297

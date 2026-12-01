@@ -1,11 +1,46 @@
 catnum: "29.7"
-status: draft-pdf
+status: draft-archive
 sort: 952
 artist_no: 29
 artist: Edward Kienholz and Nancy Reddin Kienholz
+series: null
 title: The Opti-Can Royale
 dates:
+  start: "1976"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: EK76-2039
+  sequence_number: "749"
+nga_accession:
+- "1981.5.206"
+specifications: Edition sculpture of metal with a Fresnel lens system, a light bulb, and a set of 6 photographs
+colors_or_sequence: null
+dimensions: 31.8 x 22.5 x 21.6 cm (12 1/2 x 8 7/8 x 8 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 55 plus 12 AC, 3 SC, 3 GEL, 3 P
+collaboration:
+  supervision: Peter Carlson, Ronald McPherson, Jeff Sanders
+  experimentation_development: Peter Carlson, Ronald McPherson, Jeff Sanders
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Peter Carlson, Ronald McPherson, Jeff Sanders
+fabrication_notes: Openings were hand-cut in a tin can. Components were then assembled and soldered onto
+  the can. Knobs were cemented into place and the base, light fixture, and cord were attached. A printed
+  and engraved brass tag was signed and numbered by the artist and attached to each sculpture prior to
+  the artist's hand-application of the epoxy resin.
+remarks: 'There were 6 initial images: 1. the Berlin Wall, 2. the Berlin Wall, 3. a girl with a horse,
+  4. the last of the California Stone Age Yahi Indians, 5. Brazilian Indian extermination, 6. German civilians
+  circa 1940. Each set was initially issued with the 6 photo insert images and 2 blank insert cards. Additional
+  inserts were conceived to be mailed to owners of Opti-Can Royale. Cancellation is not applicable.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0039/00391003.jpg
+  count: 1
 source:
   pdf_index: page 32
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=952

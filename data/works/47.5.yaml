@@ -1,11 +1,40 @@
 catnum: "47.5"
-status: draft-pdf
+status: draft-archive
 sort: 1923
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Toronto Rings
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RS72-466
+  sequence_number: "632"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. brown (stone)
+dimensions: 75.6 x 87.6 cm (29 3/4 x 34 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 4 plus AP, RTP, PP II, State Proof
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: The state proof was printed in black. No cancellation proof exists.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0068/00681013.jpg
+  count: 1
 source:
   pdf_index: page 65
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1923

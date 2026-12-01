@@ -1,11 +1,42 @@
 catnum: "29.3"
-status: draft-pdf
+status: draft-archive
 sort: 948
 artist_no: 29
 artist: Edward Kienholz
+series: null
 title: Souvenir License Plate for Sawdy
 dates:
+  start: "1971"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: EK71-2024B
+  sequence_number: "381"
+nga_accession:
+- "1991.74.134"
+specifications: Die-stamped, painted license plate with printed sticker, chrome frame, plastic reflectors
+  and polyester resin
+colors_or_sequence: null
+dimensions: 16.2 x 31.1 x 2.5 cm (6 3/8 x 12 1/4 x 1 in.)
+notes_on_dimensions: null
+weight: 1 lb
+support: null
+edition: 55 for edition EdK71-2024 only plus "A" prototype
+collaboration:
+  supervision: Jeff Sanders, Kenneth Tyler assisted by Peter Carlson, Raul Guerrero
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: The artist hand-applied resin to each plate.
+remarks: The plate is initialed EK on the back. The number is stamped on the plate. Chop and copyright
+  are on the sticker. The stamping dies were destroyed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0089/00891001.jpg
+  count: 1
 source:
   pdf_index: page 32
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=948

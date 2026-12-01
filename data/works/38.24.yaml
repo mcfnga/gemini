@@ -1,11 +1,50 @@
 catnum: "38.24"
-status: draft-pdf
+status: draft-archive
 sort: 1486
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Ice Bag -- Scale C
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: CO71-2008
+  sequence_number: "285"
+nga_accession:
+- "1981.5.227"
+specifications: Aluminum color neoprene-coated nylon and fiberglass sculpture with mechanical components
+colors_or_sequence: null
+dimensions: 304.8 x 365.8 cm (120 x 144 in.)
+notes_on_dimensions: The sculpture is 12 ft. in diameter and rises to 10 ft. in its highest position.
+weight: null
+support: null
+edition: "4"
+collaboration:
+  supervision: Jeffrey Sanders, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Frank Doose, Lou Faibish, Jeff Sanders, Kenneth Tyler
+  edition_printing: null
+  edition_production: Frank Doose, Lou Faibish, Jeff Sanders, Kenneth Tyler
+fabrication_notes: Structurally the Ice Bag can be divided into five basic segments or systems. The mechanism
+  is the primary system, providing the programmed movements of the unit. The second system is the three
+  blowers that are programmed to inflate the fabric bag as the mechanism approaches its lowest point of
+  travel. The mechanism and blower system sit on the floor in order to disperse the base platform. Fiberglass
+  cowling provides a structural support for the mechanism, blower system and a fastening point for the
+  bottom of the bag. In order to disperse the air within the bag and provide for a more even inflation,
+  a galvanized shroud was designed. The shroud works in conjunction with curved metal air deflectors.
+  The aerodynamic design of these components was found to be critical to proper inflation of the bag.
+  The fabric bag and lacquered fiberglass cap establish the profile of the unit. The bag itself consists
+  of aluminum-colored, neoprene-coated nylon material. The cap rides atop the bag and has no structural
+  purpose. The bag is attached to the cap liner and to the base cowling with Velcro.
+remarks: Only one of the four works in the edition has been completed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0091/00911013.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1486

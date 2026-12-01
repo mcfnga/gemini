@@ -1,11 +1,41 @@
 catnum: "23.34"
-status: draft-pdf
+status: draft-archive
 sort: 491
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Christopher Isherwood and Don Bachardy
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: DH76-771
+  sequence_number: "732"
+nga_accession:
+- "1981.5.27"
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum - litho crayon) 1. black, 2. gray
+dimensions: 72.4 x 95.2 cm (28 1/2 x 37 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Laurence Barker handmade
+edition: 96 plus 20 AP, 5 TP, RTP, PPII, 4 SP, 4 GEL, WP
+collaboration:
+  supervision: James Webb
+  experimentation_development: null
+  processing_proofing: Mark Stock and Serge Lozingot
+  edition_printing: Mark Stock assisted by Serge Lozingot and James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proofs II and V are on Arches Cover buff paper. Trial proofs III and IV are on Arches Cover
+  white paper. No cancellation proof has been documented.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0091/00911020.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=491

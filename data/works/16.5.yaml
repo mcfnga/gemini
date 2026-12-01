@@ -1,11 +1,48 @@
 catnum: "16.5"
-status: draft-pdf
+status: draft-archive
 sort: 295
 artist_no: 16
 artist: Mark di Suvero
+series: null
 title: Rising (for Walt Whitman)
 dates:
+  start: "1979"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: MdS80-2056A
+  sequence_number: "934"
+nga_accession:
+- "1986.90.7"
+specifications: 5-piece edition sculpture of copper-plated aluminum
+colors_or_sequence: null
+dimensions: 53.3 x 44.5 x 1.6 cm (21 x 17 1/2 x 5/8 in.)
+notes_on_dimensions: The configuration of the edition sculpture is variable and many sizes are possible.
+  The listed dimensions represent the sculpture in its most compact arrangement, fit together like a puzzle.
+weight: null
+support: null
+edition: 50 plus 4 AC, SP, 2 GEL, NGA, P
+collaboration:
+  supervision: Peter Carlson, Stanley Grinstein, Nancy Jones
+  experimentation_development: Peter Carlson, Stanley Grinstein
+  processing_proofing: null
+  edition_printing: null
+  edition_production: John Carlson, John Diniakos, Nancy Jones,
+fabrication_notes: The 5 pieces of each sculpture were cut from an aluminum plate on a 20-in. band saw
+  using a 3/16-in. blade with 4 teeth per inch. The burring of cut edges was done with a 9 carbide-cutter
+  and die-grinder. The surface of the 5/8-in. aluminum was shot-peened to achieve a non-reflective surface
+  that was rougher to the touch. The surface was then copper-plated, given a patina of liver of sulfur
+  and then gently hand-burnished to shine the blackened surface.
+remarks: The artist's signature was inscribed by hand on the face of one of the 5 sculpture pieces. Gemini
+  documentation information was stamped on the edge. The prototype has a rough steel finish. Cancellation
+  is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0012/00121009.jpg
+  - d0012/00121010.jpg
+  count: 2
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=295

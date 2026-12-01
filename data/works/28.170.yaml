@@ -1,11 +1,40 @@
 catnum: "28.170"
-status: draft-pdf
+status: draft-archive
 sort: 846
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Untitled (Red State I)
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: EK87-1170A
+  sequence_number: "1372"
+nga_accession:
+- "1990.27.35"
+specifications: 1-color lithograph
+colors_or_sequence: (aluminum) 1. red (texture), 2. red (transparent)
+dimensions: 113.7 x 103.5 cm (44 3/4 x 40 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 18 plus 6 AP, TP, RTP, PP II, 3 GEL, 6 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Diedre Austin, Ryu Okabayashi, James Reid
+  edition_printing: Diedre Austin, Ryu Okabayashi, Andrew Rubin, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was documented with EK87-1170. The same element was used for that edition.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0036/00361015.jpg
+  count: 1
 source:
   pdf_index: page 29
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=846

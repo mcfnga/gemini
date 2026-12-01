@@ -1,11 +1,42 @@
 catnum: "26.36"
-status: draft-pdf
+status: draft-archive
 sort: 595
 artist_no: 26
 artist: Jasper Johns
+series: Fragment-According to What Series
 title: Hinged Canvas
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: JJ71-378
+  sequence_number: "288"
+nga_accession:
+- "1981.5.187"
+specifications: 8-color lithograph
+colors_or_sequence: 1. gray (aluminum), 2. black to white (aluminum - blended colors in one printing),
+  3. black (stone), 4. white (aluminum), 5. black (aluminum), 6. transparent gray (aluminum), 7. blue
+  to yellow to red (aluminum - blended colors in one printing), 8. blue (aluminum)
+dimensions: 91.4 x 76.2 cm (36 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches
+edition: 69 plus 12 AP, 2 TP, RTP, PPII, 3 GEL, 3 WP, 18 OP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Stuart Henderson, Ronald McPherson assisted by James Webb, Lloyd Baggs
+  edition_production: null
+fabrication_notes: null
+remarks: Among the 18 other proofs are 2 black proofs of each printing element made on edition paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0026/00261018.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=595

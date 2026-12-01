@@ -1,11 +1,42 @@
 catnum: "38.13"
-status: draft-pdf
+status: draft-archive
 sort: 1475
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Profile Airflow
 dates:
+  start: "1968"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: CO68-304
+  sequence_number: "178"
+nga_accession:
+- "1981.5.70"
+specifications: Molded polyurethane relief over 2-color lithograph in aluminum frame
+colors_or_sequence: (aluminum) 1. gray, 2. black
+dimensions: 85.1 x 166.4 x 10.2 cm (33 1/2 x 65 1/2 x 4 in.)
+notes_on_dimensions: null
+weight: null
+support: Special Arjomari
+edition: 75 plus 6 AP, 3 TP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Richard Wilke assisted by Ronald Adams
+  edition_production: null
+fabrication_notes: null
+remarks: This work is comprised of polyurethane and Special Arjomari paper mounted on wood stretcher bars
+  and framed in aluminum. The three trial proofs are described as experimental proofs on the documentation
+  sheet.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0051/00511012.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1475

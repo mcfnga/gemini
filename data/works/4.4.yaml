@@ -1,11 +1,42 @@
 catnum: "4.4"
-status: draft-pdf
+status: draft-archive
 sort: 43
 artist_no: 4
 artist: John Baldessari
+series: A French Horn Player, A Square Blue Moon, and Other Subjects
 title: Keys (with Intrusion)
 dates:
+  start: "1991"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: JBA91-1269
+  sequence_number: "1612"
+nga_accession: []
+specifications: 9-color screenprint
+colors_or_sequence: 1. black (welder), 2. yellow (welder), 3. magenta (welder), 4. cyan (welder), 5. black
+  (welder), 6. yellow (welder), 7. magenta (welder), 8. cyan (welder), 9. brown transparent (welder),
+  10. red (circle outline), 11. yellow (welder), 12. blue (welder), 13. TW 4103 Clearcoat (welder)
+dimensions: 73.7 x 121.9 cm (29 x 48 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 49 plus 8 AP, RTP, PPII, 3 GEL, 3 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, James Reid, Carmen Schilaci, Mark Schultz, Claudio
+    Stickar
+  edition_printing: Stanley Baden, James Hirahara, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0003/00031001.jpg
+  count: 1
 source:
   pdf_index: page 2
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=43

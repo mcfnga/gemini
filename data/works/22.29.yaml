@@ -1,11 +1,41 @@
 catnum: "22.29"
-status: draft-pdf
+status: draft-archive
 sort: 456
 artist_no: 22
 artist: Michael Heizer
+series: null
 title: 'Platform #2'
 dates:
+  start: "1982"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: MH82-3079
+  sequence_number: "1234"
+nga_accession:
+- "1990.71.5"
+specifications: 1-color drypoint and collage
+colors_or_sequence: 1. sepia (aluminum)
+dimensions: 127.0 x 165.1 cm (50 x 65 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 5 plus 2 AP, RTP, GEL, SP
+collaboration:
+  supervision: Kenneth Farley, Patrick Foy
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Patrick Foy, Doris Simmelink, Sarah Todd
+  edition_printing: Kenneth Farley, Patrick Foy
+  edition_production: null
+fabrication_notes: Printing plates were cut to shapes specified by the artist utilizing the existing surface
+  corrosion. The printed areas were dry-mounted to a larger sheet of paper.
+remarks: The cancellation proof has not been pulled or signed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0020/00201019.jpg
+  count: 1
 source:
   pdf_index: page 16
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=456

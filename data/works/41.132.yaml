@@ -1,11 +1,40 @@
 catnum: "41.132"
-status: draft-pdf
+status: draft-archive
 sort: 1697
 artist_no: 41
 artist: Robert Rauschenberg
+series: Rookery Mounds
 title: Rookery Mounds--Masthead
 dates:
+  start: "1979"
+  signature: "1979"
   publication: "1979"
+  notes: null
+gemini:
+  work_number: RR79-901
+  sequence_number: "847"
+nga_accession:
+- "1981.5.243"
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum - photo-sensitized) 1. gray, 2. orange, 3. red brown
+dimensions: 104.1 x 78.7 cm (41 x 31 in.)
+notes_on_dimensions: null
+weight: null
+support: Twinrocker handmade
+edition: 53 plus 11 AP, RTP, PP II, SP, 3 GEL, NGA, CI, C
+collaboration:
+  supervision: Serge Lozingot, Charles Ritt, Timothy Isham, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Charles Ritt, Chris Sukimoto
+  edition_printing: Timothy Isham, Martin Klein, Serge Lozingot, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was signed in 1982 by Serge Lozingot and Sidney Felsen.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0061/00611016.jpg
+  count: 1
 source:
   pdf_index: page 57
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1697

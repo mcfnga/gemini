@@ -1,11 +1,52 @@
 catnum: "49.7.4"
-status: draft-pdf
+status: draft-archive
 sort: 2106
 artist_no: 49
 artist: Keith Sonnier
+series: Abaca Code
 title: 'Abaca Code-Squares: SIV'
 dates:
+  start: "1975"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: KS75-2
+  sequence_number: "670"
+nga_accession: []
+specifications: Series of 13 unique hand-cast and hand-stamped paper works
+colors_or_sequence: null
+dimensions: 198.1 x 198.1 cm (78 x 78 in.)
+notes_on_dimensions: null
+weight: null
+support: Rag paper cotton and Manila hemp
+edition: 10 unique variations and 3 proofs
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: Peter Carlson, Robert Knisel, Ronald McPherson, Anthony Zepeda
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Robert Knisel, Ronald McPherson, Victor Schiro, Anthony Zepeda
+fabrication_notes: A square mold (deckle bar) was set up with smaller geometrical molds positioned inside
+  it. Paper pulp, either black or white depending on which piece of the series was being made, was beaten
+  with water, poured into the mold, and partially drained. Paper pulp of the opposite color of the first
+  pour was then beaten with water and poured into the smaller rectangular forms that were subsequently
+  removed. The composition consisted of cotton rags, sisal, and hemp. Draining continued until the paper
+  was dry enough to remove the mold. When freed, the piece was clamped between felts and metal screens
+  and allowed to dry. Metal stamps were tooled to the artist's specifications. The pieces were hand-stamped
+  by inking the metal stamps and pounding them with a sledgehammer. Impression SX includes gold pigment
+  in the the black as well a 1/4 ounce of real gold in one white rectangle.
+remarks: 'The series consists of 10 coded variations and 3 proofs: SI (white, black geometric shapes),
+  SII (black, white geometric shapes), SIII (white, black geometric shapes), SIV (black, white geometric
+  shapes), SV (white, black geometric shapes), SVI (black, white geometric shapes), SVII (white, black
+  geometric shapes), SVIII (black, white geometric shapes), SIX (white, black geometric shapes), SX (black,
+  white geometric shapes), SIXC (white, black geometric shapes), SXC (black, white geometric shapes),
+  and SX (white, black geometric shapes). Cancellation is not applicable.'
+copyright_line: © 2011 Keith Sonnier / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 0
 source:
   pdf_index: page 71
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2106

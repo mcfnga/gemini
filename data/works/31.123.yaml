@@ -1,11 +1,47 @@
 catnum: "31.123"
-status: draft-pdf
+status: draft-archive
 sort: 1096
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Landscape with Poet
 dates:
+  start: "1995"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: RL95-5225
+  sequence_number: "1673"
+nga_accession:
+- "2000.177.91"
+specifications: 16-color lithograph and screenprint
+colors_or_sequence: 1. light green (aluminum - foliage), 2. dark green (aluminum - foliage), 3. black/light
+  red (aluminum - trunk/foliage), 4. gray/dark red (aluminum - trunk/foliage), 5. pastel green/transparent
+  blue (aluminum), 6. yellow (screen - center), 7. black (screen - center dots), 8. yellow (screen - top),
+  9. black (screen - top dots), 10. yellow (screen - bottom), 11. black (screen - bottom dots), 12. peach
+  (screen), 13. light blue (screen), 14. ultramarine blue (screen - bottom dots), 15. ultramarine blue
+  (screen - top dots), 16. peach (screen - poet), 17. dark red (screen - poet), 18. green (screen - poet),
+  19. black (screen - poet's hat)
+dimensions: 229.9 x 91.8 cm (90 1/2 x 36 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor
+edition: 60 plus 12 AP, RTP, PPII, 2 GEL, C, 6 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Eric Donato, Paul Gellman, James Hirahara, Wendy Nield, James Reid,
+    Desiree Scott, Claudio Stickar
+  edition_printing: Eric Donato, Paul Gellman, Robert Meyer, James Reid, Claudio Stickar, Matthew Thomason
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0079/00791008.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1096

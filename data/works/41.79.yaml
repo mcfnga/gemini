@@ -1,11 +1,51 @@
 catnum: "41.79"
-status: draft-pdf
+status: draft-archive
 sort: 1644
 artist_no: 41
 artist: Robert Rauschenberg
+series: Pages and Fuses
 title: Page 4
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RR73-631
+  sequence_number: "517"
+nga_accession:
+- "1991.74.262"
+specifications: Handmade paper and twine
+colors_or_sequence: null
+dimensions: 38.1 x 50.8 cm (15 x 20 in.)
+notes_on_dimensions: Each sheet is 15 x 20 in.; overall dimensions with twine are 83 x 20 in.
+weight: null
+support: Handmade paper
+edition: 19 plus 7 AP, RTP, 2 GEL, SP
+collaboration:
+  supervision: Vera Freeman, Marius Peraudeau, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: The series Pages and Fuses was created at the Moulin a Papier Richard de Bas in Ambert,
+  France where paper has been made since the 14th century. In August 1973 the artist and his collaborators
+  spent four days at the paper mill constructing the standards for eleven editions. The master papermaker,
+  Marius Peraudeau, completed the editions while carefully following the set standards. This edition,
+  Page 4, contains two sheets of natural-fiber handmade paper each formed into a mold shaped to the design
+  of the artist. A length of twine was laminated into the two sheets as they were being formed, connecting
+  them. The pieces were pressed and left to dry naturally. The mold for this edition was destroyed. Documents
+  dated January 26, 1974 recording this destruction are on file with the Registry of Ambert.
+remarks: It was the artist's intention that Page 4 be presented in a manner that would allow it to be
+  easily removed and held. Special drawers were designed for this presentation. The top sheet rests at
+  the bottom of its drawer and the lower sheet is suspended in its drawer, hanging from the twine. The
+  twine continues through the lower sheet and hangs to the floor. The artist's signature was embossed
+  on each piece and the chop, print, and identification numbers were placed on the reverse.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0058/00581020.jpg
+  count: 1
 source:
   pdf_index: page 55
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1644

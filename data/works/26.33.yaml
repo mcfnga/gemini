@@ -1,11 +1,42 @@
 catnum: "26.33"
-status: draft-pdf
+status: draft-archive
 sort: 592
 artist_no: 26
 artist: Jasper Johns
+series: Fragment-According to What
 title: Bent "Blue"
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: JJ71-376
+  sequence_number: "286"
+nga_accession:
+- "1981.5.186"
+specifications: 4-color lithograph with newspaper monotype
+colors_or_sequence: 1. blue black to white (aluminum - blended colors in one printing), 2. black (stone),
+  3. transparent gray (aluminum), 4. blue (aluminum)
+dimensions: 64.8 x 73.0 cm (25 1/2 x 28 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches
+edition: 66 plus 10 AP, 4 TP, RTP, PPII, 3 GEL, WP, 11OP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Charles Ritt assisted by Ronald Olds, Stuart Henderson
+  edition_production: null
+fabrication_notes: The artist tore individual printed newspaper pages, placed them on the inked printing
+  plate, and subsequently transferred them to print.
+remarks: Among the 11 other proofs are 2 black proofs of each printing element made on edition paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0026/00261015.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=592

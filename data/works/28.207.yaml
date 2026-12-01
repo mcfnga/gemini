@@ -1,11 +1,39 @@
 catnum: "28.207"
-status: draft-pdf
+status: draft-archive
 sort: 883
 artist_no: 28
 artist: Ellsworth Kelly
+series: Oak Leaves
 title: Oak IV
 dates:
+  start: "1992"
+  signature: "1992"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: EK92-1312
+  sequence_number: "1568"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 91.4 x 76.2 cm (36 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 30 plus 10 AP, TP, RTP, PP II, 3 GEL, 10 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid, Carmen Schilaci
+  edition_printing: Stanley Baden
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0038/00381011.jpg
+  count: 1
 source:
   pdf_index: page 30
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=883

@@ -1,11 +1,43 @@
 catnum: "7.64"
-status: draft-pdf
+status: draft-archive
 sort: 137
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Flower Head
 dates:
+  start: "1989"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB89-3156
+  sequence_number: "1480"
+nga_accession:
+- "2000.177.73"
+specifications: 5-color etching
+colors_or_sequence: 1. yellow (copper - photogravure), 2. green (copper - etching), 3. blue (copper -
+  etching), 4. pink (copper - etching), 5. black (copper - etching)
+dimensions: 80.0 x 61.0 cm (31 1/2 x 24 in.)
+notes_on_dimensions: null
+weight: null
+support: Meirat Velasquez white
+edition: 37 plus 8 AP, 2 TP, 7 CTP, RTP, PPII, 2 GEL, 5 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Mark Mahaffey, Carlos Moreno, Mark Schultz
+  edition_printing: Kenneth Farley assisted by Kyle Militzer
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proof 1 is on Colombe white paper (30 x 22 1/2 in.). Trial proof 2 is on Meirat Velasquez
+  rough standard white paper. Color trial proofs are on Meirat Velasquez rough standard white paper (CPT1/5-5/5,
+  CTP1/2a, CTP2/2b). No "Borofsky number" is associated with this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0006/00061014.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=137

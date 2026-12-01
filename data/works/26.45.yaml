@@ -1,11 +1,42 @@
 catnum: "26.45"
-status: draft-pdf
+status: draft-archive
 sort: 604
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Good Time Charley II
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: JJ71-422
+  sequence_number: "359"
+nga_accession: []
+specifications: 6-color lithograph
+colors_or_sequence: 1. transparent gray flat (aluminum), 2. transparent gray (stone), 3. transparent gray
+  flat (aluminum), 4. transparent gray flat (aluminum), 5. black (stone), 6. black (stone)
+dimensions: 114.3 x 83.8 cm (45 x 33 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 8 plus AP, RTP, 7 CTP, 3 WP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Kenneth Tyler, James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: The color trial proofs are on Italia-Vellum-Arjomari. Other proofs are on Italia-Copperplate-Arjomari.
+  2 black printings each of the 3rd and 5th elements were made on Special Arjomari edition paper. These
+  were initialed "JJ."
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0027/00271006.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=604

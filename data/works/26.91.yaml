@@ -1,11 +1,44 @@
 catnum: "26.91"
-status: draft-pdf
+status: draft-archive
 sort: 656
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: 0 through 9
 dates:
+  start: "1976"
+  signature: "1978"
   publication: "1978"
+  notes: null
+gemini:
+  work_number: JJ77-840
+  sequence_number: "779"
+nga_accession:
+- "1981.83.4"
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. transparent brown (photo plate), 2. light brown (litho crayon), 3. dark
+  brown (litho crayon)
+dimensions: 27.6 x 21.0 cm (10 7/8 x 8 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: La Paloma handmade
+edition: 60 plus 15 AP, 4 TP, RTP, PP II, 3 GEL, WP, 4 PP, 6 EB, 2 C
+collaboration:
+  supervision: Serge Lozingot, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Serge Lozingot, Mark Stock, James Webb, Anthony Zepeda
+  edition_printing: Anthony Zepeda assisted by Serge Lozingot, Mark Stock
+  edition_production: null
+fabrication_notes: null
+remarks: Size varies due to the deckled edge. 1 trial proof is on Rives newsprint gray paper and measures
+  8 5/8 x 7 1/4 in. 1 trial proof is on Fabriano Umbria paper and measures 8 5/8 x 7 1/4 in. 2 trial proofs
+  are on La Paloma handmade paper and measure 9 3/8 x 7 3/4 in. A working proof is on Fabriano Umbria
+  paper. 6 elements in black are on Arches 88 paper. 2 cancellation proofs are on Rives BFK paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0029/00291006.jpg
+  count: 1
 source:
   pdf_index: page 22
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=656

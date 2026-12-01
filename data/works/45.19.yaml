@@ -1,11 +1,40 @@
 catnum: "45.19"
-status: draft-pdf
+status: draft-archive
 sort: 1902
 artist_no: 45
 artist: Ed Ruscha
+series: null
 title: Compass
 dates:
+  start: "1990"
+  signature: "1990"
   publication: "1990"
+  notes: null
+gemini:
+  work_number: ER90-5188
+  sequence_number: "1448"
+nga_accession: []
+specifications: Screenprint
+colors_or_sequence: (screen) 1. blend background, 2. light blue to light green blend (compass), 3. blend
+  light blue to light green (ring), 4. blend dark purple to dark blue (compass)
+dimensions: 103.0 x 74.5 cm (40 9/16 x 29 5/16 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper Technologies, Inc. Supra 100
+edition: 60 plus 11 AP, 3 CTP, RTP, PPII, 3 GEL, 10 SP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Kenneth Herrand, Ronald McPherson
+  edition_printing: Cindee Bessman, Jim Bowling, Kenneth Herrand, Ronald McPherson, Quin Roberts
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0067/00671020.jpg
+  count: 1
 source:
   pdf_index: page 64
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1902

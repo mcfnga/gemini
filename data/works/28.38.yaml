@@ -1,11 +1,40 @@
 catnum: "28.38"
-status: draft-pdf
+status: draft-archive
 sort: 712
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Red Curve (Radius of 8')
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: EK73-644
+  sequence_number: "586"
+nga_accession:
+- "1991.74.111"
+specifications: 1-color lithograph with embossing
+colors_or_sequence: 1. red (aluminum - from hand-cut negative), 2. embossing (hand-cut plastic die - hand-burnished)
+dimensions: 109.2 x 86.4 cm (43 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 50 plus 11 AP, RTP, PPII, 3 GEL, SP, C
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Serge Lozingot, Ronald McPherson, Barbara Thomason, James Webb
+  edition_printing: Edward Henderson assisted by Charles Ritt, John Roberts, Serge Lozingot, James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: The same element was used for EK74-676.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0031/00311013.jpg
+  count: 1
 source:
   pdf_index: page 24
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=712

@@ -1,11 +1,42 @@
 catnum: "21.17"
-status: draft-pdf
+status: draft-archive
 sort: 419
 artist_no: 21
 artist: Philip Guston
+series: null
 title: Sky
 dates:
+  start: "1979"
+  signature: "1980"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: PG79-928
+  sequence_number: "1064"
+nga_accession:
+- "1988.74.53"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - litho crayon and rubbing ink transferred from decal paper)
+dimensions: 50.8 x 75.6 cm (20 x 29 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: HMP Koller handmade transfer
+edition: 50 plus 11 AP, RTP, PPII, 2 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Anthony Zepeda
+  edition_printing: Christine Fox, Richard Garst
+  edition_production: null
+fabrication_notes: null
+remarks: Philip Guston died on June 7, 1980, prior to completion of the documentation sheet. The complete
+  edition was signed April 3, 1980 and the cancellation proof was embossed with the estate stamp on September
+  8, 1981. The cancellation proof is on Arches 88 paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0018/00181004.jpg
+  count: 1
 source:
   pdf_index: page 14
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=419

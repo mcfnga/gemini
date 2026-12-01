@@ -1,11 +1,43 @@
 catnum: "7.6"
-status: draft-pdf
+status: draft-archive
 sort: 79
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: In Search of the Truth
 dates:
+  start: "1982"
+  signature: "1982"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: JB82-1056
+  sequence_number: "1032"
+nga_accession:
+- "1988.74.3"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone - lithographic crayon and liquid tusche)
+dimensions: 121.9 x 86.4 cm (48 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 40 plus 11 AP, TP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Anthony Zepeda, Yasutoshi Ishibashi
+  edition_printing: Yasutoshi Ishibashi, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: The trial proof was printed on Arches 88 paper. In addition to the signature and edition number,
+  each print was numbered consecutively with a 7-digit "Borofsky number," conceived by the artist and
+  utilized in many of his Gemini works. "Borofsky numbers" 2783614 through 2783670 are associated with
+  this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0094/00941002.jpg
+  count: 1
 source:
   pdf_index: page 3
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=79

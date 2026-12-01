@@ -1,11 +1,43 @@
 catnum: "26.50"
-status: draft-pdf
+status: draft-archive
 sort: 609
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Device
 dates:
+  start: "1971"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: JJ71-428
+  sequence_number: "345"
+nga_accession:
+- "1976.56.99"
+specifications: 7-color lithograph
+colors_or_sequence: 1. white (aluminum), 2. tan (aluminum), 3. silver and gold (aluminum - 2 colors printed
+  from one plate), 4. light gray flat (aluminum), 5. gray (stone), 6. medium gray (aluminum), 7. dark
+  gray (aluminum)
+dimensions: 97.8 x 74.9 cm (38 1/2 x 29 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 62 plus 9 AP, RTP, PPII, 3 GEL, 14 OP
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: Richard Ewen assisted by Ronald Olds, George Page, James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: The same stones and plates were also used for the edition printing of JJ71-428A. The 14 other
+  proofs include 2 black impressions of each printing element pulled on Rives paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0027/00271011.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=609

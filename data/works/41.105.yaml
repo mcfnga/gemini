@@ -1,11 +1,44 @@
 catnum: "41.105"
-status: draft-pdf
+status: draft-archive
 sort: 1670
 artist_no: 41
 artist: Robert Rauschenberg
+series: Bones and Unions
 title: Ballot
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RR75-718
+  sequence_number: "643"
+nga_accession:
+- "1990.27.47"
+specifications: Rag-mud and rope
+colors_or_sequence: null
+dimensions: 182.9 x 71.1 x 3.8 cm (72 x 28 x 1 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 15 plus 7 AP, RTP, PP II, 3 SP, 2 GEL, CI
+collaboration:
+  supervision: Charles Ritt
+  experimentation_development: Robert Rauschenberg
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Sidney Felsen, Suzy Felsen, Robert Petersen, Robert Rauschenberg, Charles Ritt,
+    Sarabhai family, Hisashika Takahashi
+fabrication_notes: Rag-mud is a mixture of paper pulp, fenugreek powder, ground tamarind seed, chalk powder,
+  gum powder, and copper sulphate. The rag-mud was shaped by hand from the artist's drawing. Indian rope
+  was looped and imbedded to protrude for hanging. Lengths of rope were looped through the center slot
+  and tied.
+remarks: Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0060/00601006.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1670

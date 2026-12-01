@@ -1,11 +1,41 @@
 catnum: "20.6"
-status: draft-pdf
+status: draft-archive
 sort: 389
 artist_no: 20
 artist: Robert Graham
+series: Figure-Table Series
 title: Untitled
 dates:
+  start: "1974"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RG74-5102
+  sequence_number: "623"
+nga_accession:
+- "1981.5.110"
+specifications: 4-color screenprint
+colors_or_sequence: (photo screen) 1. gray, 2. gray, 3. gray, 4. black
+dimensions: 88.9 x 114.3 cm (35 x 45 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 35 plus 10 AP, 59 TP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Jeffrey Wasserman, John Roberts
+  edition_printing: Robert Knisel assisted by Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: The photo screen was made from a hand-drawn positive executed by the artist.
+remarks: 'Cancellation was documented with RG74-5101 and the same element was used for that edition. Trial
+  proofs were signed as follows: TP I-X A, TP I-X B, TP I-X C, TP I-X D, TP I-X E, and TP I-IX F.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0016/00161018.jpg
+  count: 1
 source:
   pdf_index: page 13
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=389

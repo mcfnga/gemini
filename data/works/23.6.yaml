@@ -1,11 +1,41 @@
 catnum: "23.6"
-status: draft-pdf
+status: draft-archive
 sort: 463
 artist_no: 23
 artist: David Hockney
+series: null
 title: Sun
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: DH73-501
+  sequence_number: "438"
+nga_accession:
+- "1976.56.51"
+specifications: 8-color lithograph and screenprint
+colors_or_sequence: 1. primrose yellow (aluminum) 2. light blue (stone), 3. deep blue (stone), 4. medium
+  blue (stone), 5. pink (aluminum), 6. magenta (aluminum), 7. transparent white (aluminum), 8. gold (screen)
+dimensions: 94.6 x 77.8 cm (37 1/4 x 30 5/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 98 plus 10 AP, RTP, PPII, 3 GEL, 10 CTP, SP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ronald Olds assisted by Donna Rae Hirt, Robert Knisel
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0021/00211004.jpg
+  count: 1
 source:
   pdf_index: page 16
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=463

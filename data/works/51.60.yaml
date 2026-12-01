@@ -1,11 +1,43 @@
 catnum: "51.60"
-status: draft-pdf
+status: draft-archive
 sort: 2210
 artist_no: 51
 artist: Frank Stella
+series: Newfoundland Series
 title: River of Ponds I
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: FS70-359
+  sequence_number: "270"
+nga_accession:
+- "1979.75.6"
+specifications: 11-color lithograph
+colors_or_sequence: '(aluminum) 1. gray, 2. brown, 3. gray line (same color as #1), 4. blue, 5. gray tan,
+  6. pink, 7. light orange, 8. dark orange, 9. gloss varnish (printed over color #9), 10. gloss varnish
+  (printed over color #10), 11. gloss varnish (printed over color #8)'
+dimensions: 96.5 x 96.5 cm (38 x 38 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 78 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb assisted by Timothy Huchthausen
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0076/00761013.jpg
+  count: 1
 source:
   pdf_index: page 74
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2210

@@ -1,11 +1,40 @@
 catnum: "11.1"
-status: draft-pdf
+status: draft-archive
 sort: 192
 artist_no: 11
 artist: William Crutchfield
+series: null
 title: Buffalo Heads
 dates:
+  start: "1966"
+  signature: "1968"
   publication: "1966"
+  notes: null
+gemini:
+  work_number: WC66-1148
+  sequence_number: "19"
+nga_accession:
+- "1985.47.21"
+specifications: 1-color lithograph and watercolor
+colors_or_sequence: 1. black (aluminum)
+dimensions: 36.8 x 38.1 cm (14 1/2 x 15 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff and bamboo paper chine collé
+edition: 25 plus 5 AP, TP, RTP, PPII, 2 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: George Page, Kenneth Tyler
+  edition_production: null
+fabrication_notes: null
+remarks: The artist watercolored the edition by hand in June 1968.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0007/00071020.jpg
+  count: 1
 source:
   pdf_index: page 7
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=192

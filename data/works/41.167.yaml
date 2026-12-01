@@ -1,11 +1,41 @@
 catnum: "41.167"
-status: draft-pdf
+status: draft-archive
 sort: 1732
 artist_no: 41
 artist: Robert Rauschenberg
+series: Studies for Chinese Summerhall
 title: Studies for Chinese Summerhall II
 dates:
+  start: "1983"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: RR84-9000
+  sequence_number: "1164"
+nga_accession:
+- "1991.74.238"
+specifications: Color photograph
+colors_or_sequence: null
+dimensions: 76.2 x 223.2 cm (30 x 87 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Kodak Ektacolor 78F
+edition: 25 plus 4 AP, PPII, PR, GUSF
+collaboration:
+  supervision: Donald Saff, David Yager
+  experimentation_development: null
+  processing_proofing: Wayne Bryan, George Holzer
+  edition_printing: Wayne Bryan, George Holzer
+  edition_production: null
+fabrication_notes: null
+remarks: This photograph is a modified section from the 100 ft. work Chinese Summerhall. The series was
+  co-published by Gemini G.E.L. and Graphicstudio U.S.F. Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0063/00631013.jpg
+  count: 1
 source:
   pdf_index: page 58
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1732

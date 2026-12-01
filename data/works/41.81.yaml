@@ -1,11 +1,51 @@
 catnum: "41.81"
-status: draft-pdf
+status: draft-archive
 sort: 1646
 artist_no: 41
 artist: Robert Rauschenberg
+series: Pages and Fuses
 title: Roan
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RR73-635
+  sequence_number: "519"
+nga_accession:
+- "1991.74.261"
+specifications: Handmade paper, pigment, and screenprinted tissue laminated to paper pulp
+colors_or_sequence: null
+dimensions: 50.8 x 63.5 cm (20 x 25 in.)
+notes_on_dimensions: null
+weight: null
+support: Handmade paper
+edition: 36 plus 7 AP, RTP, 2 GEL, SP
+collaboration:
+  supervision: Vera Freeman, Marius Peraudeau, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: 'screenprinting: Richard Ewen, Marie Porter, Gary Reams, Jeffrey Wasserman'
+  edition_production: null
+fabrication_notes: The series Pages and Fuses was created at the Moulin a Papier Richard de Bas in Ambert,
+  France where paper has been made since the 14th century. In August 1973 the artist and his collaborators
+  spent four days at the paper mill constructing the standards for eleven editions. The master papermaker,
+  Marius Peraudeau, completed the editions while carefully following the set standards. This edition,
+  Roan, contains natural-fiber handmade paper formed into a mold shaped to the design of the artist. The
+  color of the paper was achieved by adding light-fast pigments made especially for papermaking to the
+  pulp before it was poured into the mold. The pieces were pressed and left to dry naturally. The mold
+  for this edition was also used to form the edition, Vale. After both editions were completed the mold
+  was destroyed. Documents dated January 26, 1974 recording this destruction are on file with the Registry
+  of Ambert.
+remarks: It was the artist's intention that Pages and Fuses be presented in a manner that would allow
+  them to be viewed from both sides as well as be easily removed and held. A special drawer was designed
+  for this presentation. Roan rests within the drawer.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0059/00591002.jpg
+  count: 1
 source:
   pdf_index: page 55
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1646
