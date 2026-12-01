@@ -107,6 +107,21 @@ def tidy_markdown(md):
     return re.sub(r"\n{3,}", "\n\n", md)
 
 
+def strip_repeated_heading(md, title):
+    """Drop the old page header that repeats the page title: a first line with the section
+    name ("Essay", "Guide" ...), the essays' bold "Gemini G.E.L.: A Catalogue Raisonné, ..."
+    block, and a title graphic left as a photo placeholder."""
+    section = title.split(":")[0].strip().lower()
+    lines = md.lstrip("\n").split("\n")
+    if lines and lines[0].strip().lower() in {section, title.strip().lower()}:
+        lines = lines[1:]
+    md = "\n".join(lines).lstrip("\n")
+    md = re.sub(r"^\*\*Gemini G\.E\.L\.: A Catalogue Raisonn[ée][^*]*\*\*\s*", "", md)
+    md = re.sub(r'^<span class="photo-pending"[^>]*>Photograph: ' + re.escape(title) + r"</span>\s*", "",
+                md, flags=re.I)
+    return md
+
+
 def parse_static(html, name):
     soup = BeautifulSoup(html, "lxml")
     title = soup.title.get_text(strip=True) if soup.title else name
@@ -133,7 +148,7 @@ def parse_static(html, name):
     md = markdownify(str(body), heading_style="ATX")
     md = re.sub(r"Copyright ©.*National Gallery of Art.*", "", md)
     md = re.sub(r"^[\s|]+$", "", md, flags=re.M)
-    md = tidy_markdown(re.sub(r"\n{3,}", "\n\n", md)).strip()
+    md = strip_repeated_heading(tidy_markdown(re.sub(r"\n{3,}", "\n\n", md)), title).strip()
     front = (f"---\ntitle: {json.dumps(title)}\nsource: https://www.nga.gov/gemini/{name}.htm\n"
              f"status: needs-review\n---\n\n")
     return front + md + "\n"

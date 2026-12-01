@@ -4,11 +4,6 @@ source: https://www.nga.gov/gemini/essay15.htm
 status: needs-review
 ---
 
-Essay
-
-**Gemini G.E.L.: A Catalogue Raisonné, 1966–2005  
-Into the Fourth Decade**
-
 Gemini entered its fourth decade in the second half of the 1990s. During this period the workshop was energized by a core group of artists—some who worked there regularly over the years and others more intermittently. Gemini cultivated fresh challenges by adding several names to its roster, listed in the paragraph below. It also expanded its repertoire of materials, publishing, for example, its first multiple in granite, Bruce Nauman's *Partial Truth* (36.47). Over the past 10 years, Gemini has maintained its commitment to prints on paper while periodically introducing exceptional sculpture, such as Ken Price's fired and hand-painted clay form *Curley* (39.31).
 
 Dorothea Rockburne revisited Gemini in 1999. In bravura impressions such as *Singularity* (42.9), Rockburne confronted the nearly impossible task of visualizing theoretical astrophysical models as well as the interactions of primeval subatomic particles. A pair of equally imaginative and virtuoso images of spider webs, *Untitled (Web 4)* (9.12) and *Untitled (Web 3)* (9.13), were produced in etching and aquatint by Vija Celmins, whose much-anticipated return to Gemini signaled a reinvigoration of their fine intaglio editions. At the other end of the spectrum in terms of scale and variety of investigations, Richard Serra has worked steadily at Gemini during the past decade, producing a staggering body of work, exemplified by such outstanding pieces as *B. B. King* (47.108) and *Double Transversal* (47.157).

@@ -4,8 +4,6 @@ source: https://www.nga.gov/gemini/copy.htm
 status: needs-review
 ---
 
-Conditions of Use  
-
 The contents of this site, including all images and text, are for personal,
 educational, non-commercial use only.
 

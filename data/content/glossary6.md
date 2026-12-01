@@ -4,8 +4,6 @@ source: https://www.nga.gov/gemini/glossary6.htm
 status: needs-review
 ---
 
-Glossary
-
 [A-C](/texts/glossary/) [D-F](/texts/glossary2/) [G-L](/texts/glossary3/) [M-O](/texts/glossary4/) [P-Q](/texts/glossary5/) R-S [T-Z](/texts/glossary7/)
 
 R

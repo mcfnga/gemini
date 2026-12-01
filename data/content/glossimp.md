@@ -4,8 +4,6 @@ source: https://www.nga.gov/gemini/glossimp.htm
 status: needs-review
 ---
 
-<span class="photo-pending" data-src="images/glossimp.gif">Photograph: GLOSSARY OF IMPRESSIONS</span>
-
 [A-D](#A-D) [E-O](#E-O) [P-Z](#P-Z)
 
 **AC**  

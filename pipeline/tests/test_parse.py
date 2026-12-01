@@ -50,3 +50,13 @@ def test_tidy_markdown():
                        "![We are a support system.](images/quote.gif)")
     assert "title.gif" not in md and "← previous" in md
     assert md.count("photo-pending") == 2 and "> We are a support system." in md
+
+
+def test_strip_repeated_heading():
+    from parse_archive import strip_repeated_heading
+    md = "Essay\n\n**Gemini G.E.L.: A Catalogue Raisonné, 1966–2005  \nThe 1960s**\n\nThe original mission"
+    assert strip_repeated_heading(md, "Essay: The 1960s") == "The original mission"
+    assert strip_repeated_heading("Guide\n\nIn its present form", "Guide") == "In its present form"
+    pic = '<span class="photo-pending" data-src="x.gif">Photograph: GLOSSARY OF IMPRESSIONS</span>\n\n[A-D](#A-D)'
+    assert strip_repeated_heading(pic, "Glossary of Impressions") == "[A-D](#A-D)"
+    assert strip_repeated_heading("Overview of the text", "Overview").startswith("Overview of")

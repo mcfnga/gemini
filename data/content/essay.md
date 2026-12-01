@@ -4,11 +4,6 @@ source: https://www.nga.gov/gemini/essay.htm
 status: needs-review
 ---
 
-Essay
-
-**Gemini G.E.L.: A Catalogue Raisonné, 1966–2005  
-Art and Technology**
-
 In recent decades, American artists have discovered innovative forms for their work by exploring new concepts and materials. At the same time, by incorporating ideas from fields including philosophy, linguistics, and the performing arts, they have broadened our understanding of the nature of art objects. A growing number of artists have undertaken their investigations by making prints and sculpture in multiple original editions. These complex endeavors have often entailed the collaboration with specially skilled printers and other artisans to realize their aesthetic goals. Gemini G.E.L. (Graphic Editions Limited), a publishing workshop in Los Angeles, has been at the forefront of these exciting developments in contemporary art. Their groundbreaking creations include prints in lithography, etching, woodcut, and screenprint, often used in combination, as well as sculpture in diverse media.
 
 The National Gallery of Art is the home of the flourishing Gemini G.E.L. Archive, which is intended to include one example of each edition published at Gemini while preserving selected rare proof impressions, unique working material, and related photographs and documents. Founded by Sidney B. Felsen, Stanley Grinstein, and Kenneth Tyler (Tyler left the partnership in 1973 to establish Tyler Graphics Ltd.), Gemini's facilities have evolved and expanded in response to the needs of the artists who have worked there. The Gemini G.E.L. online catalogue raisonné documents the first 40 years of work at Gemini G.E.L., from the workshop's founding in 1966 through 2005. Included are more than 2,000 print and sculpture editions by many of the most important and influential artists of our time. Additions of more recent publications will be made periodically.

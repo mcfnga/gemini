@@ -4,11 +4,6 @@ source: https://www.nga.gov/gemini/essay3.htm
 status: needs-review
 ---
 
-Essay
-
-**Gemini G.E.L.: A Catalogue Raisonné, 1966–2005  
-The 1970s**
-
 In new quarters at the start of the 1970s, Gemini was staffed by a team of up to 18 printers, curators, and assistants. It was a particularly productive time with as many as a dozen different print and sculpture projects underway simultaneously. The diversity of the workshop's concerns may be seen by contrasting Willem de Kooning's *Untitled,* cast in pewter (14.1), and Edward Kienholz's *Sawdy* (29.1), which utilized a car door and other materials. Among the more challenging projects at mid-decade was Keith Sonnier's cast paper Abaca Code series (49.6–49.8), which required facilities capable of handling three hundred gallons of paper pulp.
 
 Lithography remained central to the workshop's concerns throughout the decade, as it still does today. Philip Guston and Bruce Nauman are two of the many artists who produced editions there in this medium. Gemini's first major etching project was Michael Heizer's Scrap Metal Drypoints series (22.15–22.20). Completed prior to Gemini's installation of a full etching studio, they were printed on an embossing press rather than on the type normally employed in traditional design. Activity in screenprinting was strongest during the first half of the 1970s. The great flexibility of this medium is evident in the contrast between Joe Goode's lyrical Wash and Tear Series: *[Untitled](/works/19.11/)* (19.11), printed on silk, and Edward Ruscha's photoscreenprint, [*Sweets, Meats, Sheets*](/works/45.6/) (45.6), with its opaque, clearly defined color areas on paper. James Rosenquist's three-dimensional collage lithograph, [*Star Pointer*](/works/43.1/) (43.1), is further evidence that artists and collaborators worked together at Gemini to expand the traditional definitions of printmaking.

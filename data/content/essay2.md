@@ -4,11 +4,6 @@ source: https://www.nga.gov/gemini/essay2.htm
 status: needs-review
 ---
 
-Essay
-
-**Gemini G.E.L.: A Catalogue Raisonné, 1966–2005  
-The 1960s**
-
 The original mission of the Gemini partners was to publish prints by mature masters. In keeping with this aim, the workshop's first important project engaged Josef Albers, an eminent painter and printmaker who was then approaching 80. Albers' sequence of 17 lithographs titled *White Line Squares* (2.1–2.17) called for precise color mixing as well as stringent registration techniques (proper alignment for each color printed on the sheet). The success of the project established Gemini's reputation as a workshop capable of meeting artists' technical challenges.
 
 Shifting its goal from the collaboration with artists from Albers' generation, Gemini soon began to foster collaborations with younger artists. Working with Robert Rauschenberg initiated this shift, and the first collaboration was a spectacular success, culminating in the completion of his 72-inch-tall lithograph/screenprint *Booster* (41.9). Following this exhilarating first experience, Gemini published other landmark lithographs throughout the late 1960s, among them Jasper Johns' Color Numeral Series (26.12–26.21) and Roy Lichtenstein's Cathedral Series (31.1–31.8). Moreover, in 1967, Frank Stella made his very first prints at the young California workshop, including [*Star of Persia I*](/works/51.1/) (51.1). This list illustrates the young workshop's power to attract some of the most prominent artists of the day. However, while attracting important artists from the east to California, Gemini also collaborated with notable artists based on the West Coast, among them William Crutchfield (11.1–11.21).

@@ -4,8 +4,6 @@ source: https://www.nga.gov/gemini/credits3.htm
 status: needs-review
 ---
 
-Credits
-
 [Director's Foreword](/texts/credits/)  
 [Curator's Acknowledgments](/texts/credits2/)  
 Acknowledgments to the Second Edition
