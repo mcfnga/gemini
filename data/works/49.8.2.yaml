@@ -1,11 +1,55 @@
 catnum: "49.8.2"
-status: draft-pdf
+status: draft-archive
 sort: 2117
 artist_no: 49
 artist: Keith Sonnier
+series: Abaca Code
 title: 'Abaca Code-Rectangles: RII'
 dates:
+  start: "1974"
+  signature: "1975"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: KS75-3
+  sequence_number: "671"
+nga_accession:
+- "1986.90.34"
+specifications: Series of 12 unique hand-cast and hand-stamped paper works
+colors_or_sequence: null
+dimensions: 182.9 x 243.8 cm (72 x 96 in.)
+notes_on_dimensions: null
+weight: null
+support: Rag paper cotton and Manila hemp
+edition: 10 unique variations and 2 proofs
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: Ronald McPherson, Robert Knisel, Anthony Zepeda, Peter Carlson
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Robert Knisel, Ronald McPherson, Victor Schiro, Anthony Zepeda
+fabrication_notes: A rectangular mold (deckle bar) was set up. Depending on which piece of the series
+  was being made, it was subdivided either horizontally or vertically into two equal parts. Small geometric
+  molds were positioned inside the larger rectangular mold. Two paper pulps of different colors were individually
+  beaten with water . Then they were simultaneously poured into and partially drained from the two equal
+  parts of the large mold. Black paper pulp was beaten with water and poured into the smaller geometric
+  forms that were then removed. The composition consisted of cotton rags, sisal, and hemp. Draining continued
+  until the paper was dry enough to remove the mold. When freed, the piece was clamped between felts and
+  metal screens and allowed to dry. Metal stamps were tooled to the artist's specifications. The pieces
+  were hand-stamped by inking the metal stamps and pounding them with a sledgehammer.
+remarks: 'The series consists of 10 coded variations and 2 proofs: RI (red/ yellow, black geometric shapes),
+  RII (red/green, black geometric shapes), RIII (blue/red, black geometric shapes), RIV (blue/yellow,
+  black geometric shapes), RV (blue/yellow, black geometric shapes), RVI (blue/yellow, black geometric
+  shapes), RVII (green/orange, black geometric shapes), RVIII (green/purple, black geometric shapes),
+  RIX (red/blue, black geometric shapes), RX (red/purple, black geometric shapes), RX [proof] (blue/red,
+  black geometric shapes), RIII [proof] (blue/pink, black geometric shapes). The following impressions
+  were subdivided vertically: RI, RIII, RVI, and RVII. The following impressions were subdivided horizontally:
+  RII, RIV, RV, RVIII, RIX, and RX. Cancellation is not applicable.'
+copyright_line: © 2011 Keith Sonnier / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 0
 source:
   pdf_index: page 71
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2117

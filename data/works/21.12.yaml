@@ -1,11 +1,43 @@
 catnum: "21.12"
-status: draft-pdf
+status: draft-archive
 sort: 414
 artist_no: 21
 artist: Philip Guston
+series: null
 title: View
 dates:
+  start: "1979"
+  signature: "1981"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: PG79-923
+  sequence_number: "1062"
+nga_accession:
+- "1988.74.44"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - litho crayon and rubbing ink transferred from decal paper)
+dimensions: 76.2 x 108.0 cm (30 x 42 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 50 plus 11 AP, RTP, PPII, 2 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Anthony Zepeda
+  edition_printing: Christine Fox, Richard Garst
+  edition_production: null
+fabrication_notes: null
+remarks: Philip Guston died on June 7, 1980, which was after signing the right to print proof but prior
+  to completion of printing this edition and signing the documentation sheet. On September 17, 1981, the
+  complete edition was numbered by Gemini and embossed with an estate stamp authorized by Guston's widow,
+  Musa. The cancellation proof is on Arches 88 paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0017/00171019.jpg
+  count: 1
 source:
   pdf_index: page 14
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=414

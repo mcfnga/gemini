@@ -1,11 +1,42 @@
 catnum: "19.10"
-status: draft-pdf
+status: draft-archive
 sort: 378
 artist_no: 19
 artist: Joe Goode
+series: Tissue Tear Series
 title: Untitled
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: JG75-743
+  sequence_number: "660"
+nga_accession:
+- "1985.47.55"
+specifications: 2-layer, 3-color lithograph
+colors_or_sequence: (aluminum) 1. gray, 2. gray, 3. blue
+dimensions: 70.5 x 95.9 cm (27 3/4 x 37 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Troya 6 1/2 tissue and Arches 88
+edition: 35 plus 10 AP, 5 CTP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Daniel Freeman
+  experimentation_development: null
+  processing_proofing: Daniel Freeman, Joe Goode, Anthony Zepeda
+  edition_printing: Daniel Freeman assisted by Anthony Zepeda; mounting by Patti Dunham
+  edition_production: null
+fabrication_notes: Plate 1 and Plate 2 were printed on Arches 88 paper and Plate 3 was printed on the
+  Troya 6 1/2 tissue. The tissue layer was wrapped and mounted over a Arches 88 paper layer with Arches
+  88 backing. The tissue was then cut by the artist.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0016/00161010.jpg
+  count: 1
 source:
   pdf_index: page 13
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=378

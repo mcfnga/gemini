@@ -28,14 +28,17 @@ def main():
     prefixes = [n for n in unknown if any(c.startswith(n + ".") for c in works)]
     unknown = [n for n in unknown if n not in prefixes]
     unparsed = [o for o in nga if o.get("cr_citation_unparsed")]
-    conflicts = []
+    not_in_nga, conflicts, acc_uses = [], [], {}
     for c, w in works.items():
         for acc in w.get("nga_accession") or []:
+            acc_uses.setdefault(acc, []).append(c)
             o = by_acc.get(acc)
             if o is None:
-                conflicts.append(f"{c}: archive accession {acc} not found in NGA open data")
+                not_in_nga.append(f"{c}: {acc}")
             elif o["cr_numbers"] and c not in o["cr_numbers"]:
-                conflicts.append(f"{c}: accession {acc} is cited in NGA data as {', '.join(o['cr_numbers'])}")
+                conflicts.append(f"{c}: archive gives {acc}, which NGA's bibliography cites as "
+                                 f"{', '.join(o['cr_numbers'])} ([object]({o['nga_url']}))")
+    reused = [f"{a}: {', '.join(cs)}" for a, cs in sorted(acc_uses.items()) if len(cs) > 1]
     status = Counter(w.get("status") for w in works.values())
     artist_nos = {w["artist_no"] for w in works.values()}
     missing_artist_nos = sorted(set(range(1, max(artist_nos) + 1)) - artist_nos)
@@ -55,7 +58,13 @@ def main():
         f"\n## NGA citations to a portfolio/group number rather than its parts ({len(prefixes)})\n", lst(prefixes),
         f"\n## NGA citations without a readable catalogue number ({len(unparsed)})\n",
         lst([f"{o['accessionnum']} {o['title']}: “…{o['cr_citation_unparsed'][0][-45:]}”" for o in unparsed]),
-        f"\n## Accession conflicts between archive and NGA data ({len(conflicts)})\n", lst(conflicts),
+        f"\n## Catalogue-number disagreements between archive and NGA ({len(conflicts)})\n",
+        "The archived entry names an accession number that NGA's own bibliography assigns to a different "
+        "catalogue number. One side is wrong; check the object.\n\n", lst(conflicts),
+        f"\n## Accession numbers used by more than one entry ({len(reused)})\n", lst(reused),
+        f"\n## Archive accession numbers not in NGA open data ({len(not_in_nga)})\n",
+        "Possibly objects NGA does not publish in its open data, numbers that changed, or typos in the archive. "
+        "Check a sample on nga.gov/accession/<number>.\n\n", lst(not_in_nga),
     ]
     Path("reports").mkdir(exist_ok=True)
     Path("reports/qa.md").write_text("".join(out), encoding="utf-8")
@@ -67,7 +76,8 @@ def main():
             wr.writerow([c, f"https://www.nga.gov/fcgi-bin/gemini.pl?view=record&catnum={c}",
                          (w.get("source") or {}).get("archive_url", ""), f"/works/{c}/"])
     print(f"reports/qa.md: {len(no_nga)} without NGA link, {len(unknown)} unknown citations, "
-          f"{len(prefixes)} group citations, {len(unparsed)} unparsed, {len(conflicts)} conflicts")
+          f"{len(prefixes)} group citations, {len(unparsed)} unparsed, {len(conflicts)} catalogue-number "
+          f"disagreements, {len(reused)} reused accessions, {len(not_in_nga)} accessions not in NGA data")
 
 
 if __name__ == "__main__":

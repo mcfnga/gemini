@@ -1,11 +1,47 @@
 catnum: "14.1"
-status: draft-pdf
+status: draft-archive
 sort: 269
 artist_no: 14
 artist: Willem de Kooning
+series: null
 title: Untitled
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: WdK72-2036
+  sequence_number: "404"
+nga_accession:
+- "1981.5.107"
+specifications: Cast pewter edition sculpture
+colors_or_sequence: null
+dimensions: 16.5 x 27.9 x 6.0 cm (6 1/2 x 11 x 2 3/8 in.)
+notes_on_dimensions: null
+weight: 5 lb.
+support: null
+edition: 100 plus 6 AC, 6 copies are in silver
+collaboration:
+  supervision: Kenneth Tyler, Jeff Sanders
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Kenneth Tyler, Jeff Sanders assisted by Tom Papaleo, Mel Schelbauer
+fabrication_notes: A flexible rubber mold was made from an original bronze casting furnished by the artist.
+  Wax copies, identical to the original bronze, were cast from the rubber mold. Each wax copy was encased
+  with ceramic material and then removed from this ceramic shell through a steam melting process. After
+  the wax was removed, the cavity in the ceramic shell became the area where molten pewter was poured.
+  After the metal solidified, the ceramic shell was removed from the casting. Each casting had a different
+  patina that was applied by hand.
+remarks: 'The signature was cast in the sculpture. The chop and copyright were stamped near the signature.
+  The flexible rubber mold was destroyed as cancellation. 6 copies are in silver: WdK72-2036A. 1-6.'
+copyright_line: © 2011 The Willem de Kooning Foundation / Artists Rights Society (ARS), New York; © Gemini
+  G.E.L. and the Artist
+images:
+  archive:
+  - d0011/00111001.jpg
+  count: 1
 source:
   pdf_index: page 9
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=269

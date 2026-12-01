@@ -1,11 +1,44 @@
 catnum: "7.96"
-status: draft-pdf
+status: draft-archive
 sort: 169
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: 'Human Structure #2'
 dates:
+  start: "2005"
+  signature: "2006"
   publication: "2006"
+  notes: null
+gemini:
+  work_number: JB05-5304
+  sequence_number: "2057"
+nga_accession: []
+specifications: 52-color screenprint
+colors_or_sequence: (screen) 1. white, 2. yellow, 3. white, 4. yellow, 5. white, 6. medium blue, 7. white,
+  8. medium blue, 9. white, 10. light blue, 11. white, 12. light blue, 13. white, 14. peach, 15. white,
+  16. peach, 17. white, 18. greenish yellow, 19. white, 20. greenish yellow, 21. white, 22. green, 23.
+  white, 24. red, 25. white, 26. red, 27. white, 28. red, 29. white, 30. purple, 31. white, 32. purple,
+  33. white, 34. dark gray, 35. white, 36. dark gray, 37. white, 38. fluorescent pink, 39. white, 40.
+  fluorescent orange, 41. white, 42. red brown, 43. white, 44. green brown, 45. white, 46. peacock blue,
+  47. white, 48. gray, 49. white, 50. yellow brown, 51. white, 52. red brown
+dimensions: 108.0 x 152.4 cm (42 1/2 x 60 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Print Satin 810 gram paper
+edition: 35 plus 7 AP, TP, RTP, PP II, 2 GEL, 3 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Erik Beehn, Beaumont Buck, Richard Kaz, Annie Medina, James Reid, Carmen Schilaci
+  edition_printing: Erik Beehn, Richard Kaz, Annie Medina, James Reid, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Rives BFK white 300 gram paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=169

@@ -1,11 +1,39 @@
 catnum: "47.146"
-status: draft-pdf
+status: draft-archive
 sort: 2064
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Oteiza
 dates:
+  start: "2003"
+  signature: "2003"
   publication: "2003"
+  notes: AP1/10 through AP10/10, RTP, PPII, SP1/7 through SP7/7, and 2 GEL were signed in 2004.
+gemini:
+  work_number: RS03-3340
+  sequence_number: "1968"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 flat (sprayed onto entire surface)
+dimensions: 151.1 x 120.7 cm (59 1/2 x 47 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin white 850 gram
+edition: 48 plus 10 AP, TP, RTP, PP II, 2 GEL, 7 SP
+collaboration:
+  supervision: Xavier Fumat, James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Richard Kaz, Carmen Schilaci
+  edition_printing: Xavier Fumat, Richard Kaz, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 69
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2064

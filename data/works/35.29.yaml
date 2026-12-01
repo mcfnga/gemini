@@ -1,11 +1,41 @@
 catnum: "35.29"
-status: draft-pdf
+status: draft-archive
 sort: 1335
 artist_no: 35
 artist: Elizabeth Murray
+series: null
 title: Capree
 dates:
+  start: "2001"
+  signature: "2001"
   publication: "2001"
+  notes: null
+gemini:
+  work_number: EM01-1481
+  sequence_number: "1899"
+nga_accession: []
+specifications: 11-color lithograph and screenprint, hand cut and collaged
+colors_or_sequence: 1. pink (aluminum), 2. light blue (aluminum), 3. dark blue (aluminum), 4. red (aluminum),
+  5. yellow (screen), 6. violet (screen), 7. magenta (screen), 8. orange (screen), 9. white (screen),
+  10. blue (screen), 11. green (screen)
+dimensions: 74.9 x 74.9 cm (29 1/2 x 29 1/2 in.)
+notes_on_dimensions: size indicates mounted dimensions
+weight: null
+support: Rives BFK white
+edition: 35 plus 8 AP, TP, 2 CTP, RTP, PP II, 2 GEL, 8 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, Minyoung Park, Amy Robinson, Maureen M. Staley, Jennifer Turner
+  edition_printing: Amy Robinson, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 45
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1335

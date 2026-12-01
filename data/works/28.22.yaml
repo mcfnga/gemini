@@ -1,11 +1,40 @@
 catnum: "28.22"
-status: draft-pdf
+status: draft-archive
 sort: 696
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Blue, Yellow and Red Squares
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: EK71-5000
+  sequence_number: "264"
+nga_accession:
+- "1979.75.1"
+specifications: 3-color screenprint
+colors_or_sequence: (screen) 1. yellow, 2. orange, 3. blue
+dimensions: 86.4 x 208.3 cm (34 x 82 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 50 plus 9 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Jeffrey Wasserman assisted by Robert Dressen
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0091/00911007.jpg
+  count: 1
 source:
   pdf_index: page 24
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=696

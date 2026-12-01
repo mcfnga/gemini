@@ -1,11 +1,40 @@
 catnum: "57.1"
-status: draft-pdf
+status: draft-archive
 sort: 2258
 artist_no: 57
 artist: Cecily Brown
+series: null
 title: Study after An Election by William Hogarth
 dates:
+  start: "2004"
+  signature: "2004"
   publication: "2004"
+  notes: null
+gemini:
+  work_number: CBr04-1518
+  sequence_number: "2015"
+nga_accession:
+- "2005.97.2"
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum) 1. red, 2. black, 3. green, 4. gray
+dimensions: 42.2 x 34.3 cm (16 5/8 x 13 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK gray
+edition: 120 plus 12 AP, 2 TP, RTP, PP II, 2 GEL, 3 SP, 10 PAP
+collaboration:
+  supervision: Carmen Schilaci, James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Chen, Jonathan Cross, Xavier Fumat, Carmen Schilaci
+  edition_printing: Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit America Coming Together (ACT) to help Democratic candidates
+  from the federal, state, and local levels during the 2004 campaign.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 76
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2258

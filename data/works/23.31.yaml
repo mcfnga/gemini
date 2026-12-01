@@ -1,11 +1,39 @@
 catnum: "23.31"
-status: draft-pdf
+status: draft-archive
 sort: 488
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Gary and Jimmy
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: DH76-768
+  sequence_number: "718"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone - litho crayon)
+dimensions: 75.6 x 105.4 cm (29 3/4 x 41 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff
+edition: 2 plus TP
+collaboration:
+  supervision: James Webb
+  experimentation_development: null
+  processing_proofing: James Webb
+  edition_printing: James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proof I is on Rives BFK Roll paper. No cancellation proof has been documented yet.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0022/00221007.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=488

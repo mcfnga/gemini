@@ -1,11 +1,40 @@
 catnum: "28.233"
-status: draft-pdf
+status: draft-archive
 sort: 909
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Two Blacks and White
 dates:
+  start: "2000"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: EK00-1455
+  sequence_number: "1815"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 76.2 x 76.2 cm (30 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 46 plus 10 AP, 19 TP, RTP, PP II, 2 GEL, 8 SP, 2 C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Minyoung Park, Jennifer Turner
+  edition_printing: Minyoung Park, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proofs 1 and 2 include collage and measure 37 3/4 x 37 3/4 in. Trial proof 3 includes collage
+  and measures 38 x 30 in. Trial proof 4 measures 38 x 38 in. Trial proof 5 measures 40 1/2 x 40 in. Trial
+  proof 6 measures 39 1/2 x 39 in. Trial proofs 7-10 measure 30 x 30 in.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 31
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=909

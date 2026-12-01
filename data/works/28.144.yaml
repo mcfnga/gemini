@@ -1,11 +1,40 @@
 catnum: "28.144"
-status: draft-pdf
+status: draft-archive
 sort: 818
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Baie Rouge
 dates:
+  start: "1984"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: EK84-1097
+  sequence_number: "1160"
+nga_accession:
+- "1989.55.37"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - tusche wash)
+dimensions: 129.5 x 132.1 cm (51 x 52 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 25 plus 9 AP, RTP, PP II, 3 GEL, TP, SP, NGA, C
+collaboration:
+  supervision: Alan Holoubek, James Reid
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Serge Lozingot, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0035/00351015.jpg
+  count: 1
 source:
   pdf_index: page 28
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=818

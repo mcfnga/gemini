@@ -1,11 +1,38 @@
 catnum: "28.217"
-status: draft-pdf
+status: draft-archive
 sort: 893
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Leaves
 dates:
+  start: "1997"
+  signature: "1997"
   publication: "1997"
+  notes: null
+gemini:
+  work_number: EK97-1403
+  sequence_number: "1718"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 92.7 x 74.0 cm (36 1/2 x 29 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white 330 gram
+edition: 50 plus 18 AP, RTP, PP II, PP III, 3 GEL, SP 18, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid
+  edition_printing: Paul Gellman, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit the Friends of Art and Preservation in Embassies in 1997.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 30
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=893

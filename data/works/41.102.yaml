@@ -1,11 +1,44 @@
 catnum: "41.102"
-status: draft-pdf
+status: draft-archive
 sort: 1667
 artist_no: 41
 artist: Robert Rauschenberg
+series: Bones and Unions
 title: Ally
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RR75-715
+  sequence_number: "640"
+nga_accession:
+- "1981.5.240"
+specifications: Rag-mud, rope, dyed string, bamboo
+colors_or_sequence: null
+dimensions: 114.3 x 124.5 x 8.9 cm (45 x 49 x 3 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rag-mud
+edition: 13 plus 7 AP, RTP, PP II, 3 SP, 2 GEL, CI
+collaboration:
+  supervision: Charles Ritt
+  experimentation_development: Pal Balbu, Robert Rauschenberg, Charles Ritt, Hisashika Takahashi
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Pal Balbu, Sidney Felsen, Suzy Felsen, Manu, Robert Petersen, Christopher Rauschenberg,
+    Robert Rauschenberg, Charles Ritt, Hisashika Takahashi
+fabrication_notes: Rag-mud is a mixture of paper pulp, fenugreek powder, ground tamarind seed, chalk powder,
+  copper sulphate, and gum powder mixed to a paste with water. The rag-mud was shaped by hand from the
+  artist's drawings. A rope was looped and then imbedded to protrude for hanging. Bamboo was cut, then
+  tied to two dyed strings and strung through the openings on either side of the piece.
+remarks: Ally was completed on location at Ahmedabad, India. Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0060/00601003.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1667

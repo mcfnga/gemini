@@ -1,11 +1,50 @@
 catnum: "26.58.2"
-status: draft-pdf
+status: draft-archive
 sort: 618
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Four Panels from Untitled 1972
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: JJ73-623
+  sequence_number: "557"
+nga_accession:
+- "1981.5.38"
+specifications: 1 panel from a 4-panel lithograph with debossing
+colors_or_sequence: 1. white (aluminum - same plate used for 8th element), 2. yellow white (aluminum -
+  same plate used for 4th element), 3. yellow white (aluminum - same plate used for 5th element), 4. yellow
+  white (aluminum), 5. violet white (aluminum) , 6. red (aluminum), 7. black (aluminum), 8. white (aluminum),
+  9. transparent red (aluminum), 10. transparent (aluminum), 11. debossing (zinc)
+dimensions: 101.6 x 72.4 cm (40 x 28 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Laurence Barker handmade gray
+edition: 'Panel B/D: 45 plus 10 AP, TP, RTP, 3 PPII, 3 GEL, 14 EB, OK JJ'
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Charles Ritt, James Webb
+  edition_printing: Serge Lozingot, Charles Ritt, James Webb
+  edition_production: null
+fabrication_notes: Panel B/D is a 10-color lithograph.
+remarks: 'Panel B/D: 14 elements in black are 2 sets of 7 impressions in black of each element printed
+  on Roll Arches or Arches Moldmade buff paper. These sets were signed 1/2 and 2/2. The other proof was
+  the first proof accepted by the artist at the completion of the proofing period and was signed "OK JJ."
+  All OK JJ proofs were assigned to Jasper Johns while the right to print proofs were given to the printers.
+  The printer''s proofs were signed PPII, PP III, and PPIV. The cancellation proof was documented with
+  JJ73-708. Panels may be displayed side by side in the following 4 arrangements: (A/D, B/D, C/D, D/D);
+  (B/D, C/D, D/D, A/D); (C/D, D/D, A/D, B/D); (D/D, A/D, B/D, C/D).'
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0027/00271020.jpg
+  - d0094/00941004.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=618

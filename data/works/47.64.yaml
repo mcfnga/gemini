@@ -1,11 +1,41 @@
 catnum: "47.64"
-status: draft-pdf
+status: draft-archive
 sort: 1982
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Hreppholar V
 dates:
+  start: "1991"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RS91-3182
+  sequence_number: "1554"
+nga_accession: []
+specifications: 1-color intaglio construction
+colors_or_sequence: 1. black (copper - lift ground, flat bite, aquatint)
+dimensions: 88.9 x 111.8 cm (35 x 44 in.)
+notes_on_dimensions: null
+weight: null
+support: Meirat Velasquez and Japanese Kozo
+edition: 36 plus 10 AP, TP, RTP, PP II, 3 GEL, 2 C, 6 SP
+collaboration:
+  supervision: James Reid, Carmen Schilaci, Claudio Stickar
+  experimentation_development: null
+  processing_proofing: Mark Mahaffey, Claudio Stickar
+  edition_printing: Mark Mahaffey, Claudio Stickar, Carmen Schilaci
+  edition_production: null
+fabrication_notes: An intaglio construction combines two sheets of paper using double-sided adhesive while
+  ink is simultaneously being applied and run through the press.
+remarks: 2 cancellation proofs are on Fabriano Murillo paper
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0071/00711011.jpg
+  count: 1
 source:
   pdf_index: page 67
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1982

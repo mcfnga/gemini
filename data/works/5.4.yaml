@@ -1,11 +1,49 @@
 catnum: "5.4"
-status: draft-pdf
+status: draft-archive
 sort: 57
 artist_no: 5
 artist: Larry Bell
+series: null
 title: Mirage Construction
 dates:
+  start: "1988"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: LB88-159A
+  sequence_number: "1369"
+nga_accession:
+- "1991.74.6"
+specifications: Series of unique mixed media work on paper and canvas
+colors_or_sequence: null
+dimensions: 76.2 x 71.1 cm (30 x 28 in.)
+notes_on_dimensions: null
+weight: null
+support: Stephan Watson handmade on canvas
+edition: 22 unique works
+collaboration:
+  supervision: Stanley Grinstein
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: Larry Bell, Stephen Watson
+  edition_production: null
+fabrication_notes: Aluminum, silicon monoxide and/or quartz were wrapped around a filament inside a vacuum
+  chamber. The filament heated and melted the material into a vapor. The vapor spread out over the entire
+  chamber coating anything in it. The paper to be coated, which was clean in order for the vapor to stick
+  to the surface, was inserted into the chamber. There was no pigment in the vaporized materials. The
+  color came from the interference of the light of the vapor on the surface of the paper. Different colors
+  were achieved by the thickness of the vapor layers. The coating absorbs, transmits, and reflects light.
+  The various cast paper blanks allowed a great deal of spontaneous consideration, since each surface
+  was different and allowed the dispersal of light from the image to be varied throughout the series.
+remarks: The image shown is one from a series of 22 unique works. The works issued from the artist's studio
+  were numbered 1-26. However, due to variations in sizes, Mirage Construction pieces were divided into
+  three groups; LB88-159, LB88-159A, and LB88-159B. The group LB88-159A consists of 22 unique works.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0003/00031010.jpg
+  count: 1
 source:
   pdf_index: page 2
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=57

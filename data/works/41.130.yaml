@@ -1,11 +1,40 @@
 catnum: "41.130"
-status: draft-pdf
+status: draft-archive
 sort: 1695
 artist_no: 41
 artist: Robert Rauschenberg
+series: Rookery Mounds
 title: Rookery Mounds--Rose Bay
 dates:
+  start: "1979"
+  signature: "1979"
   publication: "1979"
+  notes: null
+gemini:
+  work_number: RR79-899
+  sequence_number: "851"
+nga_accession:
+- "1981.5.90"
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum - photo-sensitized) 1. red, 2. blue gray, 3. pink, 4. brown
+dimensions: 104.1 x 78.7 cm (41 x 31 in.)
+notes_on_dimensions: null
+weight: null
+support: Twinrocker handmade
+edition: 54 plus 11 AP, TP, RTP, PP II, SP, 3 GEL, NGA, CI, C
+collaboration:
+  supervision: Timothy Isham, Charles Ritt, Chris Sukimoto, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Martin Klein, Serge Lozingot, Charles Ritt, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Larry Krueger, James Reid, Chris Sukimoto
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was signed in 1982 by Serge Lozingot and Sidney Felsen.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0061/00611014.jpg
+  count: 1
 source:
   pdf_index: page 57
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1695

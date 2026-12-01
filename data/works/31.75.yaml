@@ -1,11 +1,40 @@
 catnum: "31.75"
-status: draft-pdf
+status: draft-archive
 sort: 1048
 artist_no: 31
 artist: Roy Lichtenstein
+series: Expressionist Woodcuts
 title: Morton A. Mort (Black State)
 dates:
+  start: "1980"
+  signature: "1981"
   publication: "1980"
+  notes: null
+gemini:
+  work_number: RL80-944A
+  sequence_number: "893"
+nga_accession:
+- "1996.56.108"
+specifications: 2-color woodcut
+colors_or_sequence: (wood block) 1. black, 2. black
+dimensions: 74.9 x 99.1 cm (29 1/2 x 39 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: "8"
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Larry Krueger, Serge Lozingot, James Reid, Anthony Zepeda
+  edition_printing: Serge Lozingot, James Reid
+  edition_production: null
+fabrication_notes: All wood blocks were 9-ply Baltic Birch.
+remarks: Cancellation was documented with RL80-944. The same elements were used for that edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431006.jpg
+  count: 1
 source:
   pdf_index: page 35
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1048

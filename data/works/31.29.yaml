@@ -1,11 +1,41 @@
 catnum: "31.29"
-status: draft-pdf
+status: draft-archive
 sort: 1002
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Modern Print
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: RL70-363
+  sequence_number: "277"
+nga_accession:
+- "1991.74.135"
+specifications: 5-color lithograph and screenprint
+colors_or_sequence: 1. yellow, 2. red (aluminum - dot), 3. red (aluminum - flat), 4. blue (aluminum),
+  5. black (screen)
+dimensions: 78.7 x 78.7 cm (31 x 31 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 200 plus 15 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Timothy Huchthausen, Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: null
+remarks: This edition was published for the Museum of Modern Art, New York.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0041/00411003.jpg
+  count: 1
 source:
   pdf_index: page 34
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1002

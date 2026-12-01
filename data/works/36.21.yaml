@@ -1,11 +1,41 @@
 catnum: "36.21"
-status: draft-pdf
+status: draft-archive
 sort: 1402
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: Life Mask
 dates:
+  start: "1980"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: BN80-987
+  sequence_number: "941"
+nga_accession:
+- "1988.74.98"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone - tusche, litho crayon)
+dimensions: 71.1 x 96.5 cm (28 x 38 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 50 plus 13 AP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Christine Fox, James Reid, Charles Ritt, Chris Sukimoto
+  edition_printing: Christine Fox, Richard Garst, Charles Ritt
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0048/00481012.jpg
+  count: 1
 source:
   pdf_index: page 47
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1402

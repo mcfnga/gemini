@@ -1,11 +1,43 @@
 catnum: "7.9"
-status: draft-pdf
+status: draft-archive
 sort: 82
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Molecule Men
 dates:
+  start: "1982"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: JB82-5145
+  sequence_number: "1026"
+nga_accession:
+- "1988.74.12"
+specifications: 1-color screenprint
+colors_or_sequence: 1. black (screen)
+dimensions: 245.1 x 202.6 cm (96 1/2 x 79 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Inveresk Exeter cover
+edition: 12 plus 4 AP, RTP, 3 GEL, SP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Ronald McPherson
+  edition_printing: Ernie Garcia, Ronald McPherson, Robert Sexton
+  edition_production: null
+fabrication_notes: null
+remarks: No cancellation proof exists. The screen was washed out at completion of printing of this edition
+  and JB82-5145A. In addition to the signature and edition number, each print is numbered consecutively
+  with a 7-digit "Borofsky number," conceived by the artist and utilized in many of his Gemini works.
+  "Borofsky numbers" 2783415 through 2783435 are associated with this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0003/00031019.jpg
+  count: 1
 source:
   pdf_index: page 3
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=82

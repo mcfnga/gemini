@@ -1,11 +1,38 @@
 catnum: "4.9"
-status: draft-pdf
+status: draft-archive
 sort: 48
 artist_no: 4
 artist: John Baldessari
+series: null
 title: Person with Guitar (Yellow)
 dates:
+  start: "2004"
+  signature: "2005"
   publication: "2005"
+  notes: null
+gemini:
+  work_number: JBA04-5294
+  sequence_number: "2027"
+nga_accession: []
+specifications: 6-color screenprint
+colors_or_sequence: (screen) 1. yellow, 2. light gray, 3. black, 4. peach, 5. brown, 6. black
+dimensions: 61.0 x 118.1 cm (24 x 46 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white, cut and mounted to Sintra
+edition: 45 plus 10 AP, 2 TP, RTP, PP II, 2 GEL, 10 SP, C
+collaboration:
+  supervision: Richard Kaz, James Reid
+  experimentation_development: null
+  processing_proofing: Michael Erickson, Richard Kaz
+  edition_printing: Michael Erickson, Richard Kaz
+  edition_production: null
+fabrication_notes: Sintra is a lightweight rigid board of moderately expanded closed-cell PVC.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 2
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=48

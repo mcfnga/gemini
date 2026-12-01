@@ -1,11 +1,41 @@
 catnum: "13.17"
-status: draft-pdf
+status: draft-archive
 sort: 229
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Six Prong -- Perspective Line
 dates:
+  start: "1974"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RD74-5074
+  sequence_number: "540"
+nga_accession:
+- "1985.47.33"
+specifications: 6-color screenprint
+colors_or_sequence: (screen) 1. green black (photo screen), 2. blue (hand-cut stencil), 3. blue gray (hand-cut
+  stencil), 4. light gray (photoscreen), 5. yellow (hand-cut stencil), 6. light green black (photoscreen)
+dimensions: 40.6 x 106.7 cm (16 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 29 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Robert Knisel
+  edition_printing: Robert Knisel
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0084/00841014.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=229

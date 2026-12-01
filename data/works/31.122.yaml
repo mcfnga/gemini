@@ -1,11 +1,43 @@
 catnum: "31.122"
-status: draft-pdf
+status: draft-archive
 sort: 1095
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Landscape with Boats
 dates:
+  start: "1995"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: RL95-5224
+  sequence_number: "1672"
+nga_accession:
+- "2000.177.90"
+specifications: 12-color lithograph and screenprint
+colors_or_sequence: 1. light green (aluminum - transparent), 2. middle green/light blue (aluminum), 3.
+  dark green (aluminum), 4. orange/ultramarine blue (aluminum), 5. black (aluminum), 6. gray (aluminum),
+  7. dark red (screen), 8. blue (screen), 9. orange (screen), 10. black (screen)
+dimensions: 89.9 x 165.1 cm (35 3/8 x 65 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor
+edition: 60 plus 12 AP, RTP, PPII, 2 GEL, C, 8 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Eric Donato, Paul Gellman, James Hirahara, Wendy Nield, James Reid,
+    Claudio Stickar
+  edition_printing: Eric Donato, James Reid, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0079/00791007.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1095

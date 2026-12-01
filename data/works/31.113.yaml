@@ -1,11 +1,41 @@
 catnum: "31.113"
-status: draft-pdf
+status: draft-archive
 sort: 1086
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Still Life with Red Jar
 dates:
+  start: "1994"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: RL94-5206
+  sequence_number: "1621"
+nga_accession:
+- "2003.146.16"
+specifications: 5-color screenprint
+colors_or_sequence: (screen) 1. ultramarine blue, 2. light yellow, 3. medium red, 4. light orange, 5.
+  medium red, 6. black
+dimensions: 54.0 x 48.9 cm (21 1/4 x 19 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor
+edition: 250 plus 50 AP, RTP, PP I, PP III, 3 GEL, 30 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Reid
+  edition_printing: Aiko Baden, Stanley Baden, Elisabeth Miller, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: The special proofs are on Lanaquarelle watercolor paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0089/00891008.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1086

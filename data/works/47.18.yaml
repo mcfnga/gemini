@@ -1,11 +1,41 @@
 catnum: "47.18"
-status: draft-pdf
+status: draft-archive
 sort: 1936
 artist_no: 47
 artist: Richard Serra
+series: null
 title: To Bobby Sands
 dates:
+  start: "1981"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: RS81-1005
+  sequence_number: "968"
+nga_accession:
+- "1986.90.32"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - Korn's rubbing ink)
+dimensions: 152.4 x 101.6 cm (60 x 40 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 14 plus 5 AP, TP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Richard Garst, James Reid, Chris Sukimoto
+  edition_printing: Alan Holoubek, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0069/00691006.jpg
+  count: 1
 source:
   pdf_index: page 65
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1936

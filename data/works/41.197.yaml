@@ -1,11 +1,41 @@
 catnum: "41.197"
-status: draft-pdf
+status: draft-archive
 sort: 1762
 artist_no: 41
 artist: Robert Rauschenberg
+series: Illegal Tender L.A.
 title: Blues
 dates:
+  start: "1991"
+  signature: "1992"
   publication: "1992"
+  notes: null
+gemini:
+  work_number: RR91-1280
+  sequence_number: "1529"
+nga_accession:
+- "2000.177.99"
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum) 1. stone special blue, 2. hot red, 3. light blue, 4. valentine red
+dimensions: 104.1 x 78.7 cm (41 x 31 in.)
+notes_on_dimensions: null
+weight: null
+support: HMP Koller handmade off-white
+edition: 57 plus 10 AP, RTP, PP II, 3 GEL, C, 2 RRF, 8 SP
+collaboration:
+  supervision: Darryl Pottorf, James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Kenneth Farley, Mark Mahaffey, Kyle Millitzer, James Reid, Carmen
+    Schilaci, Mark Schultz, Claudio Stickar
+  edition_printing: Claudio Stickar assisted by Mark Mahaffey
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof on Arches 88 white paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0065/00651004.jpg
+  count: 1
 source:
   pdf_index: page 59
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1762

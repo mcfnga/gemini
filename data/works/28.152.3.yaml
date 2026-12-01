@@ -1,11 +1,42 @@
 catnum: "28.152.3"
-status: draft-pdf
+status: draft-archive
 sort: 828
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: St. Martin's Triptych
 dates:
+  start: "1984"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: EK84-1099
+  sequence_number: "1163"
+nga_accession: []
+specifications: 1 panel from a 3-panel, 1-color lithograph
+colors_or_sequence: 1. black (aluminum - tusche wash)
+dimensions: 142.2 x 132.1 cm (56 x 52 in.)
+notes_on_dimensions: Dimensions above are for the right panel.
+weight: null
+support: Arches 88
+edition: 6 plus WP, 2 SP
+collaboration:
+  supervision: Alan Holoubek, James Reid
+  experimentation_development: null
+  processing_proofing: Alan Holoubek, James Reid, Chris Sukimoto
+  edition_printing: Alan Holoubek, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: The artist recommends framing the three sheets individually in 1/2 in.-wide frame molding. The
+  prints should be floated with 5/8 in. between the inside of the frame and the edge of the print. Frames
+  should be spaced 3 5/8 in. apart.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0035/00351020.jpg
+  - d0094/00941006.jpg
+  count: 1
 source:
   pdf_index: page 28
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=828

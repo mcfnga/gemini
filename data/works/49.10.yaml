@@ -1,11 +1,45 @@
 catnum: "49.10"
-status: draft-pdf
+status: draft-archive
 sort: 2129
 artist_no: 49
 artist: Keith Sonnier
+series: null
 title: Air to Air
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: KS75-5131
+  sequence_number: "617"
+nga_accession:
+- "1990.27.54"
+specifications: Clear plastic stereo LP record dye-stamped by hand, hand-screened cover
+colors_or_sequence: 1. record production, 2. label (hand-stamped with steel dies), 3. voiceprint insert
+  (voiceprint made of artist's voice), 4. album cover (hand-stamped, hand-screened)
+dimensions: 31.8 x 31.8 cm (12 1/2 x 12 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 50 plus 11 AP, RTP, PP II, 3 GEL, 2 SP, Master
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Jeffrey Wasserman
+  edition_printing: Cover stamping by Jeffrey Wasserman. Cover printing by Robert Knisel. Voiceprint by
+    George Papcun, UCLA Phoenetics Lab, reproduced with offset lithography by Blair Litho. Record pressed
+    by Keysor-Century Records.
+  edition_production: null
+fabrication_notes: null
+remarks: The double-record cover also includes a black plastic stereo LP playing version. The master is
+  in the custody of Keysor-Century Records.
+copyright_line: © 2011 Keith Sonnier / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0072/00721019.jpg
+  count: 1
 source:
   pdf_index: page 71
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2129

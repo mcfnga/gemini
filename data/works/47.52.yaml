@@ -1,11 +1,42 @@
 catnum: "47.52"
-status: draft-pdf
+status: draft-archive
 sort: 1970
 artist_no: 47
 artist: Richard Serra
+series: Videy Afangar Series
 title: 'Videy Afangar #3'
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RS90-3159
+  sequence_number: "1512"
+nga_accession: []
+specifications: 1-color intaglio
+colors_or_sequence: 1. black (copper - lift ground, flat bite, aquatint)
+dimensions: 26.7 x 30.5 cm (10 1/2 x 12 in.)
+notes_on_dimensions: null
+weight: null
+support: Hahnemühle German etching
+edition: 75 plus 20 AP, RTP, PP II, 3 GEL, C, 11 SP
+collaboration:
+  supervision: James Reid, Claudio Stickar
+  experimentation_development: null
+  processing_proofing: James Baughman, Michael Cascadden, Kenneth Farley, Scott Griffith, Mark Mahaffey,
+    Karoline McKay, Carlos Moreno, James Reid, Carmen Schilaci, Cecil Schmidt, Mark Schultz, Claudio Stickar
+  edition_printing: Mark Mahaffey assisted by Mark Schultz
+  edition_production: null
+fabrication_notes: A protective coating of WB4103, a semi-gloss, clear waterbase ink, was sprayed onto
+  the surface of the print. The heavily embossed surface was achieved using a deeply etched copper plate.
+remarks: null
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0070/00701019.jpg
+  count: 1
 source:
   pdf_index: page 66
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1970

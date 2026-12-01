@@ -1,11 +1,49 @@
 catnum: "23.87"
-status: draft-pdf
+status: draft-archive
 sort: 544
 artist_no: 23
 artist: David Hockney
+series: Some New Prints
 title: Blue Hang Cliff
 dates:
+  start: "1993"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: DH93-1350
+  sequence_number: "1604"
+nga_accession: []
+specifications: 23-color lithograph and screenprint
+colors_or_sequence: 1. red/brown (aluminum - photo plate), 2. green/blue green (aluminum - photo plate),
+  3. magenta/brown (aluminum - photo plate), 4. blue/green (aluminum - photo plate), 5. ultramarine blue
+  (aluminum - photo plate), 6. purple/black (aluminum - photo plate), 7. purple/blue (aluminum - photo
+  plate), 8. blue (aluminum - photo plate), 9. ultramarine blue (screen - photo screen), 10. Wiederholz
+  blue (screen - photo screen), 11. TW black (screen - photo screen), 12. transparent black (screen -
+  photo screen), 13. orange (screen - photo screen), 14. TW black (screen - photo screen), 15. gray (screen
+  - photo screen), 16. green (screen - photo screen), 17. TW black (screen - photo screen), 18. sky blue
+  (screen - photo screen), 19. yellow primrose (screen - photo screen), 20. yellow (screen - photo screen),
+  21. Wiederholz black (screen - photo screen), 22. black/gray mix (screen - photo screen) 23. green (screen
+  - photo screen), 24. rust (screen - photo screen). 25. Wiederholz black (screen - photo screen)
+dimensions: 58.4 x 76.2 cm (23 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 68 plus 14 AP, TP, CTP, RTP, PPII, 3 GEL, 8 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Carmen Schilaci
+  edition_printing: Jennifer Azzarone, Stanley Baden, James Hirahara, James Reid, Claudio Stickar, Stephanie
+    Wagner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0024/00241020.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=544

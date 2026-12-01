@@ -1,11 +1,53 @@
 catnum: "41.43"
-status: draft-pdf
+status: draft-archive
 sort: 1608
 artist_no: 41
 artist: Robert Rauschenberg
+series: Stoned Moon Series
 title: Sky Garden
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: RR69-301
+  sequence_number: "175"
+nga_accession:
+- "1981.5.74"
+specifications: 6-color lithograph and screenprint
+colors_or_sequence: 1. transparent yellow (aluminum), 2. transparent magenta (aluminum), 3. transparent
+  blue (aluminum), 4. opaque red (stone), 5. deep vermilion (aluminum), 6. white (screen)
+dimensions: 226.1 x 106.7 cm (89 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 35 plus 6 AP, 2 TP, RTP, PP II, 3 GEL, 15 CTP, SP, RRF, 6 WP, NC, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Charles Ritt, Kenneth Tyler, assisted by Ronald Adams, Stuart Henderson, Timothy Isham,
+    Ronald McPherson, Robert Petersen, Andrew Vlady,
+  edition_production: null
+fabrication_notes: null
+remarks: 'With this unique color lithograph the artist and Gemini decided that the following prints be
+  pulled, signed, and numbered. These prints are not identical to the printed edition: trial proof I -
+  4th color printing is day glo red; trial proof II - 6th color printing is a very transparent white rather
+  than an opaque white; trial proof 1A - this proof does not have the 3rd printing (transparent blue);
+  color trial proof 2B - five proofs signed "Color Trial Proof 2B (before crayon addition) 1/5 [through
+  5/5]"; color trial proof 3C - six proofs pulled with all six printing elements printed in black. These
+  are signed "Color Trial Proof 3C (Six black printings) 1/6 [through 6/6]." In addition, 1/6 is titled
+  "National Council Impression" and was given to the National Council on the Visual Arts; color trial
+  proof 4D - three proofs pulled before crayon additions with all three printings in black. These are
+  signed "Color Trial Proof 4D (Before crayon addition - 6 black printings) [1/3 through 3/3]"; two 6-color
+  proofs were drawn upon by the artist and exist as lithographs with drawn additions. One 6-color proof
+  was titled "Special NASA Impression" and given to NASA, Washington, D.C.'
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0057/00571006.jpg
+  count: 1
 source:
   pdf_index: page 54
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1608

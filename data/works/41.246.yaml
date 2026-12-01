@@ -1,11 +1,40 @@
 catnum: "41.246"
-status: draft-pdf
+status: draft-archive
 sort: 1811
 artist_no: 41
 artist: Robert Rauschenberg
+series: Marrakitch
 title: Local Focus
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: RR99-5264
+  sequence_number: "1838"
+nga_accession: []
+specifications: 15-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. black, 5. magenta touch, 6. cyan touch,
+  7. green touch, 8. yellow touch, 9. green touch, 10. pink touch, 11. cool blue touch, 12. orange touch,
+  13. yellow touch, 14. black touch, 15. warm black touch
+dimensions: 52.1 x 52.1 cm (20 1/2 x 20 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: John Koller HMP gray
+edition: 50 plus 10 AP, TP, RTP, PP II, 2 GEL, 10 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, Maureen M. Staley
+  edition_printing: Richard Kaz, Maureen M. Staley
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Rives BFK paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1811

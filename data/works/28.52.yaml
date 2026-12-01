@@ -1,11 +1,41 @@
 catnum: "28.52"
-status: draft-pdf
+status: draft-archive
 sort: 726
 artist_no: 28
 artist: Ellsworth Kelly
+series: Third Curve Series
 title: Canigou
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: EK73-663
+  sequence_number: "683"
+nga_accession:
+- "1985.47.96"
+specifications: 1-color lithograph with debossing
+colors_or_sequence: 1. black (aluminum - from hand-cut negative), 2. debossing (hand-cut plastic die -
+  hand-burnished)
+dimensions: 86.4 x 104.1 cm (34 x 41 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 16 plus 9 AP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Charles Ritt assisted by Robert Bigelow, Barbara Thomason
+  experimentation_development: null
+  processing_proofing: Charles Ritt, Barbara Thomason
+  edition_printing: Charles Ritt assisted by Robert Bigelow, Barbara Thomason
+  edition_production: null
+fabrication_notes: null
+remarks: Cancellation was documented with EK73-653. The same element was used for that edition.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0031/00311018.jpg
+  count: 1
 source:
   pdf_index: page 25
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=726

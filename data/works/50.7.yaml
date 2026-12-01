@@ -1,11 +1,43 @@
 catnum: "50.7"
-status: draft-pdf
+status: draft-archive
 sort: 2144
 artist_no: 50
 artist: Saul Steinberg
+series: null
 title: Gogol I
 dates:
+  start: "1984"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: ST83-3108
+  sequence_number: "1184"
+nga_accession:
+- "1989.55.77"
+specifications: 7-color etching, aquatint, drypoint, and engraving
+colors_or_sequence: 1. blue (copper - aquatint), 2. green (copper - aquatint), 3. umber (copper - aquatint),
+  4. red (copper - aquatint), 5. gray (copper - aquatint), 6. black (copper - aquatint), 7. purple (magnesium
+  - photoengraving)
+dimensions: 69.5 x 50.5 cm (27 3/8 x 19 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 51 plus 10 AP, RTP, PP II, 3 GEL, NGA, 2 C
+collaboration:
+  supervision: Kenneth Farley, Doris Simmelink
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Doris Simmelink
+  edition_printing: Kenneth Farley
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 The Saul Steinberg Foundation / Artists Rights Society (ARS), New York; © Gemini
+  G.E.L. and the Artist
+images:
+  archive:
+  - d0073/00731011.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2144

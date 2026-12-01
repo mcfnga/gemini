@@ -1,11 +1,41 @@
 catnum: "47.1"
-status: draft-pdf
+status: draft-archive
 sort: 1919
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Circuit
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: RS72-461
+  sequence_number: "397"
+nga_accession:
+- "1981.5.93"
+specifications: 3-color lithograph
+colors_or_sequence: 1. black (stone), 2. transparent gray (aluminum), 3. black (aluminum)
+dimensions: 74.9 x 107.3 cm (29 1/2 x 42 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 50 plus 10 AP, 3 TP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Serge Lozingot assisted by Ronald Olds, Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0068/00681009.jpg
+  count: 1
 source:
   pdf_index: page 64
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1919

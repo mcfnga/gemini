@@ -1,11 +1,38 @@
 catnum: "28.269"
-status: draft-pdf
+status: draft-archive
 sort: 945
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Red Curve
 dates:
+  start: "2005"
+  signature: "2006"
   publication: "2006"
+  notes: null
+gemini:
+  work_number: EK05-1533
+  sequence_number: "2060"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. red (aluminum)
+dimensions: 30.5 x 17.1 cm (12 x 6 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 100 plus 20 AP, TP, RTP, PP II, 2 GEL, 18 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jonathan Cross, James Reid
+  edition_printing: Jonathan Cross, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 32
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=945

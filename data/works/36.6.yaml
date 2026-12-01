@@ -1,11 +1,41 @@
 catnum: "36.6"
-status: draft-pdf
+status: draft-archive
 sort: 1387
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: Suck Cuts
 dates:
+  start: "1972"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: BN72-493
+  sequence_number: "435"
+nga_accession:
+- "1985.47.138"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 98.4 x 79.5 cm (38 3/4 x 31 5/16 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 34 plus 9 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: George Page assisted by Ronald Olds
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0047/00471018.jpg
+  count: 1
 source:
   pdf_index: page 47
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1387

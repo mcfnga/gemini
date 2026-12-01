@@ -1,11 +1,40 @@
 catnum: "31.16"
-status: draft-pdf
+status: draft-archive
 sort: 989
 artist_no: 31
 artist: Roy Lichtenstein
+series: Haystack Series
 title: 'Haystack #6 State II'
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: RL69-236B
+  sequence_number: "157"
+nga_accession:
+- "1991.74.137"
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum) 1. yellow (flat), 2. black (dots)
+dimensions: 52.4 x 78.1 cm (20 5/8 x 30 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 13 plus RTP
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Stuart Henderson assisted by Daniel Gualdoni
+  edition_production: null
+fabrication_notes: null
+remarks: The elements were also used for edition printing RL69-236.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0040/00401009.jpg
+  count: 1
 source:
   pdf_index: page 33
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=989

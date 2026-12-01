@@ -1,11 +1,41 @@
 catnum: "41.193"
-status: draft-pdf
+status: draft-archive
 sort: 1758
 artist_no: 41
 artist: Robert Rauschenberg
+series: null
 title: Earth Day 1990
 dates:
+  start: "1990"
+  signature: "1990"
   publication: "1990"
+  notes: null
+gemini:
+  work_number: RR90-5189
+  sequence_number: "1447"
+nga_accession: []
+specifications: 7-color pochoir and screenprint
+colors_or_sequence: 1. white (screen), 2. green (pochoir), 3. raw sienna (pochoir), 4. dark green (pochoir),
+  5. dark gray (screen - halftone), 6. brown (screen - halftone), 7. red (screen - halftone)
+dimensions: 162.6 x 108.0 cm (64 x 42 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 75 plus 26 AP, RTP, 3 GEL, 5 SP, CI, RRF, C
+collaboration:
+  supervision: Ronald McPherson, Sidney Felsen
+  experimentation_development: null
+  processing_proofing: Ronald McPherson
+  edition_printing: Cindee Bessman, James Bowling, Kenneth Herrand, Edan McPherson, Ronald McPherson,
+    Quin Roberts
+  edition_production: null
+fabrication_notes: The pochoir involved rubbing ink and water through a screen stencil by hand.
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0064/00641020.jpg
+  count: 1
 source:
   pdf_index: page 59
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1758

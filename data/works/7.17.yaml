@@ -1,11 +1,45 @@
 catnum: "7.17"
-status: draft-pdf
+status: draft-archive
 sort: 90
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: El Salvador Stamp
 dates:
+  start: "1983"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: JB83-2110
+  sequence_number: "1109"
+nga_accession: []
+specifications: Painted and screenprinted aluminum edition sculpture
+colors_or_sequence: (screen) 1. blue (border), 2. transparent black (center), 3. black (number)
+dimensions: 152.4 x 218.4 x 0.5 cm (60 x 86 x 3/16 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 9 plus 4 AC, SC, 2 GEL, NGA
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: Ronald McPherson
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Ronald McPherson
+fabrication_notes: 'A wooden template was used to cut a 3/16 in. aluminum plate. It was then etched and
+  prepared for priming and painting. After that it was then screenprinted in the following sequence: blue
+  border, transparent black center, and black "Borofsky number". A urethane protective coating was applied
+  and aluminum hanging brackets were attached with structural adhesive.'
+remarks: A signature tag was attached and numbered consecutively with a 7-digit "Borofsky number," conceived
+  by the artist and utilized in many of his Gemini works. "Borofsky numbers" 2814387 through 2815403 are
+  associated with this edition. No cancellation proof exists; the screen was washed out at completion
+  of edition printing.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0004/00041006.jpg
+  count: 1
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=90

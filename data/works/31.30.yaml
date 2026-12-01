@@ -1,11 +1,40 @@
 catnum: "31.30"
-status: draft-pdf
+status: draft-archive
 sort: 1003
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Chem IA
 dates:
+  start: "1970"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: RL70-368
+  sequence_number: "248"
+nga_accession:
+- "1991.74.139"
+specifications: 2-color screenprint
+colors_or_sequence: (screen) 1. yellow, 2. black
+dimensions: 76.2 x 51.8 cm (30 x 20 3/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 100 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Jeffrey Wasserman assisted by Robert Dressen
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0041/00411004.jpg
+  count: 1
 source:
   pdf_index: page 34
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1003

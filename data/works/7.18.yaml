@@ -1,11 +1,48 @@
 catnum: "7.18"
-status: draft-pdf
+status: draft-archive
 sort: 91
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Flying Man with Briefcase No. 28169**
 dates:
+  start: "1983"
+  signature: null
   publication: "1986"
+  notes: Works in this edition were signed as fabricated.
+gemini:
+  work_number: JB83-2111
+  sequence_number: "1110"
+nga_accession:
+- "1986.90.2"
+specifications: Painted Gatorfoam sculpture
+colors_or_sequence: 1. black (paint)
+dimensions: 240.0 x 62.2 x 2.5 cm (94 1/2 x 24 1/2 x 1 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 9 plus 4 AP, SC, 2 GEL, NGA
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: Ronald McPherson
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Ronald McPherson
+fabrication_notes: Each piece was routed from Gatorfoam following a master template. The foam edges were
+  etched back with epoxy primer and then filled and hand-shaped with automobile body filler. "T" nuts
+  for eye screws were adhered with structural adhesive to the back for hanging the work from the ceiling.
+  The entire piece was primed and painted. After signing and numbering, the Gemini identification number,
+  Gemini chop, and copyright insignia were screenprinted on the back of each piece. The piece was then
+  coated with clear acrylic.
+remarks: The artist signed each piece, inscribed it with an edition number, and then numbered the works
+  consecutively with a 7-digit "Borofsky number," conceived by the artist and utilized in many of his
+  Gemini works. Borofsky numbers 2816932 through 2816948 are associated with this edition. *Numbers in
+  the title change with each work in the edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0004/00041007.jpg
+  count: 1
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=91

@@ -1,11 +1,42 @@
 catnum: "38.67"
-status: draft-pdf
+status: draft-archive
 sort: 1529
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Perfume Atomizer on a Chair Leg
 dates:
+  start: "1992"
+  signature: "1995"
   publication: "1995"
+  notes: null
+gemini:
+  work_number: CO92-1339
+  sequence_number: "1721"
+nga_accession: []
+specifications: 8-color lithograph with embossing
+colors_or_sequence: 1. brown (aluminum), 2. brown gray (aluminum), 3. gray (aluminum), 4. dark pink (aluminum),
+  5. light pink (aluminum), 6. light brown (aluminum), 7. dark brown (aluminum), 8. black (aluminum),
+  9. embossing die
+dimensions: 97.8 x 68.6 cm (38 1/2 x 27 in.)
+notes_on_dimensions: null
+weight: null
+support: Hahnemühle German etching
+edition: 37 plus 8 AP, CTP, RTP, PPII, 2 GEL, C, 6 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Kadie Davidson, Eric Donato, James Hirahara, Carmen Schilaci, Claudio
+    Stickar, Stephanie Wagner
+  edition_printing: Kadie Davidson, Paul Gellman, Richard Kaz, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0080/00801004.jpg
+  count: 1
 source:
   pdf_index: page 51
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1529

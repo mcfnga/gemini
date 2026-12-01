@@ -1,11 +1,46 @@
 catnum: "29.13"
-status: draft-pdf
+status: draft-archive
 sort: 969
 artist_no: 29
 artist: Edward Kienholz and Nancy Reddin Kienholz
+series: null
 title: Double Cross
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: EdK87-2147
+  sequence_number: "1345"
+nga_accession: []
+specifications: Series of unique televisions consisting of a 5-gallon plastic water container, Mylar with
+  typewritten text, a bullet, a cookie cutter, antennae, knobs, a light bulb, a plastic screenprint frame,
+  oil paints, and resin
+colors_or_sequence: null
+dimensions: 40.6 x 35.6 x 33.0 cm (16 x 14 x 13 in.)
+notes_on_dimensions: Works are mounted on bases measuring 34 x 16 x 12 3/4 in. or 6 x 14 1/2 x 11 1/2
+  in.
+weight: null
+support: null
+edition: 35 unique works
+collaboration:
+  supervision: Jeffrey Sanders
+  experimentation_development: Jeffrey Sanders
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Jeffrey Sanders
+fabrication_notes: On each sheet of typewritten text are excerpts from various American television newscasts
+  plus transcripts from hearings. The words run together in a continuous format but remain readable. Each
+  television was hand-painted by the artists with oil paints and colored resins. The sculptures are illuminated
+  from within by a concealed 60-watt light bulb. Alternate pedestals are available for the televisions.
+remarks: A printed Plexiglas signature tag was numbered and attached to each sculpture.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0039/00391011.jpg
+  - d0039/00391012.jpg
+  count: 2
 source:
   pdf_index: page 33
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=969

@@ -1,11 +1,43 @@
 catnum: "26.80"
-status: draft-pdf
+status: draft-archive
 sort: 645
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Ale Cans
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: JJ75-707
+  sequence_number: "614"
+nga_accession:
+- "1991.74.90"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 41.9 x 53.3 cm (16 1/2 x 21 in.)
+notes_on_dimensions: null
+weight: null
+support: Richard de Bas Narcisse white
+edition: 22 plus 7 AP, 10 TP, RTP, PPII, 3 GEL, 2 C
+collaboration:
+  supervision: Charles Ritt, James Webb
+  experimentation_development: null
+  processing_proofing: Serge Lozingot
+  edition_printing: Serge Lozingot assisted by Barbara Thomason
+  edition_production: null
+fabrication_notes: null
+remarks: '6 trial proofs are on Rives Roll paper, 3 trial proofs are on Richard de Bas Velin Blanc Narcisse
+  paper, and 1 trial proof is on Twinrocker gray handmade paper. The cancellation proofs are on Arches
+  Roll paper. Trial proofs are signed as follows: TP A, TP B, TPC, TP D 1/2, TP D 2/2, TP E, TP F, TP
+  G, TP H, and TP I.'
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0028/00281015.jpg
+  count: 1
 source:
   pdf_index: page 22
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=645

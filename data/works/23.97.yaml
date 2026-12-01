@@ -1,11 +1,73 @@
 catnum: "23.97"
-status: draft-pdf
+status: draft-archive
 sort: 554
 artist_no: 23
 artist: David Hockney
+series: Some New Prints
 title: Four Part Splinge
 dates:
+  start: "1993"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: DH93-1366
+  sequence_number: "1606"
+nga_accession:
+- "2000.177.103"
+specifications: 4-panel, 44-color lithograph and screenprint
+colors_or_sequence: 'First panel (upper left): 1. dark ochre brown (aluminum), 2. ultramarine blue/victory
+  blue (screen), 3. green, texture (screen), 4. green transparent, flat (screen), 5. light gray (screen),
+  6. medium gray (screen), 7. black (screen), 8. Wiederhold black (screen), 9. black, computer pattern
+  (screen), 10. ochre green (texture), 11. transparent yellow, flat (screen), 12. red, comb texture (screen),
+  13. blue, computer pattern (screen), 14. transparent blue, flat (screen), 15. brown, strokes (screen),
+  16. green shade blue, flat (screen), 17. dark blue, texture (screen); second panel (upper right): 18.
+  purple, texture (aluminum), 19. bright red (aluminum) 20. green, texture (screen), 21. green transparent,
+  flat (screen), 22. light blue, horn shape (screen), 23. blue green transparent, flat (screen), 24. purple,
+  flat (screen), 25. burgundy red, texture (screen), 26. burgundy red, flat (screen), 27. blue green,
+  texture (screen), 28. red transparent flat (screen), 29. yellow, flat (screen) 30. reddish brown, comb
+  texture (screen), 31. bright blue (screen), 32. super transparent orange (screen), 33. purple, computer
+  pattern (screen), 34. ochre, brush pattern (screen), 35. red shade blue, brush strokes (screen), 36.
+  light ochre (screen), 37. light gray (screen), 38. medium gray (screen), 39. black (screen), 40. Wiederhold
+  black, 41. black, computer pattern (screen), 42. dark green transparent, flat (screen), 43. dark green,
+  texture (screen); third panel (lower left): 44. red, brushstroke (aluminum), 45. ultramarine blue (aluminum),
+  46. ochre green, texture (aluminum), 47. dark purple, texture (screen), 48. olive green, texture (screen),
+  49. dark purple, flat (screen), 50. yellow, flat (screen), 51. red, comb texture (screen), 52. blue,
+  computer pattern (screen), 53. blue transparent, flat (screen), 54. deep red, strokes (screen), 55.
+  green, flat (screen), 56. orange yellow (flat), 57. dark red, flat (screen), 58. black (screen), 59.
+  ultramarine blue (screen), 60. black, shadows (screen), 61. black (screen); fourth panel (lower right):
+  62. red, brushstroke (aluminum), 63. purple, texture (aluminum), 64. purple, flat (screen), 65. yellow,
+  flat (screen), 66. green, texture (screen) , 67. dark green transparent, flat (screen), 68. bright blue
+  (screen), 69. super transparent orange (screen), 70. deep red, strokes (screen), 71. light green, computer
+  pattern (screen), 72. warm gray, flat (screen), 73. dark red, flat (screen), 74. black (screen), 75.
+  black (shadows), 76. black, comb texture (screen), 77. black, brush texture (screen)'
+dimensions: 124.5 x 167.6 cm (49 x 66 in.)
+notes_on_dimensions: 'The listed dimensions represent the size of the 4 panels assembled. The individual
+  panels measure as follows: upper left: 24 1/2 x 33 in., upper right: 24 3/8 x 32 15/16 in., lower left:
+  24 1/2 x 32 13/16 in., lower right: 24 3/8 x 33 in.'
+weight: null
+support: Arches 88
+edition: 48 plus 14 AP, 2 CTP, RTP, PPII, 3 GEL, 9 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, James Reid, Carmen Schilaci, Mark Schultz, Claudio
+    Stickar
+  edition_printing: Jennifer Azzarone, Stanley Baden, James Hirahara, James Reid, Claudio Stickar, Stephanie
+    Wagner
+  edition_production: null
+fabrication_notes: This 4-panel, 44-color lithograph and screenprint was made in 77 runs. The first panel
+  was made in 18 colors and 17 runs; the second panel was made in 25 colors and 26 runs; the third panel
+  was made in 15 colors and 18 runs; and the fourth panel was made in 13 colors and 16 runs.
+remarks: The first panel has "First part" written in upper left hand area of the image. The second panel
+  has "Second part" written in upper right hand area of the image. The third panel has "Third part" written
+  in upper right hand area of the image. The fourth panel has "Four part splinge" written by the artist
+  in lower right hand area along with the artist's signature and the print number.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0025/00251009.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=554

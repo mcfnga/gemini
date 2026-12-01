@@ -1,11 +1,41 @@
 catnum: "50.1"
-status: draft-pdf
+status: draft-archive
 sort: 2138
 artist_no: 50
 artist: Saul Steinberg
+series: null
 title: Two Women
 dates:
+  start: "1981"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: ST81-3187
+  sequence_number: "1611"
+nga_accession:
+- "2006.120.10"
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper - drypoint)
+dimensions: 53.3 x 50.8 cm (21 x 20 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 56 plus 10 AP, RTP, PP II, 2 GEL, SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Mark Mahaffey
+  edition_printing: Mark Mahaffey
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 The Saul Steinberg Foundation / Artists Rights Society (ARS), New York; © Gemini
+  G.E.L. and the Artist
+images:
+  archive:
+  - d0073/00731007.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2138

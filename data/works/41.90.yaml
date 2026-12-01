@@ -1,11 +1,47 @@
 catnum: "41.90"
-status: draft-pdf
+status: draft-archive
 sort: 1655
 artist_no: 41
 artist: Robert Rauschenberg
+series: Hoarfrost Editions
 title: Mule
 dates:
+  start: "1974"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RR74-687
+  sequence_number: "571"
+nga_accession:
+- "1991.74.267"
+specifications: Offset lithograph transferred to collage of paper bag and fabric
+colors_or_sequence: null
+dimensions: 165.1 x 91.4 cm (65 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper bag, cheesecloth, muslin, silk, and satin
+edition: 33 plus 10 AP, 9 TP, CTP, RTP, PP II, 3 GEL, 3 SP, Master Proof, CI
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Daniel Freeman, Timothy Isham
+  edition_printing: Daniel Freeman assisted by Robert Bigelow, Edward Hamilton, James Webb, Anthony Zepeda
+  edition_production: null
+fabrication_notes: 'The master proof was assembled by the artist and became the guide for the printers''
+  right to print proof. The process sequence is as follows: 1. an image of a beaker printed in offset
+  was transferred to a paper bag, 2. paper bags were glued to cheesecloth and muslin with acrylic polymer
+  matte medium; newspaper imagery was transferred to cheesecloth and muslin; cheesecloth was glued to
+  muslin with acrylic polymer matte medium, 3. a tennis shoe image printed in offset was transferred to
+  cheesecloth over a bag; 4. an octopus image printed in offset was transferred to satin, 5. satin was
+  glued to muslin with acrylic polymer matte medium. The two holes at the top right and top left were
+  machine-stitched to accommodate nails for hanging.'
+remarks: Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0059/00591011.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1655

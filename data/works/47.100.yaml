@@ -1,11 +1,40 @@
 catnum: "47.100"
-status: draft-pdf
+status: draft-archive
 sort: 2018
 artist_no: 47
 artist: Richard Serra
+series: null
 title: T.E. Sketch
 dates:
+  start: "1998"
+  signature: "1999"
   publication: "1999"
+  notes: SP2/10 through SP10/10 were signed in 1998.
+gemini:
+  work_number: RS98-3271
+  sequence_number: "1779"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 flat (sprayed onto entire surface)
+dimensions: 34.9 x 40.6 cm (13 3/4 x 16 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Pescia
+edition: 38 plus 10 AP, 2 TP, RTP, PP II, 2 GEL, 10 SP
+collaboration:
+  supervision: Matthew Jackson, James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Matthew Jackson
+  edition_printing: Xavier Fumat
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proof 1 is on Lana Gravure paper; trial proof 2 is on Fabriano Avoria Murillo paper; special
+  proofs 2-10 are on Koller HMP gray paper.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 68
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2018

@@ -1,11 +1,43 @@
 catnum: "24.3"
-status: draft-pdf
+status: draft-archive
 sort: 557
 artist_no: 24
 artist: Bryan Hunt
+series: null
 title: Untitled (Torchier)
 dates:
+  start: "1986"
+  signature: null
   publication: "1987"
+  notes: Signature date is not applicable.
+gemini:
+  work_number: BH86-2147
+  sequence_number: "1322"
+nga_accession: []
+specifications: Steel edition sculpture with glass shade
+colors_or_sequence: null
+dimensions: 199.4 x 71.1 x 71.1 cm (78 1/2 x 28 x 28 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 38 plus 8 AC
+collaboration:
+  supervision: Stanley Grinstein, Joseph Helman
+  experimentation_development: Bryan Hunt
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Mari Andrews, Stanley Grinstein, Joseph Helman, David Henderson, Warren Kolner,
+    Lorenzo Studios
+fabrication_notes: The lamps are constructed of 1/2 in. solid steel and one piece of 1/2 in. hollow steel
+  to accept the electrical cord. The bottom ends are flattened with a slight curve for approximately 12
+  in. and bent to form the base. All joints are arc-welded. A 1/4 in. round rod is coiled around a glass
+  shade. The base has a steel collar. The lamp includes an electrical light fixture and rubber gaskets.
+remarks: Cancellation is not applicable.
+copyright_line: © 2011 Bryan Hunt / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0025/00251012.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=557

@@ -1,11 +1,58 @@
 catnum: "38.23"
-status: draft-pdf
+status: draft-archive
 sort: 1485
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Ice Bag -- Scale B
 dates:
+  start: "1969"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: CO71-2005
+  sequence_number: "280"
+nga_accession:
+- "1981.5.139"
+specifications: Nylon and fiberglass edition sculpture with mechanical components
+colors_or_sequence: null
+dimensions: 101.6 x 121.9 cm (40 x 48 in.)
+notes_on_dimensions: The sculpture is 48 in. diameter and rises to 40 in. in its highest position.
+weight: 115 lb.
+support: null
+edition: "25"
+collaboration:
+  supervision: Frank Doose, Lou Faibish, Jeffrey Sanders, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Kenneth Tyler, Jeffrey Sanders assisted by Frank Arnott, Frank Doose, Lou Faibish,
+    Pete Hoefer, Myron Johnson, Paul Muff, Bud Rogers
+fabrication_notes: This sculpture is comprised of various materials including yellow nylon material, fiberglass,
+  silver lacquer, anodized parts, steel, Velcro, acrylic, and a zipper. Structurally the Ice Bag can be
+  divided into five basic segments or systems. The mechanism is the primary system, providing the programmed
+  movements of the unit. The second system is the three blowers that are programmed to inflate the fabric
+  bag as the mechanism approaches its lowest point of travel. The base platform and fiberglass cowling
+  provides a structural support for the mechanism, blower system and a fastening point for the bottom
+  of the bag. In order to disperse the air within the bag and provide for a more even inflation, a large
+  bell-shaped acrylic vacuum-formed shroud was designed. The shroud works in conjunction with three curved
+  acrylic air deflectors. The aerodynamic design of these components was found to be critical to proper
+  inflation of the bag. The fabric bag and lacquered fiberglass cap establish the profile of the unit.
+  The bag itself consists of a wet look nylon outer skin sewn from fifteen pleated segments and lined
+  with a light muslin bag formed from six panels. The bag also has a zippered opening for inspection of
+  the mechanism. The cap rides atop the bag and has no structural purpose. A spun steel liner attaches
+  to the drive rod of the mechanism and supports the weight of the bag. The bag is attached to the cap
+  liner and to the base cowling with Velcro.
+remarks: The Ice Bag-Scale B was developed over a period of 14 months. Each unit is identical in its construction;
+  but each assembly was performed individually. In every case, the mechanism was built from individually
+  "fitted" parts. This means that each of the 25 units is unique, containing parts that are not necessarily
+  interchangeable with another unit. All jigs and fixtures have been destroyed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0052/00521001.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1485

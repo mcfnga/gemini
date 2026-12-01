@@ -1,11 +1,46 @@
 catnum: "44.31"
-status: draft-pdf
+status: draft-archive
 sort: 1882
 artist_no: 44
 artist: Susan Rothenberg
+series: null
 title: K
 dates:
+  start: "2004"
+  signature: "2004"
   publication: "2004"
+  notes: null
+gemini:
+  work_number: SR04-1513
+  sequence_number: "2021"
+nga_accession:
+- "2005.97.8"
+specifications: 1-color lithograph
+colors_or_sequence: 1. red (aluminum)
+dimensions: 33.0 x 45.1 cm (13 x 17 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Gampi Torinoko natural
+edition: 250 plus 35 AP, TP, RTP, PP II, 2 GEL, 10 SP, 10 PAP
+collaboration:
+  supervision: Carmen Schilaci, James Reid
+  experimentation_development: null
+  processing_proofing: Scott Bisacchi, Carmen Schilaci
+  edition_printing: Scott Bisacchi
+  edition_production: null
+fabrication_notes: Working in her studio in Galisteo, New Mexico, Rothenberg created the image for "K"
+  by carving into a wood matrix. The woodblock that the artist chose to use was considerably warped and
+  therefore not practical for the printing process. The block was also carved "correct reading" so that
+  the letter "K" would have actually read backwards when printed. The image was reversed and transferred
+  to a printable matrix by rubbing the inked woodblock onto frosted Mylar, which was then flipped over
+  before transferring the image onto the lithographic plate used in edition printing.
+remarks: This work was published to benefit America Coming Together (ACT) to help Democratic candidates
+  from the federal, state, and local levels during the 2004 campaign.
+copyright_line: © 2011 Susan Rothenberg / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 63
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1882

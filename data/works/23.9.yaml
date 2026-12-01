@@ -1,11 +1,41 @@
 catnum: "23.9"
-status: draft-pdf
+status: draft-archive
 sort: 466
 artist_no: 23
 artist: David Hockney
+series: null
 title: Mist
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: DH73-502
+  sequence_number: "442"
+nga_accession:
+- "1981.5.23"
+specifications: 5-color lithograph
+colors_or_sequence: 1. gold yellow (aluminum), 2. medium green (stone), 3. transparent blue gray (aluminum),
+  4. light pink (aluminum), 5. light blue (aluminum)
+dimensions: 94.0 x 81.3 cm (37 x 32 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 98 plus 12 AP, 3 TP, RTP, PPII, 3 GEL, WP, 3 SP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Serge Lozingot
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0021/00211006.jpg
+  count: 1
 source:
   pdf_index: page 16
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=466

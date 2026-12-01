@@ -1,11 +1,41 @@
 catnum: "41.108"
-status: draft-pdf
+status: draft-archive
 sort: 1673
 artist_no: 41
 artist: Robert Rauschenberg
+series: Romances
 title: Romances (Yoke)
 dates:
+  start: "1977"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: RR77-832
+  sequence_number: "757"
+nga_accession:
+- "1985.47.180"
+specifications: 3-color lithograph
+colors_or_sequence: 1. light blue (aluminum - photo), 2. gray (stone - transfer from photo reproduction),
+  3. dark blue (stone - transfer from photo reproductions plus litho crayon)
+dimensions: 66.7 x 51.1 cm (26 1/4 x 20 1/8 in.)
+notes_on_dimensions: Size may vary due to the deckle of the handmade paper.
+weight: null
+support: Richard de Bas handmade
+edition: 37 plus 12 AP, RTP, PP II, 3 GEL, 2 CI, C
+collaboration:
+  supervision: James Webb assisted by Mark Stock
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Serge Lozingot, Mark Stock, Anthony Zepeda,
+  edition_printing: Mark Stock
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0060/00601009.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1673

@@ -1,11 +1,42 @@
 catnum: "31.55"
-status: draft-pdf
+status: draft-archive
 sort: 1028
 artist_no: 31
 artist: Roy Lichtenstein
+series: Surrealist Series
 title: Figures with Rope
 dates:
+  start: "1978"
+  signature: "1978"
   publication: "1978"
+  notes: null
+gemini:
+  work_number: RL78-854
+  sequence_number: "790"
+nga_accession:
+- "1981.5.213"
+specifications: 8-color lithograph
+colors_or_sequence: (aluminum) 1. blue (spectracolor pencil), 2. red (spectracolor pencil), 3. beige and
+  yellow (spectracolor pencil), 4. turquoise blue (spectracolor pencil), 5. white (spectracolor pencil),
+  6. black (spectracolor pencil and tusche), 7. black (spectracolor pencil and tusche)
+dimensions: 55.9 x 76.2 cm (22 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 38 plus 7 AP, TP, RTP, PP II, SP, 3 GEL, CI, C
+collaboration:
+  supervision: Edward Henderson, Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Serge Lozingot, Mark Stock, Anthony Zepeda
+  edition_printing: Serge Lozingot assisted by Edward Henderson, Mark Stock
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0042/00421006.jpg
+  count: 1
 source:
   pdf_index: page 35
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1028

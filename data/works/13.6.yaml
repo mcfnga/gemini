@@ -1,11 +1,43 @@
 catnum: "13.6"
-status: draft-pdf
+status: draft-archive
 sort: 218
 artist_no: 13
 artist: Ronald Davis
+series: Rectangle Series
 title: Single Divider
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: RD71-416
+  sequence_number: "362"
+nga_accession:
+- "1991.74.19"
+specifications: 11-color lithograph and screenprint with embossing
+colors_or_sequence: 1. beige (aluminum), 2. brown (stone), 3. purple (stone), 4. red (stone), 5. transparent
+  pink to blue, 6. pink, 7. light blue to deep blue (aluminum - 5 colors rolled at same time from 1 printing
+  element), 8. transparent orange to transparent gray (aluminum - 2 colors blended on roller at the same
+  time), 9. transparent gray (aluminum), 10. gloss varnish (screen), 11. embossing (plastic die)
+dimensions: 50.6 x 103.0 cm (19 15/16 x 40 9/16 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 66 plus 9 AP, RTP, PPII, 3 GEL, 5 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb assisted by Daniel Freeman, Ronald McPherson, George Page, Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0008/00081019.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=218

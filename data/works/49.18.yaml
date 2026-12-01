@@ -1,11 +1,41 @@
 catnum: "49.18"
-status: draft-pdf
+status: draft-archive
 sort: 2137
 artist_no: 49
 artist: Keith Sonnier
+series: Wax-Wan '78
 title: Signal
 dates:
+  start: "1977"
+  signature: "1978"
   publication: "1978"
+  notes: null
+gemini:
+  work_number: KS77-853
+  sequence_number: "789"
+nga_accession:
+- "1981.5.96"
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum - photo plate) 1. gray, 2. blue/yellow, 3. transparent red
+dimensions: 91.4 x 188.0 cm (36 x 74 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover black
+edition: 25 plus 10 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Serge Lozingot, Mark Stock, Anthony Zepeda
+  edition_printing: Mark Stock, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © 2011 Keith Sonnier / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0073/00731006.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2137

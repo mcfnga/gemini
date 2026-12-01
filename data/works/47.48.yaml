@@ -1,11 +1,40 @@
 catnum: "47.48"
-status: draft-pdf
+status: draft-archive
 sort: 1966
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Film Forum Print
 dates:
+  start: "1989"
+  signature: "1990"
   publication: "1990"
+  notes: null
+gemini:
+  work_number: RS89-5187
+  sequence_number: "1417"
+nga_accession: []
+specifications: 1-color screenprint
+colors_or_sequence: 1. black (photo screen from hand-drawn Paintstik on polyester)
+dimensions: 67.3 x 49.5 cm (26 1/2 x 19 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper Technologies, Inc. Supra 100
+edition: 500 plus 100 AP, RTP, PP II, 3 GEL, 12 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Claudio Stickar
+  edition_printing: Stanley Baden, Mark Schultz, Mark Mahaffey
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0070/00701015.jpg
+  count: 1
 source:
   pdf_index: page 66
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1966

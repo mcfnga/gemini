@@ -1,11 +1,43 @@
 catnum: "26.41"
-status: draft-pdf
+status: draft-archive
 sort: 600
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Viola
 dates:
+  start: "1971"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: JJ71-423
+  sequence_number: "350"
+nga_accession:
+- "1991.74.70"
+specifications: 8-color lithograph
+colors_or_sequence: 1. light gray flat (aluminum), 2. tan flat (aluminum), 3. medium gray (stone), 4.
+  white flat (aluminum), 5. silver (aluminum), 6. brown and gold (aluminum - 2 colors printed from one
+  plate), 7. light gray (aluminum)
+dimensions: 73.7 x 109.2 cm (29 x 43 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 70 plus 9 AP, 3 TP, RTP, PPII, 16 OP, 3 GEL
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Daniel Freeman assisted by Ronald Adams, Richard Ewen, Charles DeLong
+  edition_production: null
+fabrication_notes: null
+remarks: The same stones and plates were used for edition printing JJ71-423A. Among the 16 other proofs
+  are 2 black proofs of each printing element made on Special Arjomari edition paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0027/00271002.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=600

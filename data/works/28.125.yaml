@@ -1,11 +1,40 @@
 catnum: "28.125"
-status: draft-pdf
+status: draft-archive
 sort: 799
 artist_no: 28
 artist: Ellsworth Kelly
+series: The Concorde Series
 title: Concorde III (State)
 dates:
+  start: "1981"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: EK81-3064A
+  sequence_number: "1004"
+nga_accession:
+- "1988.74.84"
+specifications: 1-color aquatint
+colors_or_sequence: 1. black (copper)
+dimensions: 105.4 x 74.9 cm (41 1/2 x 29 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 18 plus 9 AP, RTP, PP II, SP, 3 GEL, NGA
+collaboration:
+  supervision: Doris Simmelink
+  experimentation_development: null
+  processing_proofing: Jacob Samuels, Doris Simmelink, Anthony Zepeda
+  edition_printing: Doris Simmelink
+  edition_production: null
+fabrication_notes: null
+remarks: Cancellation was documented with EK81-3064. The same element was used for that edition.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0035/00351001.jpg
+  count: 1
 source:
   pdf_index: page 27
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=799

@@ -1,11 +1,45 @@
 catnum: "15.8"
-status: draft-pdf
+status: draft-archive
 sort: 277
 artist_no: 15
 artist: Richard Diebenkorn
+series: null
 title: Twelve
 dates:
+  start: "1984"
+  signature: "1985"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: RiDi84-1115
+  sequence_number: "1198"
+nga_accession:
+- "1989.55.20"
+specifications: 14-color lithograph
+colors_or_sequence: 1. light brown (aluminum), 2. orange (stone), 3. blue/black (aluminum), 4. brown/green
+  (stone), 5. blue (stone), 6. light blue (alumnium), 7. dark blue (aluminum), 8. purple (aluminum), 9.
+  gray green (aluminum), 10. gray (aluminum), 11. pink (aluminum), 12. yellow (aluminum)
+dimensions: 111.8 x 87.0 cm (44 x 34 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 50 plus 6 AP, RTP, PPII, 3 GEL, 4 TP, CTP, SP, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Krystine Graziano, Alan Holoubek, Serge Lozingot
+  edition_printing: Krystine Graziano, Kevin Kennedy, Serge Lozingot
+  edition_production: null
+fabrication_notes: null
+remarks: 'Element 2 (orange), Element 3 (blue/black), Element 4 (brown/green), and Element 11(pink) were
+  also used in RiDi84-1104 and RiDi84-1104A. Sizes vary for the following proofs: trial proofs 1 and 2
+  measure 37 x 28 in., trial proofs 3 and 4 measure 36 1/2 x 28 1/4 in., and the color trial proof measures
+  37 x 28 in.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0011/00111009.jpg
+  count: 1
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=277

@@ -1,11 +1,40 @@
 catnum: "41.255"
-status: draft-pdf
+status: draft-archive
 sort: 1820
 artist_no: 41
 artist: Robert Rauschenberg
+series: null
 title: Wash
 dates:
+  start: "2000"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: RR00-5280
+  sequence_number: "1853"
+nga_accession: []
+specifications: 10-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. black, 5. magenta, 6. magenta, 7. magenta,
+  8. yellow, 9. cyan, 10. black (navy)
+dimensions: 66.0 x 55.9 cm (26 x 22 in.)
+notes_on_dimensions: null
+weight: null
+support: Magnani Pescia Bianco
+edition: 100 plus 22 AP, TP, RTP, PP II, 2 GEL, 22 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Carmen Schilaci, Maureen M. Staley
+  edition_printing: Richard Kaz, Maureen M. Staley
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit the Democratic National Committee in 2000. The cancellation
+  proof is on Rives BFK paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1820

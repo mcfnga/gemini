@@ -1,11 +1,39 @@
 catnum: "60.2"
-status: draft-pdf
+status: draft-archive
 sort: 2265
 artist_no: 60
 artist: Robert Gober
+series: null
 title: Untitled
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: TP2/2 was signed in 2000.
+gemini:
+  work_number: RoGo99-1436
+  sequence_number: "1816"
+nga_accession:
+- "2001.74.6"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone)
+dimensions: 76.2 x 112.4 cm (30 x 44 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Tiepolo
+edition: 50 plus 8 AP, 2 TP, RTP, PP II, 2 GEL, 5 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, James Reid, Amy Robinson, Jennifer Turner
+  edition_printing: Minyoung Park, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Rives BFK paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 76
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2265

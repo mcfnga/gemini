@@ -1,11 +1,45 @@
 catnum: "26.66"
-status: draft-pdf
+status: draft-archive
 sort: 628
 artist_no: 26
 artist: Jasper Johns
+series: Casts from Untitled
 title: Torso
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: JJ73-628
+  sequence_number: "503"
+nga_accession:
+- "1981.5.194"
+specifications: 3-color lithograph
+colors_or_sequence: 1. green (stone), 2. transparent green (aluminum), 3. white (aluminum)
+dimensions: 78.1 x 57.8 cm (30 3/4 x 22 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Richard de Bas Narcisse
+edition: 50 plus 10 AP, TP, RTP, PPII, 3 GEL, 8 OP, C
+collaboration:
+  supervision: Kenneth Tyler, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler, Charles Ritt, Daniel Freeman
+  edition_printing: Daniel Freeman assisted by Robbin Geiger
+  edition_production: null
+fabrication_notes: null
+remarks: The same stone and plates were used for printing edition JJ73-628A, a state edition of 14 that
+  was printed before the cancellation proof was pulled. 1 trial proof representing the discarded first
+  drawing for Torso was pulled on Angoumois a la Main handmade paper. Of the 8 other proofs that were
+  pulled, 2, printed on Angoumois a la Main paper, are of the uncorrected stone in black. The other 6
+  are two sets of elements in black showing each element printed singly in black. These were printed on
+  320 gram Arches paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0028/00281007.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=628

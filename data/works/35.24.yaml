@@ -1,11 +1,41 @@
 catnum: "35.24"
-status: draft-pdf
+status: draft-archive
 sort: 1266
 artist_no: 35
 artist: Elizabeth Murray
+series: null
 title: Untitled
 dates:
+  start: "1992"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: EM92-3200
+  sequence_number: "1686"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper)
+dimensions: 43.2 x 35.6 cm (17 x 14 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 2 TP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Carmen Schilaci, Claudio Stickar
+  edition_printing: null
+  edition_production: null
+fabrication_notes: null
+remarks: This work was not editioned. Trial proof 1/2 is on Rives BFK white paper and trial proof 2/2
+  is on Koller HMP canvas tan.
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive:
+  - d0093/00931013.jpg
+  count: 1
 source:
   pdf_index: page 43
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1266

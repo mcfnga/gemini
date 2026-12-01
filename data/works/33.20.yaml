@@ -1,11 +1,45 @@
 catnum: "33.20"
-status: draft-pdf
+status: draft-archive
 sort: 1120
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Battle of Britain
 dates:
+  start: "2001"
+  signature: "2002"
   publication: "2002"
+  notes: null
+gemini:
+  work_number: MM01-1465
+  sequence_number: "1906"
+nga_accession: []
+specifications: 23-color lithograph and screenprint
+colors_or_sequence: '1. green/yellow blend (aluminum), 2. dark blue (aluminum), 3. brown orange (aluminum),
+  4. brown yellow (aluminum), 5. light blue (aluminum), 6. translucent green (aluminum), 7. black (screen),
+  8. yellow (screen), 9. gray green (screen), 10. rusty brown (screen), 11. avocado (screen), 12. translucent
+  brown (screen), 13. red (screen), 14. translucent cool gray (screen), 15. translucent warm gray (screen),
+  16. darker gray (screen), 17. insignia blue (screen), 18. translucent white (screen), 19. stone color
+  #1 (screen), 20. stone color #2 (screen), 21. translucent white (screen), 22. translucent brown (screen),
+  23. translucent gray green (screen)'
+dimensions: 114.9 x 151.1 cm (45 1/4 x 59 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Tiepolo
+edition: 35 plus 10 AP, RTP, PP II, 2 GEL, 11 SP, C
+collaboration:
+  supervision: Richard Kaz, James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Richard Kaz, Minyoung Park, James Reid, Amy Robinson, Carmen Schilaci,
+    Maureen Staley, Jennifer Turner
+  edition_printing: Xavier Fumat, Richard Kaz, Minyoung Park, Amy Robinson, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 38
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1120

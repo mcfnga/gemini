@@ -1,11 +1,42 @@
 catnum: "13.33"
-status: draft-pdf
+status: draft-archive
 sort: 245
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Tilt
 dates:
+  start: "1980"
+  signature: "1980"
   publication: "1980"
+  notes: null
+gemini:
+  work_number: RD80-3026
+  sequence_number: "898"
+nga_accession:
+- "1981.5.7"
+specifications: 8-color etching, aquatint, and engraving
+colors_or_sequence: (copper) 1. light blue (aquatint), 2. blue (aquatint), 3. green (aquatint), 4. red
+  (aquatint), 5. dark gray (etching, aquatint), 6. yellow (etching, aquatint), 7. gray (etching, engraving),
+  8. dark green (aquatint)
+dimensions: 75.6 x 45.7 cm (29 3/4 x 18 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 31 plus 6 AP, 2 TP, CTP, RTP, PPII, 3 GEL, NGA
+collaboration:
+  supervision: Jacob Samuel, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Sharon Cox, Jacob Samuel
+  edition_printing: Sharon Cox, Jacob Samuel
+  edition_production: null
+fabrication_notes: null
+remarks: No cancellation proof exists; the plate was destroyed after completion of the edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0009/00091019.jpg
+  count: 1
 source:
   pdf_index: page 9
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=245

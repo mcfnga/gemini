@@ -35,7 +35,6 @@ eleventyComputed:
     <p class="eyebrow">Catalogue number <span data-pagefind-meta="catnum">{{ w.catnum }}</span></p>
     <h1 data-pagefind-meta="title">{{ w.title }}</h1>
     <p class="entry-artist"><a href="{{ w.artistUrl }}" data-pagefind-filter="artist">{{ w.artist }}</a>{% if w.year %}, <span data-pagefind-filter="year">{{ w.year }}</span>{% endif %}</p>
-    {% if w.series %}<p class="muted">Series: {{ w.series }}</p>{% endif %}
 
     <dl class="record">
       <dt>Catalogue number</dt><dd>{{ w.catnum }}</dd>
@@ -43,17 +42,24 @@ eleventyComputed:
       {% if w.dates.start %}<dt>Start date</dt><dd>{{ w.dates.start }}</dd>{% endif %}
       {% if w.dates.signature %}<dt>Signature date</dt><dd>{{ w.dates.signature }}</dd>{% endif %}
       {% if w.dates.publication %}<dt>Publication date</dt><dd>{{ w.dates.publication }}</dd>{% endif %}
+      {% if w.dates.notes %}<dt>Notes on dates</dt><dd>{{ w.dates.notes }}</dd>{% endif %}
       {% if w.gemini.work_number %}<dt>Gemini work number</dt><dd>{{ w.gemini.work_number }}</dd>{% endif %}
       {% if w.gemini.sequence_number %}<dt>Gemini publication sequence number</dt><dd>{{ w.gemini.sequence_number }}</dd>{% endif %}
       {% if w.nga_accession and w.nga_accession.length %}<dt>NGA accession number</dt><dd>{{ w.nga_accession | join(", ") }}</dd>{% endif %}
       {% if w.display.specifications %}<dt>Specifications</dt><dd>{{ w.display.specifications }}{% if w.display.fromNga %} <span class="src" title="From the NGA collection record; Gemini documentation not yet imported">NGA</span>{% endif %}</dd>{% endif %}
       {% if w.colors_or_sequence %}<dt>Colors or sequence</dt><dd>{{ w.colors_or_sequence }}</dd>{% endif %}
       {% if w.display.dimensions %}<dt>Dimensions</dt><dd>{{ w.display.dimensions }}{% if not w.dimensions and w.nga.primary %} <span class="src" title="From the NGA collection record">NGA</span>{% endif %}</dd>{% endif %}
+      {% if w.notes_on_dimensions %}<dt>Notes on dimensions</dt><dd>{{ w.notes_on_dimensions }}</dd>{% endif %}
+      {% if w.weight %}<dt>Weight</dt><dd>{{ w.weight }}</dd>{% endif %}
       {% if w.support %}<dt>Support</dt><dd>{{ w.support }}</dd>{% endif %}
       {% if w.edition %}<dt>Edition</dt><dd>{{ w.edition }} <a class="small" href="/texts/glossimp/">glossary of impressions</a></dd>{% endif %}
       {% if w.collaboration.supervision %}<dt>Collaboration and supervision</dt><dd>{{ w.collaboration.supervision }}</dd>{% endif %}
+      {% if w.collaboration.experimentation_development %}<dt>Experimentation and development</dt><dd>{{ w.collaboration.experimentation_development }}</dd>{% endif %}
       {% if w.collaboration.processing_proofing %}<dt>Processing and proofing</dt><dd>{{ w.collaboration.processing_proofing }}</dd>{% endif %}
       {% if w.collaboration.edition_printing %}<dt>Edition printing</dt><dd>{{ w.collaboration.edition_printing }}</dd>{% endif %}
+      {% if w.collaboration.edition_production %}<dt>Edition production</dt><dd>{{ w.collaboration.edition_production }}</dd>{% endif %}
+      {% if w.fabrication_notes %}<dt>Fabrication notes</dt><dd>{{ w.fabrication_notes }}</dd>{% endif %}
+      {% if w.remarks %}<dt>Remarks</dt><dd>{{ w.remarks }}</dd>{% endif %}
       {% for k, v in w.extra_fields %}<dt>{{ k | replace("_", " ") | capitalize }}</dt><dd>{{ v }}</dd>{% endfor %}
     </dl>
     {% if w.notes %}<p class="note">{{ w.notes }}</p>{% endif %}

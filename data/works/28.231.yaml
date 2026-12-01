@@ -1,11 +1,38 @@
 catnum: "28.231"
-status: draft-pdf
+status: draft-archive
 sort: 907
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Red/Yellow/Blue
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: EK99-1439
+  sequence_number: "1813"
+nga_accession: []
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. yellow, 2. blue, 3. red
+dimensions: 104.1 x 83.8 cm (41 x 33 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 50 plus 8 AP, 3 TP, 4 CTP, RTP, PP II, 2 GEL, 7 SP, 2 C
+collaboration:
+  supervision: James Reid, Carmen Schilaci
+  experimentation_development: null
+  processing_proofing: Matthew Jackson, James Reid, Carmen Schilaci
+  edition_printing: James Reid, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proof 3/3 measures 26 1/4 x 17 inches (sheet size) and 24 3/8 x 18 3/4 inches (image size).
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 31
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=907

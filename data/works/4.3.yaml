@@ -1,11 +1,48 @@
 catnum: "4.3"
-status: draft-pdf
+status: draft-archive
 sort: 42
 artist_no: 4
 artist: John Baldessari
+series: A French Horn Player, A Square Blue Moon, and Other Subjects
 title: French Horn Player (with Three Contexts - One Uncoded)
 dates:
+  start: "1991"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: JBA91-1268
+  sequence_number: "1608"
+nga_accession: []
+specifications: 13-color lithograph and screenprint
+colors_or_sequence: 1. red/yellow/blue (aluminum - wash dots), 2. yellow/blue (aluminum - flat dots),
+  3. red (aluminum - flat dot), 4. black (aluminum - wash), 5. magenta (screen - top panel, space), 6.
+  yellow (screen - top panel, space), 7. cyan (screen - top panel, space), 8. black (screen - top panel,
+  space), 9. magenta (screen - second panel, forest), 10. yellow (screen - second panel, forest), 11.
+  cyan (screen - second panel, forest), 12. black (screen - second panel, forest), 13. magenta (screen
+  - bottom panel, canoe), 14. yellow (screen - bottom panel, canoe), 15. cyan (screen - bottom panel,
+  canoe), 16. black (screen - bottom panel, canoe), 17. magenta (screen - third panel, French horn), 18.
+  yellow (screen - third panel, French horn), 19. cyan (screen - third panel, French horn), 20. black
+  (screen - third panel, French horn), 21. black transparent (screen - third panel, French horn), 22.
+  TW 4103 Clearcoat
+dimensions: 152.4 x 55.9 cm (60 x 22 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 10 AP, RTP, PPII, 3 GEL, 7 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Mark Mahaffey, James Reid, Carmen Schilaci
+  edition_printing: Stanley Baden, Carmen Schilaci, Claudio Stickar, Laurie Switzer, Stephanie Wagner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0002/00021020.jpg
+  count: 1
 source:
   pdf_index: page 2
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=42

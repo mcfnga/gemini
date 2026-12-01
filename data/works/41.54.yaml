@@ -1,11 +1,45 @@
 catnum: "41.54"
-status: draft-pdf
+status: draft-archive
 sort: 1619
 artist_no: 41
 artist: Robert Rauschenberg
+series: Cardbird Series
 title: Cardbird III
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: RR71-2018
+  sequence_number: "305"
+nga_accession:
+- "1985.47.163"
+specifications: Collage print with corrugated cardboard, tape, polyethylene, photo offset lithograph,
+  and screenprint
+colors_or_sequence: null
+dimensions: 91.4 x 91.4 cm (36 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 75 plus 6 AP, RTP, PP II, 3 GEL, SP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Richard Ewen, Jeffrey Wasserman assisted by Bob Marks, Jeffrey Sanders
+  edition_production: null
+fabrication_notes: 1. 5-color offset printing was laminated to corrugated cardboard, 2. 1-color screenprint
+  on cardboard was collaged, 3. 1-color screenprint on cardboard was collaged, 4. 2-color screenprint
+  on paper was collaged to cardboard, 5. 2-color screenprint on cardboard was hinged, 6. 1-color screen
+  on paper was glued to polyethelene bag and then collaged, 7. reinforced sealing and Kraft tape was collaged,
+  8. clear matte acrylic polymer coating was applied
+remarks: The signature, edition number, chop, and copyright are on back of the print.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0057/00571017.jpg
+  count: 1
 source:
   pdf_index: page 54
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1619

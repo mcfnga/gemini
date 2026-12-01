@@ -1,11 +1,40 @@
 catnum: "28.71"
-status: draft-pdf
+status: draft-archive
 sort: 745
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Black Variation 4
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: EK75-5123
+  sequence_number: "592"
+nga_accession:
+- "1985.47.84"
+specifications: 1-color screenprint
+colors_or_sequence: 1. black (polyester screen - from hand-cut stencil)
+dimensions: 116.2 x 114.3 cm (45 3/4 x 45 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 25 plus 11 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Ronald McPherson, Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Robert Knisel, Jeffrey Wasserman
+  edition_printing: Jeffrey Wasserman assisted by Robert Knisel
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0032/00321008.jpg
+  count: 1
 source:
   pdf_index: page 25
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=745

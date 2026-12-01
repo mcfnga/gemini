@@ -1,11 +1,40 @@
 catnum: "20.5"
-status: draft-pdf
+status: draft-archive
 sort: 388
 artist_no: 20
 artist: Robert Graham
+series: Figure-Table Series
 title: Untitled
 dates:
+  start: "1974"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RG74-5101
+  sequence_number: "622"
+nga_accession:
+- "1985.47.60"
+specifications: 1-color screenprint
+colors_or_sequence: (photo screen) 1. black
+dimensions: 88.9 x 114.3 cm (35 x 45 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 35 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Jeffrey Wasserman, John Roberts
+  edition_printing: Robert Knisel assisted by Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: The photo screen was made from a hand-drawn positive executed by the artist.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0016/00161017.jpg
+  count: 1
 source:
   pdf_index: page 13
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=388

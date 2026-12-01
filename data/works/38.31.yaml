@@ -1,11 +1,42 @@
 catnum: "38.31"
-status: draft-pdf
+status: draft-archive
 sort: 1493
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: The Letter Q as Beach House, with Sailboat
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: CO72-456
+  sequence_number: "416"
+nga_accession:
+- "1981.5.72"
+specifications: 15-color lithograph
+colors_or_sequence: (aluminum) 1. yellow flat, 2. tan flat, 3. orange crayon, 4. yellow spray, 4. tan
+  spray, 6. orange spray, 7. gray flat, 8. blue flat, 9. pink flat, 10. green flat, 11. blue crayon, 12.
+  deep orange line, 13. brown line, 14. brown line, 15. blue pencil line
+dimensions: 99.1 x 74.9 cm (39 x 29 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 100 plus 12 AP, 10 TP, RTP, PP II, 3 GEL, 3 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: George Page
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0052/00521008.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1493

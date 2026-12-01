@@ -1,11 +1,41 @@
 catnum: "47.47"
-status: draft-pdf
+status: draft-archive
 sort: 1965
 artist_no: 47
 artist: Richard Serra
+series: null
 title: My Curves are not Mad
 dates:
+  start: "1986"
+  signature: "1987"
   publication: "1987"
+  notes: null
+gemini:
+  work_number: RS86-5182
+  sequence_number: "1333"
+nga_accession:
+- "1991.74.195"
+specifications: 3-color screenprint and Paintstick on coated paper
+colors_or_sequence: (screen) 1. black (flat), 2. black (Paintstik), 3. black (Paintstik)
+dimensions: 128.3 x 195.6 cm (50 1/2 x 77 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper Technologies, Inc. Supra 100
+edition: 19 plus 8 AP, RTP, PP II, 3 GEL, 5 SP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Kenneth Herrand, James McGowan, Kieth Stevens
+  edition_printing: Stanley Baden, Kenneth Herrand, James McGowan, Kieth Stevens
+  edition_production: null
+fabrication_notes: null
+remarks: No cancellation proof exists. The screen was washed out at the completion of edition printing
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0070/00701014.jpg
+  count: 1
 source:
   pdf_index: page 66
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1965

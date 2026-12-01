@@ -1,11 +1,42 @@
 catnum: "18.2"
-status: draft-pdf
+status: draft-archive
 sort: 310
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Spleen (Red)
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: SF71-402
+  sequence_number: "310"
+nga_accession:
+- "1981.5.127"
+specifications: 5-color lithograph
+colors_or_sequence: 1. yellow (aluminum), 2. citron yellow/thalo green (aluminum), 3. magenta (stone),
+  4. red (stone - printed with crack in stone)
+dimensions: 88.9 x 200.0 cm (35 x 78 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Italia
+edition: 27 plus 9 AP, RTP, PPII, 3 GEL, 2 CTP, TP, 2 WP
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb assisted by Ronald Olds
+  edition_production: null
+fabrication_notes: The laminated red stone cracked during proofing and was used for printing in this condition.
+remarks: The same elements were used for printing SF71-403. Cancellation occurred with that edition.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0013/00131007.jpg
+  count: 1
 source:
   pdf_index: page 11
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=310

@@ -1,11 +1,41 @@
 catnum: "13.34"
-status: draft-pdf
+status: draft-archive
 sort: 246
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Rotation-Tilt
 dates:
+  start: "1980"
+  signature: "1980"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: RD80-3027
+  sequence_number: "899"
+nga_accession:
+- "1981.5.106"
+specifications: 7-color etching, aquatint, and engraving
+colors_or_sequence: (copper) 1. purple (aquatint), 2. green/blue (aquatint), 3. red (aquatint), 4. dark
+  gray (etching, engraving), 5. yellow (etching, engraving), 6. light gray (aquatint)
+dimensions: 87.0 x 61.0 cm (34 1/4 x 24 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 34 plus 6 AP, CTP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Jacob Samuel, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Sharon Cox, Jacob Samuel
+  edition_printing: Sharon Cox, Jacob Samuel
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was printed on Fabriano Rosaspina paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0009/00091020.jpg
+  count: 1
 source:
   pdf_index: page 9
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=246

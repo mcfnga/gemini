@@ -1,11 +1,45 @@
 catnum: "35.13"
-status: draft-pdf
+status: draft-archive
 sort: 1236
 artist_no: 35
 artist: Elizabeth Murray
+series: The Lament Series
 title: LuLu Leaps
 dates:
+  start: "1994"
+  signature: "1995"
   publication: "1995"
+  notes: null
+gemini:
+  work_number: EM94-3220
+  sequence_number: "1656"
+nga_accession: []
+specifications: 5-color intaglio
+colors_or_sequence: (copper) 1. quinacridone violet, 2. jaune de chrome, 3. cadmium vermilion, 4. blue,
+  5. Payne's gray
+dimensions: 32.4 x 26.7 cm (12 3/4 x 10 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 39 plus 10 AP, TP, CTP, RTP, PP II, 3 GEL, 9 EB, 4 EC, 8 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, Eric Donato, James Hirahara, Claudio Stickar
+  edition_printing: Eric Donato
+  edition_production: null
+fabrication_notes: null
+remarks: 'The following proofs vary in size and or paper from the edition: 3 elements in black - final
+  proofing / Lanaquarelle Watercolor paper (8 1/4 x 14 5/8 in.), 4 elements in black - first proofing
+  (14 7/8 x 17 1/4 in.), 2 elements in black - final proofing (14 7/8 x 17 1/4 in.), 4 elements in color
+  - final proofing / Lanaquarelle Watercolor paper (15 x 17 in.). The 8 special proofs are on Lanaquarelle
+  Watercolor paper.'
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive:
+  - d0047/00471008.jpg
+  count: 1
 source:
   pdf_index: page 42
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1236

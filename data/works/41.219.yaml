@@ -1,11 +1,46 @@
 catnum: "41.219"
-status: draft-pdf
+status: draft-archive
 sort: 1784
 artist_no: 41
 artist: Robert Rauschenberg
+series: Speculations
 title: Source (Speculations)
 dates:
+  start: "1994"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: RR94-5216
+  sequence_number: "1677"
+nga_accession:
+- "2007.52.1"
+specifications: 27-color screenprint
+colors_or_sequence: (screen) 1. cyan (Stonehenge), 2. magenta (Stonehenge), 3. yellow (Stonehenge), 4.
+  black (Stonehenge), 5. gray (spot color), 6. cyan (towels), 7. magenta (towels), 8. yellow (towels),
+  9. black (towels), 10. gray (spot color), 11. gray (spot color), 12. cyan (blue shirt), 13. magenta
+  (blue shirt), 14. yellow (blue shirt), 15. black (blue shirt), 16. gray (spot color), 17. cyan (curtains),
+  18. magenta (curtains), 19. cyan (faucet), 20. magenta (faucet), 21. yellow (faucet), 22. gray (spot
+  color), 23. gray (spot color), 24. black (faucet), 25. yellow (curtains), 26. black (curtains), 27.
+  cyan (curtains)
+dimensions: 121.3 x 178.4 cm (47 3/4 x 70 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor 640 gram
+edition: 35 plus 8 AP, RTP, PPII, 2 GEL, C, CI, 7 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Patricia Mitchell, James Reid
+  edition_printing: Patricia Mitchell, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0080/00801017.jpg
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1784

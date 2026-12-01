@@ -1,11 +1,41 @@
 catnum: "15.15"
-status: draft-pdf
+status: draft-archive
 sort: 284
 artist_no: 15
 artist: Richard Diebenkorn
+series: null
 title: 'Untitled #4'
 dates:
+  start: "1992"
+  signature: null
   publication: "1993"
+  notes: null
+gemini:
+  work_number: RiDi92-1332
+  sequence_number: "1579"
+nga_accession: []
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum - photo plate) 1. transparent black, 2. black
+dimensions: 27.9 x 38.1 cm (11 x 15 in.)
+notes_on_dimensions: null
+weight: null
+support: Hahnemühle German etching
+edition: 42 plus 8 AP, RTP, PPII, 2 GEL, 6 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Carmen Schilaci, Claudio Stickar
+  edition_printing: Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: 'The cancellation proof was printed on Arches 88 paper. Edition numbers 1-30, AP1 through AP8,
+  and SP 1 are portfolios which consist of Untitled #1 through Untitled #8. On January 19, 1993, the artist
+  signed and numbered the edition.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0011/00111016.jpg
+  count: 1
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=284

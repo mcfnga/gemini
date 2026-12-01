@@ -1,11 +1,46 @@
 catnum: "7.78"
-status: draft-pdf
+status: draft-archive
 sort: 151
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Hammering Man
 dates:
+  start: "1990"
+  signature: null
   publication: "1991"
+  notes: This edition was not signed.
+gemini:
+  work_number: JB90-2173
+  sequence_number: "1465"
+nga_accession:
+- "2001.74.3"
+specifications: Handmade paper with collage and screenprint
+colors_or_sequence: 1. black (paint - figure), 2. red (screen - numbers)
+dimensions: 365.8 x 175.3 cm (144 x 69 in.)
+notes_on_dimensions: Dimensions vary due to the shrinkage of the handmade paper during the drying process.
+weight: null
+support: La Paloma handmade
+edition: 18 unique works plus 4 AP, RTP, 2 GEL, P
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Julie Bach, John Fitzgerald, Edan McPherson, Ronald McPherson
+  edition_printing: Julie Bach, John Fitzgerald, Edan McPherson, Ronald McPherson
+  edition_production: null
+fabrication_notes: The support sheet was handmade of 100% white cotton paper. The cast hammering man silhouette,
+  also formed of cotton paper, was painted and attached. Four white cotton paper arms were attached. One
+  arm was cast in a woodgrain effect, mounted to plywood, and set on wooden blocks in order to float above
+  the support. The numbers were screenprinted in red on the support sheet , which was then mounted on
+  plywood and placed in a lacquer clear-coated steel frame.
+remarks: The image shown is one of 18 unique works. Each work displays a 7-digit "Borofsky number," conceived
+  by the artist and utilized in many of his Gemini works. Borofsky numbers 3302537 through 3302563 are
+  associated with this edition, which was not signed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0007/00071007.jpg
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=151

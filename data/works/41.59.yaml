@@ -1,11 +1,42 @@
 catnum: "41.59"
-status: draft-pdf
+status: draft-archive
 sort: 1624
 artist_no: 41
 artist: Robert Rauschenberg
+series: Cardbird Series
 title: Cardbird Box I
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: RR71-2029
+  sequence_number: "560"
+nga_accession:
+- "1985.47.178"
+specifications: Edition sculpture of paper, cardboard and wood with photo offset lithograph
+colors_or_sequence: null
+dimensions: 22.9 x 30.8 x 26.7 cm (9 x 12 1/8 x 10 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 20 plus 6 AP, RTP, PP II, RRF, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Jeffrey Sanders, Kenneth Tyler
+  edition_printing: null
+  edition_production: Jeffrey Sanders
+fabrication_notes: 1. 5-color photo offset printing on paper was laminated to corrugated cardboard, 2.
+  die-cut and folded over the wood form; attached using paper tape, reinforced tape, and a staple, 3.
+  clear matte acrylic was brushed on by hand
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0094/00941001.jpg
+  count: 1
 source:
   pdf_index: page 55
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1624

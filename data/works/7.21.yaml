@@ -1,11 +1,49 @@
 catnum: "7.21"
-status: draft-pdf
+status: draft-archive
 sort: 94
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Subway Dream
 dates:
+  start: "1983"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: JB83-5148A
+  sequence_number: "1102"
+nga_accession:
+- "2000.177.19"
+specifications: 2-color screenprint with programmed electronic dimmer and incandescent lamp
+colors_or_sequence: 1. black (screen - photo stencil from artist's drawing on Mylar); 2. white (screen
+  - photo stencil from artist's drawing on Mylar)
+dimensions: 195.6 x 161.3 cm (77 x 63 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Inveresk Exeter cover
+edition: 9 plus 4 AP, RTP, GEL
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Ronald McPherson
+  edition_printing: Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: 'Each print is accompanied by an incandescent lamp programmed to automatically dim and brighten
+  on a cycle determined by four adjustments for light level and fade rate. The Smith-Victor 500-watt light
+  fixture and auto-dimmer model #9780 were manufactured by L.P. Associates, Los Angeles. The light bulb
+  recommended for use in this unit is a Sylvania "movie light EAL" (500-watt, 120-volt reflector 15-hour
+  life flood lamp). Pieces fabricated after 1990 have a dimmer custom-made by L.P. Associates. In addition
+  to the signature and edition number, each print was numbered consecutively with a 7-digit "Borofsky
+  number," conceived by the artist and utilized in many of his Gemini works. Borofsky numbers 2822524
+  through 2822539 are associated with this edition. No cancellation proof exists. The screen was washed
+  out at completion of edition printing. The same element was used for JB83-5148 and JB 83-5148C.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0004/00041010.jpg
+  count: 1
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=94

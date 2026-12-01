@@ -1,11 +1,46 @@
 catnum: "7.54"
-status: draft-pdf
+status: draft-archive
 sort: 127
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: I Dreamed I Could Fly at No. 3088752 (State IV)
 dates:
+  start: "1988"
+  signature: "1989"
   publication: "1989"
+  notes: null
+gemini:
+  work_number: JB88-1183D
+  sequence_number: "1413"
+nga_accession:
+- "2000.177.15"
+specifications: 6-color lithograph with embossing
+colors_or_sequence: 1. yellow (aluminum - photo plate/photo Mylar with additions), 2. black (aluminum
+  - photo plate/photo Mylar with additions), 3. black (aluminum - photo plate/photo Mylar with key image),
+  4. black (aluminum - photo plate/photo Mylar with numbers), 5. gray (aluminum - photo plate/hand-drawn
+  Mylar), 6. black (aluminum - embossing)
+dimensions: 127.3 x 101.9 cm (50 1/8 x 40 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 20 plus 4 AP, 2 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Mark Mahaffey, James Reid, Claudio Stickar
+  edition_printing: Kenneth Farley, Diana Kingsley, James Reid, Mark Schultz
+  edition_production: null
+fabrication_notes: null
+remarks: Each print is numbered consecutively with a 7-digit "Borofsky number," conceived by the artist
+  and utilized in many of his Gemini works. All impressions in this edition have the same Borofsky number
+  printed on them, 3088752. All elements but the 4th were used in JB88-1182 and in JB88-1183 and its states.
+  The cancellation proof was taken with JB88-1183.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0006/00061004.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=127

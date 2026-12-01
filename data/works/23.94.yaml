@@ -1,11 +1,75 @@
 catnum: "23.94"
-status: draft-pdf
+status: draft-archive
 sort: 551
 artist_no: 23
 artist: David Hockney
+series: Some More New Prints
 title: Going Round
 dates:
+  start: "1993"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: DH93-1363
+  sequence_number: "1627"
+nga_accession:
+- "2001.74.11"
+specifications: 4-panel, 26-color lithograph and screenprint
+colors_or_sequence: '1. dark ochre (aluminum - lower left panel), 2. light yellow (aluminum - lower left
+  panel), 3. dark ochre (aluminum - lower right panel, same color as #1), 4. light yellow (aluminum -
+  lower left, same color as #2), 5. blue green to white blend (aluminum - lower left), 6. green (aluminum
+  - upper right), 7. blue green to white blend (aluminum - upper right), 8. black high contrast (aluminum
+  - lower right), 9. blue green to white blend (aluminum - lower right), 10. orange (aluminum - upper
+  left), 11. blue (aluminum - upper left), 12. white to gray blend (aluminum - upper left), 13. green
+  wash high contrast (aluminum - upper left), 14. green wash high contrast (aluminum - lower right, same
+  color as #13), 15. green wash high contrast (aluminum - upper right, same color as #13),16. green wash
+  high contrast (aluminum - upper left, same color as #13), 17. purple high contrast (aluminum - lower
+  right), 18. yellow (aluminum - upper right), 19. purple high contrast (aluminum - lower left, same color
+  as #17), 20. light green (aluminum - upper right), 21. green wash low contrast (aluminum - lower right),
+  22. purple high contrast (aluminum - upper left, same color as #17), 23. green wash low contrast (aluminum
+  - lower left, same color as #21), 24. black high contrast (aluminum - lower right, same color as #8),
+  25. black high contrast (aluminum - lower left, same color as #8), 26. black medium contrast (aluminum
+  - lower right), 27. purple high contrast (aluminum, upper right, same color as #17), 28. purple low
+  contrast (aluminum - lower right), 29. black medium contrast (aluminum - lower left, same color as #26),
+  30. green wash low contrast (aluminum - upper left, same color as #21), 31. purple low contrast (aluminum
+  - lower left, same color as #28), 32. green wash low contrast (aluminum - upper right, same color as
+  #21), 33. purple low contrast (aluminum - upper left - same color as #28), 34. black (aluminum - upper
+  right, same color as #8), 35. purple low contrast (aluminum - upper right, same color as #28), 36. yellow
+  (screen - lower left), 37. green (screen - lower left), 38. purple (screen - lower left), 39. black
+  (screen - lower left), 40. green (screen - lower right, same color as #37), 41. green (screen - upper
+  left, same color as #37), 42. purple (screen - lower right, same color as #38), 43. purple (screen -
+  upper left, same color as #38), 44. green (screen - upper right, same color as #37), 45. purple (screen
+  - upper right, same color as #38), 46. black (screen - upper left), 47. black (screen - upper right,
+  same color as #46), 48. green (screen - upper left), 49. green (screen - lower left, same color as #48),
+  49. green (screen - upper left, same color as #48), 50. green (screen - upper right, same color as #48),
+  51. green (screen - lower right, same color as #48), 52. red (screen - upper left), 53. red (screen
+  - upper right, same color as #52), 54. red (screen - lower right, same color as #52), 55. red (screen
+  - lower left, same color as #52), 56. black (screen - lower right), 57. black (screen - lower left,
+  same color as #56).'
+dimensions: 123.2 x 166.4 cm (48 1/2 x 65 1/2 in.)
+notes_on_dimensions: 'The listed dimensions represent the size of the 4 panels assembled. The individual
+  panels measure as follows: upper left: 24 3/4 x 32 in, upper right: 24 3/4 x 33 1/2 in., lower left:
+  23 3/4 x 32 in., lower right: 23 3/4 x 33 1/2 in.'
+weight: null
+support: Arches 88
+edition: 48 plus 14 AP, 2 CTP, RTP, PPII, 3 GEL, 9 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, James Reid, Carmen Schilaci, Mark Schultz, Ourania
+    Stamus
+  edition_printing: Jennifer Azzarone, Stanley Baden, Robert Branaman, James Hirahara, James Reid, Desiree
+    Scott, Stephanie Wagner.
+  edition_production: null
+fabrication_notes: null
+remarks: The printer's proofs are designated as PPII, PP3, and PPIV. The color trial proof has collage
+  and the other proof is an OK with collage. The cancellation proof has been pulled but not yet signed.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0025/00251006.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=551

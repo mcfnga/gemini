@@ -1,11 +1,41 @@
 catnum: "50.13"
-status: draft-pdf
+status: draft-archive
 sort: 2150
 artist_no: 50
 artist: Saul Steinberg
+series: null
 title: Cedar Bar
 dates:
+  start: "1981"
+  signature: "1996"
   publication: "1997"
+  notes: Edition prints were signed in 1996. All proofs were signed in 1997.
+gemini:
+  work_number: ST81-3186
+  sequence_number: "1708"
+nga_accession:
+- "2000.177.104"
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper)
+dimensions: 40.0 x 35.6 cm (15 3/4 x 14 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 57 plus 10 AP, RTP, PPII, 3 GEL, C, 7 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Paul Gellman
+  edition_printing: Paul Gellman
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has been pulled but not signed.
+copyright_line: © 2011 The Saul Steinberg Foundation / Artists Rights Society (ARS), New York; © Gemini
+  G.E.L. and the Artist
+images:
+  archive:
+  - d0083/00831001.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2150

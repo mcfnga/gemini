@@ -1,11 +1,44 @@
 catnum: "19.12"
-status: draft-pdf
+status: draft-archive
 sort: 380
 artist_no: 19
 artist: Joe Goode
+series: Wash and Tear Series
 title: Untitled
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: JG75-5141
+  sequence_number: "663"
+nga_accession:
+- "1981.5.173"
+specifications: 2-layer, 3-color screenprint
+colors_or_sequence: 1. blend of light blue, purple to blue (screen - water-based ink), 2. sprayed water,
+  3. blend of light blue, medium blue, dark blue (screen - oil-based ink)
+dimensions: 73.0 x 97.8 cm (28 3/4 x 38 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Silk (outer layer), velvet (inner layer)
+edition: 23 plus 8 AP, TP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Robert Knisel assisted by Jeffrey Wasserman
+  edition_printing: Jeffrey Wasserman assisted by Anthony Zepeda; sewing by Patti Dunham
+  edition_production: null
+fabrication_notes: The artist applied the water-based ink onto the silk through the open polyester screen.
+  While wet, the silk was sprayed with water from a high-pressure hose. The artist applied the oil-based
+  ink onto the velvet through the open polyester screen. The 2 layers of fabric were sewn together. Then
+  the artist cut the outer layer. Finally, ragboard strips were sewn to the upper verso of the print.
+remarks: Cancellation is not applicable
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0016/00161012.jpg
+  count: 1
 source:
   pdf_index: page 13
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=380

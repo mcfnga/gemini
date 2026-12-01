@@ -1,11 +1,43 @@
 catnum: "43.1"
-status: draft-pdf
+status: draft-archive
 sort: 1835
 artist_no: 43
 artist: James Rosenquist
+series: null
 title: Star Pointer
 dates:
+  start: "1977"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: JR77-821
+  sequence_number: "776"
+nga_accession:
+- "1981.5.91"
+specifications: 11-color lithograph, die-cut ,and collage
+colors_or_sequence: (aluminum) 1. blue (wheel behind left side of print), 2. pink (wheel behind left side
+  of print), 3. yellow, 4. red, 5. blue, 6. black, 7. red, 8. white (litho crayon), 9. rose, 10. sienna,
+  11. green, 12. hole in center (die-cut), 13. pointer (collage)
+dimensions: 56.2 x 112.4 cm (22 1/8 x 44 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Uncalendered Arches 88
+edition: 42 plus 11 AP, TP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot, James Webb, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Mark Stock
+  edition_printing: Serge Lozingot assisted by Edward Henderson, Mark Stock, James Webb, Anthony Zepeda
+  edition_production: null
+fabrication_notes: Colors 5 and 6 were printed on the same plate. Colors 7 and 8 were printed on the same
+  plate. All colors were done with liquid tusche except color 8 (white), which was done with litho crayon.
+remarks: null
+copyright_line: © James Rosenquist and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0066/00661001.jpg
+  count: 1
 source:
   pdf_index: page 62
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1835

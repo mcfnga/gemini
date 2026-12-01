@@ -1,11 +1,45 @@
 catnum: "29.11"
-status: draft-pdf
+status: draft-archive
 sort: 967
 artist_no: 29
 artist: Edward Kienholz and Nancy Reddin Kienholz
+series: null
 title: The Block Head
 dates:
+  start: "1979"
+  signature: "1979"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: EdK79-2052
+  sequence_number: "896"
+nga_accession:
+- "1981.5.273"
+specifications: Editon sculpture with a pumice construction block, a Fresnel lens system, wood, leather,
+  and a transistor radio
+colors_or_sequence: null
+dimensions: 31.8 x 21.6 x 31.1 cm (12 1/2 x 8 1/2 x 12 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 75 plus 16 AC, SC, 3 GEL, P
+collaboration:
+  supervision: Jeffrey Sanders
+  experimentation_development: Jeffrey Sanders
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Wayne Neilsen, Jeffrey Sanders
+fabrication_notes: Materials include a construction block made of pumice, a leather handle, ash bezel,
+  a Fresnel lens, television knobs, concrete, a wooden interior, and a transistor radio with a television
+  band. The artist created a complete maquette of the sculpture. A production prototype was made that
+  recreated the maquette in every detail. The edition was then assembled based on the prototype. The artist
+  applied polyester resin to each sculpture by hand.
+remarks: Cancellation is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0039/00391008.jpg
+  count: 1
 source:
   pdf_index: page 33
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=967

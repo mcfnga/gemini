@@ -1,11 +1,41 @@
 catnum: "23.38"
-status: draft-pdf
+status: draft-archive
 sort: 495
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Henry at the Table
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: DH76-775
+  sequence_number: "736"
+nga_accession:
+- "1981.5.28"
+specifications: 3-color lithograph
+colors_or_sequence: 1. black (stone - litho crayon), 2. black (stone - tusche wash, litho crayon), 3.
+  transparent gray (aluminum - liquid tusche flat, applied with brush)
+dimensions: 72.7 x 105.7 cm (28 5/8 x 41 5/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff
+edition: 96 plus 18 AP, RTP, PPII, 3 SP, 4 GEL
+collaboration:
+  supervision: James Webb
+  experimentation_development: null
+  processing_proofing: James Webb
+  edition_printing: Serge Lozingot assisted by Mark Stock
+  edition_production: null
+fabrication_notes: null
+remarks: No cancellation proof has been documented yet.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0092/00921001.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=495

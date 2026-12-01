@@ -1,11 +1,39 @@
 catnum: "28.142"
-status: draft-pdf
+status: draft-archive
 sort: 816
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Cul de Sac State I
 dates:
+  start: "1984"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: EK84-1096A
+  sequence_number: "1288"
+nga_accession: []
+specifications: 1-color lithograph and collage
+colors_or_sequence: 1. black (aluminum - tusche wash), 2. collage
+dimensions: 108.0 x 143.5 cm (42 1/2 x 56 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: "2"
+collaboration:
+  supervision: Alan Holoubek, James Reid
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Krystine Graziano
+  edition_printing: Alan Holoubek, Serge Lozingot, James Reid
+  edition_production: null
+fabrication_notes: A full sheet of paper with the center cut out was applied as a window collage.
+remarks: Cancellation was documented with EK84-1096.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0092/00921010.jpg
+  count: 1
 source:
   pdf_index: page 28
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=816

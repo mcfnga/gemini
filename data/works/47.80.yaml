@@ -1,11 +1,48 @@
 catnum: "47.80"
-status: draft-pdf
+status: draft-archive
 sort: 1998
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Esna
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RS90-5193
+  sequence_number: "1490"
+nga_accession:
+- "2000.177.69"
+specifications: 2-panel Paintstik on coated paper
+colors_or_sequence: 1. clear waterbase urethane (spray - clear coating on back), 2. clear waterbase urethane
+  (spray - clear coating on front), 3. black waterbase urethane (spray - clear coating on front), 4. gel
+  medium (roller - texture), 5. gel medium (roller - texture), 6. black (Paintstik - hand and roller -
+  directly on paper)
+dimensions: 194.3 x 194.3 cm (76 1/2 x 76 1/2 in.)
+notes_on_dimensions: Dimensions listed above describe the work with the panels assembled side-by-side.
+  Each panel measures 76 x 38 in.
+weight: null
+support: Fuji Paper Cooperative DHM-14 - Kozo natural
+edition: 31 plus 8 AP, RTP, 2 GEL, 5 SP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Joe Lewandowski, Edan McPherson
+  edition_printing: Joe Lewandowski, Edan McPherson
+  edition_production: null
+fabrication_notes: 'The printing sequence applies to both panels: panel A/B (right) and panel B/B (left).
+  All prints in the edition received as few as two coats and as many as four coats of Paintstik. The panels
+  were backed entirely with a sheet of polyester woven material adhered with acrylic pressure-sensitive
+  adhesive (3M product #950, 5 mm. high tack adhesive transfer tape).'
+remarks: The screen was washed out after completion of the edition.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0072/00721007.jpg
+  count: 1
 source:
   pdf_index: page 67
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1998

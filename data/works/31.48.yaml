@@ -1,11 +1,41 @@
 catnum: "31.48"
-status: draft-pdf
+status: draft-archive
 sort: 1021
 artist_no: 31
 artist: Roy Lichtenstein
+series: Bull Profile Series
 title: Bull V
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: RL73-517
+  sequence_number: "470"
+nga_accession:
+- "1981.5.212"
+specifications: 6-color lithograph, screenprint, and linecut
+colors_or_sequence: 1. yellow (aluminum), 2. red (aluminum), 3. blue (aluminum), 4. black (screen), 5.
+  light blue (screen), 6. black (zinc)
+dimensions: 68.6 x 88.9 cm (27 x 35 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 100 plus 13 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ronald McPherson, Jeffrey Wasserman, James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0041/00411020.jpg
+  count: 1
 source:
   pdf_index: page 35
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1021

@@ -1,11 +1,48 @@
 catnum: "41.103"
-status: draft-pdf
+status: draft-archive
 sort: 1668
 artist_no: 41
 artist: Robert Rauschenberg
+series: Bones and Unions
 title: Capitol
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RR75-716
+  sequence_number: "641"
+nga_accession:
+- "1981.5.83"
+specifications: Rag-mud, bamboo, silk, string, glass, and teakwood
+colors_or_sequence: null
+dimensions: 86.4 x 135.9 x 135.9 cm (34 x 53 1/2 x 53 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rag-mud
+edition: 10 plus 7 AP, TP, RTP, PP II, 3 SP, 2 GEL, CI
+collaboration:
+  supervision: Charles Ritt
+  experimentation_development: Pal Balbu, Das, Robert Rauschenberg, Hisashika Takahashi
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Sidney Felsen, Suzy Felsen, Manu, Robert Petersen, Robert Rauschenberg, Charles
+    Ritt, Sarabhai family
+fabrication_notes: Rag-mud is a mixture of paper pulp, fenugreek powder, ground tamarind seed, chalk powder,
+  gum powder, copper sulphate, gum powder mixed to a paste with water, and tamarind seed mixed to a paste
+  with water. The rag-mud was shaped by hand from the artist's drawings. A rope was looped and imbedded
+  to protrude for hanging. Pieces of saree silk were sewn together to form a tapestry according to the
+  artist's design. It was tied to a bamboo pole that slides through the teak wood fixture attached to
+  the back of the piece. A glass window was installed and the teak wood fixture was attached with additional
+  support at Gemini.
+remarks: Capitol was completed on location at Ahmedabad, India. The trial proof was painted white. Cancellation
+  is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0060/00601004.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1668

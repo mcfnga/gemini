@@ -1,11 +1,41 @@
 catnum: "51.82"
-status: draft-pdf
+status: draft-archive
 sort: 2232
 artist_no: 51
 artist: Frank Stella
+series: Purple Series
 title: Charlotte Tokayer
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: FS72-447
+  sequence_number: "373"
+nga_accession:
+- "1985.47.224"
+specifications: 1-color lithograph
+colors_or_sequence: 1. silver purple (stone)
+dimensions: 40.6 x 55.9 cm (16 x 22 in.)
+notes_on_dimensions: null
+weight: null
+support: Zerkall Copperplate deluxe
+edition: 100 plus 9 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Richard Ewen assisted by Daniel Freeman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0077/00771012.jpg
+  count: 1
 source:
   pdf_index: page 75
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2232

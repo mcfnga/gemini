@@ -1,11 +1,45 @@
 catnum: "7.35"
-status: draft-pdf
+status: draft-archive
 sort: 108
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: I Dreamed I Found a Red Ruby
 dates:
+  start: "1986"
+  signature: "1986"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: JB86-2130
+  sequence_number: "1277"
+nga_accession: []
+specifications: Edition sculpture in red acrylic with electric light fixture and motor
+colors_or_sequence: null
+dimensions: 58.4 x 57.1 x 57.1 cm (23 x 22 1/2 x 22 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 25 plus 6 AC, RTP, SC, 2 P
+collaboration:
+  supervision: 'Collaboration and Supervision: Ronald McPherson, Manny Silverman'
+  experimentation_development: Cliff Culver, Ronald McPherson, Manny Silverman
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Cliff Culver, Manny Silverman
+fabrication_notes: A 3/16 in. red acrylic sheet was cut to shapes using a wooden template as a guide.
+  All of the pieces were glued together and the acrylic was buffed and polished.
+remarks: The electronic light fixture was made with computerized components and strobe lights to enable
+  the light in the sculpture to fade in and out. A motor attached to the sculpture moves it in a circular
+  motion. In addition to the signature and edition number, each sculpture is numbered consecutively with
+  a 7-digit "Borofsky number," conceived by the artist and utilized in many of his Gemini works. Borofsky
+  numbers 2998635 through 2998669 are associated with this edition. Collaboration will continue until
+  all sculptures are fabricated.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0005/00051005.jpg
+  count: 1
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=108

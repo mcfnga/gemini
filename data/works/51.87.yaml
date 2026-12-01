@@ -1,11 +1,43 @@
 catnum: "51.87"
-status: draft-pdf
+status: draft-archive
 sort: 2237
 artist_no: 51
 artist: Frank Stella
+series: Race Track Series
 title: Los Alamitos
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: FS72-5017
+  sequence_number: "378"
+nga_accession:
+- "1981.83.14"
+specifications: 11-color screenprint
+colors_or_sequence: (screen - polyester photo) 1. blue green line, 2. orange line, 3. blue line, 4. green
+  line, 5. red orange line, 6. yellow line, 7. purple flat, 8. gray flat, 9. black flat, 10. blue flat,
+  11. green flat
+dimensions: 51.4 x 203.5 cm (20 1/4 x 80 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Gemini Rag Board
+edition: 75 plus 9 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Robert Dressen assisted by Bruce Walker, Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0077/00771017.jpg
+  count: 1
 source:
   pdf_index: page 75
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2237

@@ -1,11 +1,49 @@
 catnum: "7.1"
-status: draft-pdf
+status: draft-archive
 sort: 74
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Man with a Briefcase
 dates:
+  start: "1981"
+  signature: "1982"
   publication: "1982"
+  notes: Works in this edition were signed as fabricated.
+gemini:
+  work_number: JB81-2079
+  sequence_number: "1025"
+nga_accession: []
+specifications: Cut-out aluminum
+colors_or_sequence: null
+dimensions: 226.7 x 90.2 cm (89 1/4 x 35 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 15 plus 6 AC, 2 CTC, SC, 2 GEL, NGA
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: Ronald McPherson, Michael Schafsma
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Ernie Garcia, Ronald McPherson, Robert Sexton
+fabrication_notes: Projecting a smaller sketch drawn on transparent Mylar, the artist drew the shape as
+  desired onto a piece of wood. This wooden negative (essentially the same as the completed metal sculpture)
+  became the template for the aluminum piece. First the shape was roughly cut out of a sheet of 89 1/4"
+  x 35 1/2" x 1/4" aluminum using a jig saw. It was refined precisely , following the artist's drawn line
+  by laying the template beneath the aluminum and using a router with a ball-bearing guide. The surface
+  of the aluminum was lightly sanded, leaving some of the natural oxidation, and then coated with an acrylic
+  wax emulsion. Holes were drilled at the top and two wires were attached, held securely in place with
+  set screws.
+remarks: Two color trial copies are painted black. The artist's signature is stamped into the lower right
+  area of the sculpture. In addition to the signature and the edition number, each sculpture was numbered
+  consecutively with a 7-digit "Borofsky number," conceived by the artist and utilized in many of his
+  Gemini works. Borofsky numbers 2783740 through 2783766 are associated with this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0003/00031011.jpg
+  count: 1
 source:
   pdf_index: page 3
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=74

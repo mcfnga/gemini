@@ -1,11 +1,61 @@
 catnum: "28.266"
-status: draft-pdf
+status: draft-archive
 sort: 942
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: The Seine
 dates:
+  start: "2002"
+  signature: "2005"
   publication: "2005"
+  notes: null
+gemini:
+  work_number: EK02-1486H
+  sequence_number: "2040"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 114.9 x 81.3 cm (45 1/4 x 32 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white 300 gram
+edition: 25 plus 8 AP, TP, RTP, PP II, 2 GEL, 8 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Beaumont Buck, Carmen Schilaci
+  edition_printing: Beaumont Buck, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: 'Kelly’s Rivers project dates to 2002, when Gemini sent 4 x 6-inch black-and-white cards to the
+  artist. The cards were from rejected and cut-up impressions of Black (EK01-1470). Kelly proposed changing
+  the scale of the imagery for new prints. Through examination of the two Mylars that went into the making
+  of Black, small portions of them were identified as the basis for the 4 x 6-inch cards and then subsequently
+  isolated and enlarged. The River (EK02-1486) and The River (State) (EK02-1486A) were the first publications
+  to result from Kelly’s work with the cut-up cards. Although printed on one single sheet of 40 x 109-inch
+  paper, the imagery of both visually appears to be divided into four panels. For each of these four “panels,”
+  three lithographic plates were made and printed on top of one another: two plates made from the enlarged
+  4 x 6-inch card imagery and a third hybrid plate, created in order to enrich printings from the other
+  two plates and made by isolating only the areas where the two image-plates overlapped. Thus, twelve
+  plates total, put through the press in sequential printings, were used. Kelly’s examination of the printing
+  elements used in the making of the The Rivers (EK02-1486) and The River (State) (EK02-1486A) inspired
+  him to create a series of traditional lithographs on paper. These eight lithographs (EK02-1486B through
+  EK02-1486I) result from separate and individual printing of the eight enlarged texture plates, based
+  on the 4 x 6-inch cards of rejected and cut-up impressions of Black (EK01-1470). Kelly conceived River
+  II (EK02-1486J) as he was studying proofs for The River. Two nearly identical versions of just the first
+  printing runs of The River—that is, a single 40 x 109-inch sheet of paper with four image panels—had
+  been shipped to Kelly for the purpose of paper selection. The artist pinned these proofs to his studio
+  walls, stacking one above the other, in order to see how they related. Liking the combination that resulted
+  from the stacked proofs, Kelly decided that a 2-panel-tall by 4-panel-wide artwork should be made and
+  mounted onto aluminum. The images in the first printing runs of The River that went into the making
+  of River II are, from left to right: The Seine, The Mississippi, The Thames, and The Nile. The bottom
+  panel of The Seine is upside down due to a printing error in the proof sent to Kelly, but he decided
+  to incorporate the inversion into the final work.'
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 32
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=942

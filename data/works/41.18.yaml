@@ -1,11 +1,43 @@
 catnum: "41.18"
-status: draft-pdf
+status: draft-archive
 sort: 1583
 artist_no: 41
 artist: Robert Rauschenberg
+series: Stoned Moon Series
 title: Shell
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: RR69-273
+  sequence_number: "161"
+nga_accession:
+- "1991.74.254"
+specifications: 2-color lithograph
+colors_or_sequence: (stone) 1. transparent brown, 2. pink
+dimensions: 81.6 x 66.0 cm (32 1/8 x 26 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches J. Perrigot, Special MBM watercolor
+edition: 70 plus 7 AP, 3 TP, RTP, PP II, 3 GEL, RRF , C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Timothy Isham assisted by Ronald Adams
+  edition_production: null
+fabrication_notes: null
+remarks: Artists proofs are designated AP and AP I through AP VI. The Robert Rauschenberg Foundation impression
+  consists of the first printing with additions hand-drawn by the artist. According to the documentation
+  sheet, one proof consists of the first printing with additions in the artist's hand. However, the specific
+  print is not indicated.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0092/00921018.jpg
+  count: 1
 source:
   pdf_index: page 53
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1583

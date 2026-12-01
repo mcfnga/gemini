@@ -1,11 +1,42 @@
 catnum: "7.30"
-status: draft-pdf
+status: draft-archive
 sort: 103
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Foot Prints (Right)
 dates:
+  start: "1985"
+  signature: "1985"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: JB85-5166R
+  sequence_number: "1265"
+nga_accession:
+- "1989.55.4"
+specifications: 2-color screenprint
+colors_or_sequence: 1. black (screen - photo), 2. black (screen - photo)
+dimensions: 175.3 x 119.4 cm (69 x 47 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 35 plus 8 AP, RTP, PPII, 3 GEL, SP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Alan Cheung, Kenneth Farley, Alan Holoubek, Serge Lozingot, Anthony Zepeda
+  edition_printing: James McGowan, Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: Each print was numbered with a 7-digit "Borofsky number," conceived by the artist and utilized
+  in many of his Gemini works. Odd Borofsky numbers 2985251 through 2985347 are associated with this edition.
+  No cancellation proof exists. The screen was washed out at completion of edition printing.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0004/00041020.jpg
+  count: 1
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=103

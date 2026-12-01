@@ -1,11 +1,41 @@
 catnum: "7.62"
-status: draft-pdf
+status: draft-archive
 sort: 135
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Cross Head
 dates:
+  start: "1989"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB89-3151
+  sequence_number: "1472"
+nga_accession:
+- "2000.177.6"
+specifications: 5-color etching and screenprint
+colors_or_sequence: 1. standard black (copper - photogravure etching), 2. white (screen - white on stones),
+  3. white (screen - X image), 4. white (screen - X image), 5. white (screen - X image)
+dimensions: 132.1 x 100.3 cm (52 x 39 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 32 plus 8 AP, RTP, PPII, 3 GEL, 1 SP, 1 C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Kenneth Farley, Mark Mahaffey, Kyle Militzer
+  edition_printing: Kenneth Farley, Kyle Militzer
+  edition_production: null
+fabrication_notes: null
+remarks: No Borofsky number is associated with this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0006/00061012.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=135

@@ -1,11 +1,49 @@
 catnum: "31.81"
-status: draft-pdf
+status: draft-archive
 sort: 1054
 artist_no: 31
 artist: Roy Lichtenstein
+series: Paintings Series
 title: Painting in Gold Frame
 dates:
+  start: "1983"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: RL83-1085
+  sequence_number: "1145"
+nga_accession:
+- "1986.90.20"
+specifications: 14-color woodcut, lithograph, screenprint, and collage
+colors_or_sequence: 1. yellow (aluminum - tusche wash transfer drawing), 2. pink (aluminum - tusche wash
+  transfer drawing), 3. blue/yellow (aluminum - tusche wash transfer drawing), 4. yellow/orange (aluminum
+  - photo flat), 5. pink (aluminum - photo flat), 6. gray (aluminum - tusche wash transfer drawing), 7.
+  light green (aluminum - tusche wash transfer drawing), 8. white (aluminum - tusche wash transfer drawing),
+  9. blue/green (woodblock - 12-ply), 10. black (wood block - 11-ply), 11. gold (screen), 12. gold foil
+  (collage)
+dimensions: 117.5 x 91.4 cm (46 1/4 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, SP, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Krystine Graziano, Michael Harrigan, Alan Holoubek, Serge Lozingot,
+    Ronald McPherson, James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Serge Lozingot, Ronald McPherson, Chris Sukimoto
+  edition_production: null
+fabrication_notes: All wood blocks were Baltic Birch. For the 12th printing, the gold foil, 2 mil clear
+  Mylar was coated with acrylic pressure-sensitive adhesive and then a release paper. Using a hot-stamping,
+  metallic foil was rolled onto the Mylar. The foil was then die-cut, hand-applied and run through the
+  litho press.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431012.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1054

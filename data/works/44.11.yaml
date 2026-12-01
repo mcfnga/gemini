@@ -1,11 +1,44 @@
 catnum: "44.11"
-status: draft-pdf
+status: draft-archive
 sort: 1862
 artist_no: 44
 artist: Susan Rothenberg
+series: null
 title: Uncorked
 dates:
+  start: "2002"
+  signature: "2003"
   publication: "2003"
+  notes: null
+gemini:
+  work_number: SR02-1496
+  sequence_number: "1942"
+nga_accession: []
+specifications: 2-color lithograph and screenprint
+colors_or_sequence: 1. black (aluminum), 2. black (screen)
+dimensions: 61.0 x 55.9 cm (24 x 22 in.)
+notes_on_dimensions: null
+weight: null
+support: Lenderink Cork mounted on Rives BFK tan
+edition: 58 plus 10 AP, 3 TP, 6 CTP, RTP, PP II, 2 GEL, 8 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, Minyoung Park, James Reid, Jennifer Turner
+  edition_printing: Xavier Fumat, Richard Kaz, Carmen Schilaci
+  edition_production: null
+fabrication_notes: The cork support utilized in this edition was created by Gemini G.E.L., in cooperation
+  with Lenderink Inc., a manufacturer of specialty papers. In the original formulation, cork was applied
+  to a thin, non-archival support. For the present project, an archival sheet was developed wherein cork
+  was laminated to a a sheet of Rives BFK tan 250 gram paper using an acrylic heat-set membrane.
+remarks: Trial proof 3 is on Lenderink Cork mounted on Rives BFK white paper. Color trial proof 1 is on
+  Japanese Cork; color trial proof 6 is on Arches Cover paper. Color trial proofs 2 through 4 are on Lenderink
+  Cork mounted on Rives BFK white paper. The cancellation proof is on Rives BFK white paper.
+copyright_line: © 2011 Susan Rothenberg / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 63
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1862

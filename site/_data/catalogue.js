@@ -15,6 +15,22 @@ const readYamlDir = (dir) =>
         .map((f) => ({ ...yaml.load(fs.readFileSync(path.join(dir, f), "utf8")), _file: path.relative(ROOT, path.join(dir, f)) }))
     : [];
 
+
+// How the archived texts were organised on the original site. Photo pages (*fs) and the old
+// home and search pages are kept, so links to them work, but are not listed.
+// Artwork thumbnails in the essays pointed at the retired media.nga.gov/gemini server; the
+// catalogue number at the end of the caption, e.g. "(9.9)", says which entry they show.
+const OLD_ARTWORK_IMG = /!\[([^\]]*?\((\d+(?:\.\d+)+)\)[^\]]*)\]\(https?:\/\/media\.nga\.gov\/gemini\/[^)]+\)/g;
+const TEXT_GROUPS = [["intro", "Introduction"], ["essay", "Essay"], ["glossary", "Glossaries"], ["about", "About the catalogue"]];
+function textPlace(slug) {
+  const num = (s) => Number((s.match(/(\d+)$/) || [0, 1])[1]);
+  if (/fs$/.test(slug) || slug === "home" || slug === "search") return { group: "hidden", groupOrder: 99, order: 0 };
+  if (/^overview/.test(slug) || slug === "guide") return { group: "intro", groupOrder: 0, order: { overview: 1, overview2: 2, guide: 3 }[slug] ?? 9 };
+  if (/^essay\d*$/.test(slug)) return { group: "essay", groupOrder: 1, order: num(slug) };
+  if (/^gloss/.test(slug)) return { group: "glossary", groupOrder: 2, order: slug === "glossimp" ? 99 : num(slug) };
+  return { group: "about", groupOrder: 3, order: slug === "copy" ? 99 : num(slug) };
+}
+
 const catSort = (a, b) => {
   const x = String(a).split(".").map(Number), y = String(b).split(".").map(Number);
   for (let i = 0; i < Math.max(x.length, y.length); i++) {
@@ -105,6 +121,7 @@ export default function () {
       }).sort((a, b) => (a.dates?.publication || "").localeCompare(b.dates?.publication || "") || a.artist.localeCompare(b.artist))
     : [];
 
+  const workByCat = new Map(works.map((w) => [w.catnum, w]));
   // Essays, guide, glossary, credits (imported from the archive, Markdown with front matter)
   const textDir = path.join(ROOT, "data/content");
   const texts = fs.existsSync(textDir)
@@ -113,9 +130,20 @@ export default function () {
         const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
         const front = m ? yaml.load(m[1]) : {};
         const slug = f.replace(/\.md$/, "");
-        return { slug, url: `/texts/${slug}/`, ...front, html: md.render(m ? m[2] : raw) };
-      })
+        const body = (m ? m[2] : raw).replace(OLD_ARTWORK_IMG, (all, alt, catnum) => {
+          const w = workByCat.get(catnum);
+          if (!w) return `*${alt}*`;
+          if (config.images === "nga-iiif" && w.image) {
+            const max = Math.min(400, w.image.maxpixels || 400);
+            return `[![${alt}](${w.image.iiif}/full/!${max},${max}/0/default.jpg)](${w.url})`;
+          }
+          return `[${alt}](${w.url})`;
+        });
+        return { slug, url: `/texts/${slug}/`, ...front, ...textPlace(slug), html: md.render(body) };
+      }).sort((a, b) => a.groupOrder - b.groupOrder || a.order - b.order)
     : [];
+  const textGroups = TEXT_GROUPS.map(([key, label]) => ({ key, label, texts: texts.filter((t) => t.group === key) }))
+    .filter((g) => g.texts.length);
 
   const stats = {
     works: works.length,
@@ -129,5 +157,5 @@ export default function () {
     lastYear: years.filter((y) => y.year !== "undated").slice(-1)[0]?.year,
   };
 
-  return { works, artists, years, candidates, texts, stats };
+  return { works, artists, years, candidates, texts, textGroups, stats };
 }

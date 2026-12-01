@@ -1,11 +1,43 @@
 catnum: "21.10"
-status: draft-pdf
+status: draft-archive
 sort: 412
 artist_no: 21
 artist: Philip Guston
+series: null
 title: Studio Forms
 dates:
+  start: "1979"
+  signature: "1980"
   publication: "1980"
+  notes: null
+gemini:
+  work_number: PG79-921
+  sequence_number: "877"
+nga_accession:
+- "1988.74.42"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - litho crayon and rubbing ink transferred from decal paper)
+dimensions: 81.3 x 108.0 cm (32 x 42 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 100 plus 19 AP, RTP, PPII, 2 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Anthony Zepeda
+  edition_printing: Christine Fox, Richard Garst, Martin Klein
+  edition_production: null
+fabrication_notes: null
+remarks: Philip Guston died on June 7, 1980, which was after signing the right to print proof and the
+  100 edition prints but prior to signing the 26 proofs and the documentation sheet. On September 17,
+  1981, the proofs were numbered by Gemini and embossed with an estate stamp authorized by Guston's widow,
+  Musa. The cancellation proof is on Arches 88 paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0017/00171017.jpg
+  count: 1
 source:
   pdf_index: page 14
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=412

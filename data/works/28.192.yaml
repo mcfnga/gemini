@@ -1,11 +1,42 @@
 catnum: "28.192"
-status: draft-pdf
+status: draft-archive
 sort: 868
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Jack I
 dates:
+  start: "1986"
+  signature: "1990"
   publication: "1990"
+  notes: null
+gemini:
+  work_number: EK88-1186
+  sequence_number: "1426"
+nga_accession:
+- "2000.177.29"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - photo)
+dimensions: 119.4 x 95.2 cm (47 x 37 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 35 plus 8 AP, TP, RTP, PP II, 3 GEL, SP 9, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Diana Kingsley, Mark Mahaffey, Ryu Okabayashi, James Reid, Claudio Stickar
+  edition_printing: Mary Kenneally, Mark Mahaffey
+  edition_production: null
+fabrication_notes: The photographic image was altered on an office photocopier from a Polaroid original.
+  The photographic element was printed from a positive working photo lithographic plate.
+remarks: 1/50 through 10/50 are signed "B/D EK" as part of a set of four also including EK88-1185, EK88-1187,
+  and EK88-1188.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0037/00371016.jpg
+  count: 1
 source:
   pdf_index: page 29
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=868

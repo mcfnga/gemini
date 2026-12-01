@@ -1,11 +1,47 @@
 catnum: "18.41"
-status: draft-pdf
+status: draft-archive
 sort: 349
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Generated
 dates:
+  start: "1981"
+  signature: "1982"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: SF81-1032
+  sequence_number: "1048"
+nga_accession:
+- "1988.74.30"
+- "1988.74.31"
+specifications: 2-panel, 8-color lithograph
+colors_or_sequence: '(aluminum) 1. left panel: transparent chrome yellow (plate I); 2. right panel: stone
+  yellow (plate I); 3. right panel: chrome yellow (plate D); 4. left panel: stone permanent yellow (plate
+  D); 5. right panel: transparent chrome yellow (plate K); 6. left panel: stone yellow (plate K); 7. right
+  panel: stone permanent yellow (plate J), 8. left panel: chrome yellow (plate J)_x000b_'
+dimensions: 102.9 x 154.9 cm (40 1/2 x 61 in.)
+notes_on_dimensions: null
+weight: null
+support: HMP Koller handmade white
+edition: 40 plus 8 AP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Alan Holoubek, Yasutoshi Ishibashi, Serge Lozingot, James Reid
+  edition_printing: Krystine Graziano, Alan Holoubek, Yasutoshi Ishibashi, Anthony Zepeda
+  edition_production: null
+fabrication_notes: 11 printing elements identified as A-K were drawn for use in this edition and SF81-1033.
+  Selected elements were utilized in both editions. The aluminum plates were created with tusche transfer
+  drawing.
+remarks: The cancellation proof is printed on Arches Cover paper.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0015/00151003.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=349

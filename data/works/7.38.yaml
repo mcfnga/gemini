@@ -1,11 +1,45 @@
 catnum: "7.38"
-status: draft-pdf
+status: draft-archive
 sort: 111
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Foot Print in Copper (Right)
 dates:
+  start: "1986"
+  signature: "1989"
   publication: "1989"
+  notes: The work is signed 1986-1989.
+gemini:
+  work_number: JB86-2133R
+  sequence_number: "1276"
+nga_accession: []
+specifications: Photoetched copper plate
+colors_or_sequence: null
+dimensions: 174.6 x 71.1 x 0.5 cm (68 3/4 x 28 x 3/16 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 18 plus 4 AP, RTP, GEL, SC
+collaboration:
+  supervision: Kenneth Farley, Anthony Zepeda
+  experimentation_development: Kenneth Farley, Anthony Zepeda
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Kenneth Farley, Victor Lozano, Anthony Zepeda
+fabrication_notes: The sheet copper was cleaned and prepared for printing. It was then printed with a
+  photoscreenprint image of the artist's footprint in acid-resist ink. After the resist was completely
+  baked on, the copper plate was immersed in an acid bath and etched. When the plate was removed from
+  the acid, a patina was applied to the etched impression.
+remarks: The artist's signature, edition number, Gemini chop, and a 7-digit "Borofsky number" were stamped
+  into each of the copper plates. Odd Borofsky numbers 2996243 through 2996289 are associated with this
+  edition. Even numbers were assigned to the companion plates Foot Print in Copper (Left). The "Borofsky
+  number" was conceived by the artist and is utilized in many of his Gemini works.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0005/00051007.jpg
+  count: 1
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=111

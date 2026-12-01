@@ -1,11 +1,40 @@
 catnum: "47.121"
-status: draft-pdf
+status: draft-archive
 sort: 2039
 artist_no: 47
 artist: Richard Serra
+series: null
 title: T.E. Double Causality
 dates:
+  start: "2000"
+  signature: "2001"
   publication: "2001"
+  notes: 9/12 and 10/12 were signed in 2001; all other prints were signed in 2002.
+gemini:
+  work_number: RS00-3307
+  sequence_number: "1863"
+nga_accession: []
+specifications: 2-color lithograph and etching
+colors_or_sequence: 1. black (aluminum), 2. black (copper), 3. transparent 5103 flat (sprayed onto entire
+  surface)
+dimensions: 151.8 x 121.3 cm (59 3/4 x 47 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin white 850 gram
+edition: 12 plus 4 AP, RTP, PP II, 2 GEL, 3 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Minyoung Park, James Reid, Carmen Schilaci, Maureen M. Staley
+  edition_printing: Xavier Fumat, Maureen M. Staley
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 68
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2039

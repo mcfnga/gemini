@@ -1,11 +1,42 @@
 catnum: "16.1"
-status: draft-pdf
+status: draft-archive
 sort: 291
 artist_no: 16
 artist: Mark di Suvero
+series: null
 title: Untitled
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: MdS72-2035
+  sequence_number: "391"
+nga_accession:
+- "1986.90.6"
+specifications: 5-piece edition sculpture of torch-cut steel
+colors_or_sequence: null
+dimensions: 25.4 x 20.3 x 5.1 cm (10 x 8 x 2 in.)
+notes_on_dimensions: The configuration of the edition sculpture is variable and many sizes are possible.
+  The listed dimensions represent the sculpture in its most compact arrangement, fit together like a puzzle.
+weight: 25 lb.
+support: null
+edition: "250"
+collaboration:
+  supervision: Jeff Sanders, Kenneth Tyler assisted by Gary Reams
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Jeff Sanders, Kenneth Tyler assisted by Gary Reams
+fabrication_notes: Made from 2-inch thick steel plate.
+remarks: Signature, edition number, chop, and copyright were stamped into the steel. The templates used
+  for the automatic torch-cutters were destroyed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0085/00851003.jpg
+  count: 1
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=291

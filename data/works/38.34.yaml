@@ -1,11 +1,42 @@
 catnum: "38.34"
-status: draft-pdf
+status: draft-archive
 sort: 1496
 artist_no: 38
 artist: Claes Oldenburg
+series: The Soft Screw
 title: Soft Screw
 dates:
+  start: "1974"
+  signature: "1975"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: CO74-2037
+  sequence_number: "705"
+nga_accession:
+- "1981.5.133"
+specifications: Cast elastomeric urethane edition sculpture with mahogany base
+colors_or_sequence: null
+dimensions: 116.2 x 29.5 cm (45 3/4 x 11 5/8 in.)
+notes_on_dimensions: The mahogany base measures 2 1/4 (high) x 14 5/8 in. (diameter).
+weight: null
+support: null
+edition: 24 plus 3 AC, SP, 3 PC
+collaboration:
+  supervision: Jeffrey Sanders
+  experimentation_development: Jeffrey Sanders
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Roger Goossens, Pete Hoefer, John Micon, Jeffrey Sanders, Herbert Tompkins
+fabrication_notes: A prototype for a screw sculpture was made that provided the basis for a mold for the
+  soft screws. The identifications were part of the mold and the edition number was changed each time
+  a sculpture was approved.
+remarks: The mold was destroyed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0090/00901004.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1496

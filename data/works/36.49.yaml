@@ -1,11 +1,45 @@
 catnum: "36.49"
-status: draft-pdf
+status: draft-archive
 sort: 1430
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: All Thumbs Holding Hands
 dates:
+  start: "1998"
+  signature: "1998"
   publication: "1998"
+  notes: null
+gemini:
+  work_number: BN98-1417
+  sequence_number: "1751"
+nga_accession:
+- "2000.177.45"
+specifications: 1-color lithograph with hand-cut collage
+colors_or_sequence: 1. black (ball-grained plate)
+dimensions: 56.5 x 76.2 cm (22 1/4 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Gravure
+edition: 30 plus 8 TP, RTP, PP II, 3 GEL, 5 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid, Aaron Turner, Matthew Jackson
+  edition_printing: Matthew Jackson, Aaron Turner
+  edition_production: null
+fabrication_notes: The image of the 2 hands was printed from a ball-grained lithographic plate drawn directly
+  by the artist. Upon completion of the printing, a template was used for cutting the outline of both
+  hands, as well as for removing the right hand from the print and reattaching it to its final location.
+  Nauman then made the final assembly of the interwoven fingers, thus giving the print its unique dimension.
+  The piece was completed by attaching a second sheet of Lana Gravure, which is the same paper used for
+  the print, to the back.
+remarks: null
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 48
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1430

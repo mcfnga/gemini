@@ -1,11 +1,49 @@
 catnum: "41.51"
-status: draft-pdf
+status: draft-archive
 sort: 1616
 artist_no: 41
 artist: Robert Rauschenberg
+series: Cardbird Series
 title: Cardbird Door
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: RR71-2015
+  sequence_number: "261"
+nga_accession:
+- "1981.5.123"
+specifications: Edition sculpture of corrugated cardboard, Kraft paper, tape, wood, metal, with photo
+  offset lithograph and screenprint
+colors_or_sequence: null
+dimensions: 203.2 x 76.2 cm (80 x 30 in.)
+notes_on_dimensions: null
+weight: 33 lbs
+support: null
+edition: 25 plus 2 AC, 3 PC
+collaboration:
+  supervision: Jeffrey Sanders, Kenneth Tyler assisted by Timothy Isham, James Robie, Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Jeffrey Sanders, Kenneth Tyler assisted by Timothy Isham, James Robie, Jeffrey Wasserman
+fabrication_notes: The Cardbird door is composed of both single and double weight corrugated cardboard
+  boxes and fragments that were printed with screenprint and offset lithograph to match the originals
+  used by the artist. The hand-fabricated components were reinforced with wooden substructures that added
+  rigidity and strength before they were applied to a standard 30 in. hollow core door. The door faces
+  were covered with brown Kraft paper impregnated with casein glue and water. The printed reinforced components
+  were secured to the door with contact cement. The doors were equipped with invisible Soss hinges and
+  Schalge lock assemblies. Special fabricated aluminum hardware was constructed to support the hand-fashioned
+  oak doorknobs that were screenprinted.
+remarks: The signature, edition number, chop, and copyright are below the door handle.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0057/00571013.jpg
+  - d0057/00571014.jpg
+  count: 2
 source:
   pdf_index: page 54
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1616

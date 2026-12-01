@@ -1,11 +1,40 @@
 catnum: "38.28"
-status: draft-pdf
+status: draft-archive
 sort: 1490
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: 'Soft Toilet #1'
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: CO72-455
+  sequence_number: "413"
+nga_accession:
+- "1991.74.175"
+specifications: 2-color lithograph
+colors_or_sequence: 1. gray (aluminum), 2. black (stone)
+dimensions: 53.3 x 39.4 cm (21 x 15 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 75 plus 12 AP, 2 TP, RTP, PP II, 3 GEL, 3 CTP, WP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: The working proof and the color trial proofs are on Jeff Goodman Handmade paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0052/00521005.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1490

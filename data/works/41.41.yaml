@@ -1,11 +1,41 @@
 catnum: "41.41"
-status: draft-pdf
+status: draft-archive
 sort: 1606
 artist_no: 41
 artist: Robert Rauschenberg
+series: Stoned Moon Series
 title: Banner
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: RR69-299
+  sequence_number: "173"
+nga_accession:
+- "1991.74.250"
+specifications: 4-color lithograph
+colors_or_sequence: 1. transparent yellow (aluminum), 2. transparent magenta (aluminum), 3. opaque blue
+  (aluminum), 4. opaque blue (stone)
+dimensions: 138.4 x 91.4 cm (54 1/2 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 40 plus 6 AP, 5 TP, RTP, PP II, 3 GEL, RRF, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Timothy Huchthausen assisted by Andrew Vlady
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0057/00571004.jpg
+  count: 1
 source:
   pdf_index: page 54
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1606

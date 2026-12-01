@@ -1,11 +1,43 @@
 catnum: "39.30"
-status: draft-pdf
+status: draft-archive
 sort: 1563
 artist_no: 39
 artist: Ken Price
+series: null
 title: Ming
 dates:
+  start: "1998"
+  signature: "1998"
   publication: "1998"
+  notes: 1/25 through 20/25 were signed in 1998; 21/25 through 25/25 were signed in 1999; AC1/9 through
+    AC9/9, 2 GEL, and SP1/5 through SP5/5 were signed in 2000.
+gemini:
+  work_number: KP98-2184
+  sequence_number: "1768"
+nga_accession: []
+specifications: Fired and painted clay
+colors_or_sequence: null
+dimensions: 17.8 x 21.6 x 13.3 cm (7 x 8 1/2 x 5 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 25 plus 9 AP, 2 GEL, 5 SP
+collaboration:
+  supervision: Henry Takemoto, Happy Price, Ken Price
+  experimentation_development: Henry Takemoto, Happy Price, Ken Price
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Henry Takemoto, Happy Price, Ken Price
+fabrication_notes: 'Henry Takemoto made the molds and then cast and fired the pieces. Each was surfaced
+  and painted, then sanded and re-painted with transparent acrylic paint. The interior was coated with
+  an approximately 50/50 mix of Liquitex Mars black and Thalo blue, the exterior with Golden’s C.P. cadmium
+  deep red followed by a thinned Thalo blue Liquitex, and the face with a Thalo blue and white mixture.
+  For extra surface strength, Nova Color #205 Matte Varnish was used on the entire body except the face.'
+remarks: Henry Takemoto broke the mold, in effect canceling the edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 53
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1563

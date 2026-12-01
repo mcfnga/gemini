@@ -1,11 +1,45 @@
 catnum: "29.14"
-status: draft-pdf
+status: draft-archive
 sort: 970
 artist_no: 29
 artist: Edward Kienholz and Nancy Reddin Kienholz
-title: Bound Duck -Black
+series: Bound Duck Series
+title: Bound Duck-Black
 dates:
+  start: "1989"
+  signature: "1990"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: EdK89-2153
+  sequence_number: "1486"
+nga_accession: []
+specifications: Edition wall sculpture with screenprinting, acrylic, a cast aluminum object, a galvanized
+  steel air duct, a leather helmet, formica, and resin hand-applied by the artists
+colors_or_sequence: (screen on plexiglas) 1. black, 2. red, 3. black, 4. black, 5. white
+dimensions: 170.2 x 99.1 x 25.4 cm (67 x 39 x 10 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 25 plus 10 AP, RTP, 3 GEL, 3 SP
+collaboration:
+  supervision: Noah Kienholz, James Reid, Claudio Stickar
+  experimentation_development: Mary Kenneally, Noah Kienholz, Mark Mahaffey, James Reid, Phil Silverman,
+    Claudio Stickar
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Stanley Baden, Mardee Carter, Frank Grasso, Edward Kienholz, Nancy Reddin Kienholz,
+    Noah Kienholz, Kyle Militzer, Carlos Moreno
+fabrication_notes: The arm and duck were cast in a lost wax mold using poured aluminum. Other materials
+  included a fabricated frame and a shelf with black formica, a galvanized tin air duct, and a German
+  fighter helmet. Casting resin was hand-applied by the artists.
+remarks: The signature was written and rubber-stamped on the verso. The cancellation proof of the screenprint
+  image has not yet been pulled.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0039/00391013.jpg
+  count: 1
 source:
   pdf_index: page 33
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=970

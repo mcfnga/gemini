@@ -1,11 +1,41 @@
 catnum: "45.15"
-status: draft-pdf
+status: draft-archive
 sort: 1898
 artist_no: 45
 artist: Ed Ruscha
+series: World Series
 title: People Yawning
 dates:
+  start: "1982"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: ER82-1039
+  sequence_number: "1010"
+nga_accession:
+- "1988.74.141"
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum - litho crayon and litho pencil) 1. light blue, 2. medium blue, 3. dark
+  blue, 4. transparent blue
+dimensions: 63.5 x 120.7 cm (25 x 47 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 40 plus 11 AP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Michael Harrigan, Alan Holoubek, Yasutoshi Ishibashi, Chris Sukimoto
+  edition_printing: Krystine Graziano, Michael Harrigan, Alan Holoubek
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0067/00671016.jpg
+  count: 1
 source:
   pdf_index: page 64
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1898

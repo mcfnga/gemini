@@ -1,11 +1,41 @@
 catnum: "47.21"
-status: draft-pdf
+status: draft-archive
 sort: 1939
 artist_no: 47
 artist: Richard Serra
+series: null
 title: The Moral Majority Sucks
 dates:
+  start: "1981"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: RS81-1008
+  sequence_number: "971"
+nga_accession:
+- "1988.74.154"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - Korn's rubbing ink)
+dimensions: 133.3 x 154.9 cm (52 1/2 x 61 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 16 plus 5 AP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: James Reid, RIchard Garst, Chris Sukimoto
+  edition_printing: Michael Harrigan, Alan Holoubek, Yasutoshi Ishibashi, James Reid, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0069/00691009.jpg
+  count: 1
 source:
   pdf_index: page 65
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1939

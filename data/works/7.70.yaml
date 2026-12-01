@@ -1,11 +1,47 @@
 catnum: "7.70"
-status: draft-pdf
+status: draft-archive
 sort: 143
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Man With a Briefcase (A)
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB90-1252
+  sequence_number: "1482"
+nga_accession: []
+specifications: Woodcut on handmade paper with collage
+colors_or_sequence: 1. black (woodcut - background), 2. gray (woodcut - background), 3. white (woodcut
+  - background), 4. black (spray paint - figure)
+dimensions: 233.7 x 99.1 cm (92 x 39 in.)
+notes_on_dimensions: Dimensions vary due to the variations in the shrinkage of the handmade paper during
+  the drying process.
+weight: null
+support: La Paloma handmade
+edition: 35 plus 6 AP, 2 CTP, RTP, 2 GEL, SP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Julie Bach, John Fitzgerald, Kenneth Herrand, Ronald McPherson, Quin Roberts
+  edition_printing: Julie Bach, John Fitzgerald, Kenneth Herrand, Ronald McPherson, Quin Roberts
+  edition_production: null
+fabrication_notes: The man with a briefcase figure was cut out from a woodblock. The negative area of
+  the woodblock figure was sandblasted for a deep woodgrain texture and printed in intaglio as the background
+  of the piece. A spray-painted, hand-sculpted cast paper figure in black was collaged to the surface.
+  The background was printed with waterbase screen inks. The man with a briefcase figure was spray-painted
+  in black. Upon completion, each piece was mounted to a sheet of 1/2" Luan wood with acrylic adhesive
+  and framed in a 2" x 2" x 1/8" angled steel frame. The identification number and copyright information
+  was heat-stamped on the lower left verso.
+remarks: No Borofsky number is associated with this edition. The woodblock was destroyed as cancellation.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0006/00061019.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=143

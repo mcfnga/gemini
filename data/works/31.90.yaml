@@ -1,11 +1,51 @@
 catnum: "31.90"
-status: draft-pdf
+status: draft-archive
 sort: 1063
 artist_no: 31
 artist: Roy Lichtenstein
+series: Landscapes
 title: View from the Window
 dates:
+  start: "1985"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RL85-1121
+  sequence_number: "1257"
+nga_accession:
+- "2003.146.2"
+specifications: 40-color lithograph, woodblock, and screenprint
+colors_or_sequence: 1. sand/yellow (aluminum), 2. light green (aluminum), 3. medium red/medium green (aluminum),
+  4. Bocour blue/green (woodblock), 5. medium green/orange/light orange (woodblock), 6. blue/red/medium
+  red (woodblock), 7. black/blue (woodblock), 8. transparent black (screen), 9. transparent green (screen),
+  10. green (screen), 11. yellow (screen), 12. transparent light orange (screen), 13. light orange (screen),
+  14. transparent light orange (screen), 15. light orange (screen), 16. blue (screen), 17. blue (screen),
+  18. blue (screen), 19. blue (screen), 20. light blue (screen), 21. light blue (screen), 22. light blue
+  (screen), 23. light silver (screen), 24. silver (screen), 25. light silver (screen), 26. silver (screen),
+  27. transparent black (screen), 28. black (screen), 29. black (screen), 30. orange (screen), 31. red
+  (screen), 32. light blue (screen)
+dimensions: 202.1 x 85.2 cm (79 9/16 x 33 9/16 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, 3 GEL, 6 SP, C
+collaboration:
+  supervision: Alan Holoubek, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Margot Andrew, Totti D'Angelo, Krystine Graziano, Alan Holoubek, Ronald McPherson,
+    James McGowan, James Reid, Thomas Stubbs, Hope Weiss, Anthony Zepeda
+  edition_printing: Totti D'Angelo, Alan Holoubek, Ronald McPherson, James McGowan, Anthony Zepeda
+  edition_production: null
+fabrication_notes: Both the aluminum plates and the screens were created using powdered pigment with magna
+  medium applied to vellum, exposed in direct contact to positive photo plates and photo-sensitive screens.
+  The woodblocks were 5/8 in. 12-ply Finnish Birch.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441001.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1063

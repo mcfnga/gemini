@@ -1,11 +1,41 @@
 catnum: "22.14"
-status: draft-pdf
+status: draft-archive
 sort: 441
 artist_no: 22
 artist: Michael Heizer
+series: null
 title: Monotypes
 dates:
+  start: "1977"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: MH77-5
+  sequence_number: "797"
+nga_accession: []
+specifications: Series of 16 unique drawings inked through an open screen
+colors_or_sequence: null
+dimensions: 127.0 x 127.0 cm (50 x 50 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 16 unique works
+collaboration:
+  supervision: Edward Henderson
+  experimentation_development: The artist assisted by Edward Henderson, Anthony Zepeda
+  processing_proofing: null
+  edition_printing: null
+  edition_production: The artist assisted by Edward Henderson, James Webb, Anthony Zepeda
+fabrication_notes: The artist pushed screenprint inks and mineral spirits through an open screen.
+remarks: 'Cancellation is not applicable. 14 prints are identified on the reverse as #1 through #14 (illustrated
+  above). 2 prints are identified on the reverse as A and B (not illustrated).'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0019/00191012.jpg
+  - d0019/00191013.jpg
+  count: 2
 source:
   pdf_index: page 15
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=441

@@ -1,11 +1,59 @@
 catnum: "49.4"
-status: draft-pdf
+status: draft-archive
 sort: 2087
 artist_no: 49
 artist: Keith Sonnier
+series: Video Still Series
 title: Video Still Screen IV
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: KS73-5063
+  sequence_number: "486"
+nga_accession:
+- "1985.47.193"
+specifications: 4-color screenprint
+colors_or_sequence: (photo screen) 1. bronze, 2. silver, 3. red, 4. orange
+dimensions: 70.5 x 91.4 cm (27 3/4 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Polyester film and Arjomari
+edition: 50 plus 9 AP, RTP, PP II, 3 GEL, 6 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Robert Knisel assisted by Gary Reams
+  edition_production: null
+fabrication_notes: null
+remarks: 'Each print in this edition was a composite of four separately screened video images, each of
+  which was printed on a sheet of clear polyester film, with a backing sheet of Arjomari paper. Each layer
+  was assigned a position. When the small perforations in the lower right corner of the sheet were matched
+  on all three sheets, the print was in its correct position for framing. The following listing is a key
+  to the proper positioning of the layers that made up the individual impressions within the edition (top
+  to bottom and left to right), (R = red, B = bronze, O = orange, S = silver): group A: Gemini I (R, B,
+  O, S), Gemini II (S, R, B, O), Gemini III (O, S, R, B), RTP (B, O, S, R), AP I (R, O, S, B), AP II (R,
+  S, B, O), AP III (R, O, B, S), AP IV (B, S, O, R), AP V (B, R, O, S), AP VI (B, S, O, R), AP VII (O,
+  S, B, R), AP VIII (O, B, R, S), AP IX (O, S, R, B), PP II (S, O, B, R), 1/50 (S, B, O, R), 2/50 (S,
+  B, R, O); group B: 3/50 (O, B, R, S), 4/50 (S, O, B, R), 5/50 (R, S, O, B), 6/50 (B, R, S, O), 7/50
+  (O, R, S, B), 8/50 (O, S, B, R), 9/50 (O, R, B, S), 10/50 (B, S, R, S), 11/50 (B, O, R, S), 12/50 (B,
+  S, R, O), 13/50 (R, S, B, O), 14/50 (R, B, O, S), 15/50 (R, S, O, B), 16/50 (S, R, B, O), 17/50 (S,
+  B, R, O), 18/50 (S, B, O, R); group C: 19/50 (B, O, S, R), 20/50 (R, B, O, S), 21/50 (S, R, B, O), 22/50
+  (O, S, R, B), 23/50 (B, S, R, O), 24/50 (B, R, O, S), 25/50 (B, S, O, R), 26/50 (O, R, S, B), 27/50
+  (O, B, S, R), 28/50 (O, R, S, B)29/50 (S, R, O, B), 30/50 (S, O, B, R), 31/50 (S, R, B, O), 32/50 (R,
+  S, O, B), 33/50 (R, O, S, B), 34/50 (R, O, B, S); group D: 35/50 (B, R, S, O), 36/50 (O, B, R, S), 37/50
+  (S, O, B, R), 38/50 (R, S, O, B), 39/50 (B, S, O, R), 40/50 (B, O, R, S), 41/50 (B, S, R, O), 42/50
+  (R, O, S, B), 43/50 (R, B, S, O), 44/50 (R, O, S, B), 45/50 (S, O, R, B), 46/50 (S, R, B, O), 47/50
+  (S, O, B, R), 48/50 (O, S, R, B), 49/50 (O, R, S, B), 50/50 (O, R, B, S)'
+copyright_line: © 2011 Keith Sonnier / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0072/00721014.jpg
+  count: 1
 source:
   pdf_index: page 70
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2087

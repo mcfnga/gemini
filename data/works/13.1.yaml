@@ -1,11 +1,42 @@
 catnum: "13.1"
-status: draft-pdf
+status: draft-archive
 sort: 213
 artist_no: 13
 artist: Ronald Davis
+series: Cube Series
 title: Cube I
 dates:
+  start: "1969"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: RD71-2025
+  sequence_number: "267"
+nga_accession:
+- "1985.47.24"
+specifications: 5-color photo offset lithograph mounted on plastic with laminated Mylar overlay
+colors_or_sequence: (aluminum) 1. yellow, 2. orange, 3. blue, 4. green, 5. magenta
+dimensions: 76.2 x 101.6 cm (30 x 40 in.)
+notes_on_dimensions: null
+weight: null
+support: S.D. Warren
+edition: 100 plus 13 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ron Trnavsky assisted by Timothy Isham, James Robie, Jeff Sanders
+  edition_production: null
+fabrication_notes: All colors were printed on a 5-color offset printing press. Mylar and paper were laminated
+  to acrylonitrite butadiene styrene. Velcro tape hangers were then adhered to the back.
+remarks: Signature, edition number, chop, and copyright are on a label mounted on the back of the print.
+  All color corrections and printing were done under the direct supervision of the artist.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0008/00081016.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=213

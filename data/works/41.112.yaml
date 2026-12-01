@@ -1,11 +1,42 @@
 catnum: "41.112"
-status: draft-pdf
+status: draft-archive
 sort: 1677
 artist_no: 41
 artist: Robert Rauschenberg
+series: Romances
 title: Romances (Elysian)
 dates:
+  start: "1977"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: RR77-836
+  sequence_number: "761"
+nga_accession:
+- "1990.27.49"
+specifications: 4-color lithograph
+colors_or_sequence: 1. pink (aluminum - photo), 2. orange (stone - transfer from photo reproductions),
+  3. gray (stone - transfer from photo reproductions), 4. yellow (aluminum - litho crayon)
+dimensions: 99.7 x 75.2 cm (39 1/4 x 29 5/8 in.)
+notes_on_dimensions: Size may vary due to the deckle of the handmade paper.
+weight: null
+support: Arches Cover buff
+edition: 38 plus 12 AP, 3 TP, RTP, PP II, 3 GEL, 2 CI, C
+collaboration:
+  supervision: James Webb assisted by Mark Stock
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Serge Lozingot, Victor Schiro, Mark Stock, James Webb, Anthony
+    Zepeda
+  edition_printing: Mark Stock assisted by Edward Henderson, Serge Lozingot, Victor Schiro, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper and is signed by Mark Stock, the printer.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0060/00601013.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1677

@@ -1,11 +1,41 @@
 catnum: "50.12"
-status: draft-pdf
+status: draft-archive
 sort: 2149
 artist_no: 50
 artist: Saul Steinberg
+series: null
 title: Ten Women
 dates:
+  start: "1983"
+  signature: "1996"
   publication: "1997"
+  notes: null
+gemini:
+  work_number: ST83-3110
+  sequence_number: "1706"
+nga_accession:
+- "2006.120.9"
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper)
+dimensions: 57.8 x 70.5 cm (22 3/4 x 27 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 38 plus 8 AP, RTP, PPII, 2 GEL, 4 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Robert Meyer, Mark Mahaffey
+  edition_printing: Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 The Saul Steinberg Foundation / Artists Rights Society (ARS), New York; © Gemini
+  G.E.L. and the Artist
+images:
+  archive:
+  - d0082/00821020.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2149

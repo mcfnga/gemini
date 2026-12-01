@@ -1,11 +1,39 @@
 catnum: "38.14"
-status: draft-pdf
+status: draft-archive
 sort: 1476
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Red State Profile Airflow
 dates:
+  start: "1968"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: CO68-304A
+  sequence_number: "224"
+nga_accession: []
+specifications: Molded polyurethane relief over screenprinted Plexiglas in an aluminum frame
+colors_or_sequence: null
+dimensions: 81.3 x 162.6 x 5.1 cm (32 x 64 x 2 in.)
+notes_on_dimensions: The Plexiglas base for this work measures 34 x 79 x 24 in.
+weight: null
+support: null
+edition: Unique
+collaboration:
+  supervision: George Page, Jeff Sanders, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: null
+remarks: Signature, chop, and copyright are on a plate mounted on the base.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0051/00511013.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1476

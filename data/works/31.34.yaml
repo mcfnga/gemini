@@ -1,11 +1,45 @@
 catnum: "31.34"
-status: draft-pdf
+status: draft-archive
 sort: 1007
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Modern Head Relief
 dates:
+  start: "1969"
+  signature: null
   publication: "1970"
+  notes: null
+gemini:
+  work_number: RL70-2006
+  sequence_number: "247"
+nga_accession:
+- "1986.90.19"
+specifications: Brass edition sculpture
+colors_or_sequence: null
+dimensions: 61.0 x 45.1 x 1.9 cm (24 x 17 3/4 x 3/4 in.)
+notes_on_dimensions: null
+weight: "46"
+support: null
+edition: 100, 5 TP
+collaboration:
+  supervision: Kenneth Tyler, Jeff Sanders assisted by Dean Barlow, Pete Hoefer, Robert McCullough, John
+    Radcliffe, Don Takatsuka, Herbert Tomkins
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: A three-dimensional wood model was fabricated from the artist's original drawing. This
+  model was then transferred into a programmed milling tape that was used to program automatic milling
+  machines to cut the 1/4 in. brass pieces. After each component part was machine-profiled, they were
+  individually hand-broached and polished. Parts were assembled using pins and screws.
+remarks: The signature, edition number, chop, and copyright are on a copper plate on the back. The programmed
+  tape was destroyed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0041/00411001.jpg
+  count: 1
 source:
   pdf_index: page 34
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1007

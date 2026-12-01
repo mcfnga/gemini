@@ -1,11 +1,41 @@
 catnum: "2.36"
-status: draft-pdf
+status: draft-archive
 sort: 38
 artist_no: 2
 artist: Josef Albers
+series: White Embossings on Gray Series
 title: White Embossing on Gray XI
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: JA73-582
+  sequence_number: "558"
+nga_accession:
+- "1991.74.2"
+specifications: 1-color linecut with embossing
+colors_or_sequence: 1. gray (linecut), 2. embossing (aluminum - engraved)
+dimensions: 66.7 x 54.0 cm (26 1/4 x 21 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 72 plus 10 AP, RTP, PPII, 3 GEL, OP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: null
+  edition_production: Ronald McPherson
+fabrication_notes: null
+remarks: The documentation sheet lists no further information regarding the other proof.
+copyright_line: © 2011 The Josef and Anni Albers Foundation / Artists Rights Society (ARS), New York;
+  © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0083/00831003.jpg
+  count: 1
 source:
   pdf_index: page 2
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=38

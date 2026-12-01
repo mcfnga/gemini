@@ -1,11 +1,45 @@
 catnum: "41.92"
-status: draft-pdf
+status: draft-archive
 sort: 1657
 artist_no: 41
 artist: Robert Rauschenberg
+series: Hoarfrost Editions
 title: Plus Fours
 dates:
+  start: "1974"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RR74-689
+  sequence_number: "573"
+nga_accession:
+- "1991.74.268"
+specifications: Offset lithograph and screenprint transferred to fabric collage
+colors_or_sequence: null
+dimensions: 170.2 x 241.3 cm (67 x 95 in.)
+notes_on_dimensions: null
+weight: null
+support: Silk satin and silk chiffon
+edition: 28 plus 10 AP, 7 TP, RTP, PP II, 3 GEL, Master Proof, CI
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: 'Serge Lozingot assisted by Jim Carlson, Daniel Freeman; screenprinting: B. Hunter'
+  edition_printing: Serge Lozingot assisted by Jim Carlson, Daniel Freeman, Barbara Thomason
+  edition_production: null
+fabrication_notes: 'The master proof was assembled by the artist and became the guide for the printers''
+  right to print proof. The process sequence is as follows: 1. newspaper imagery and images of an oil
+  drip and the Grand Canyon printed in offset were transferred to silk chiffon, 2. newspaper imagery and
+  a building printed in offset were transferred to silk chiffon, 3. a screenprinted image of a hang glider
+  was transferred to silk satin, an image of buckets printed in offset was transferred to silk satin.
+  The holes at the four corners of each satin piece and at the top right and top left were machine-stitched.'
+remarks: Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0059/00591013.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1657

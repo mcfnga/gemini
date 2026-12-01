@@ -1,11 +1,45 @@
 catnum: "51.64"
-status: draft-pdf
+status: draft-archive
 sort: 2214
 artist_no: 51
 artist: Frank Stella
+series: Newfoundland Series
 title: Port aux Basques
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: FS70-360
+  sequence_number: "274"
+nga_accession:
+- "1979.75.5"
+specifications: 14-color lithograph and screenprint
+colors_or_sequence: 1. purple (aluminum), 2. dark blue (aluminum), 3. dark orange (aluminum), 4. red (aluminum),
+  5. light orange (aluminum), 6. magenta (aluminum), 7. peach (aluminum), 8. dark green (aluminum), 9.
+  light blue (aluminum), 10. brown (aluminum), 11. dark green (aluminum), 12. red (aluminum), 13. gray
+  blue (aluminum), 14. purple (screen)
+dimensions: 96.5 x 177.8 cm (38 x 70 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 58 plus 10 AP, 7 TP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: George Page, Andrew Vlady, Jeffrey Wasserman assisted by Robert Dressen
+  edition_production: null
+fabrication_notes: 'The first 12 colors were rolled in pairs and printed from the same plates: (1, 2),
+  (3, 4), (5, 6), (7, 8), (9,10), (11, 12).'
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0090/00901018.jpg
+  count: 1
 source:
   pdf_index: page 74
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2214

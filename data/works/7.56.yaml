@@ -1,11 +1,44 @@
 catnum: "7.56"
-status: draft-pdf
+status: draft-archive
 sort: 129
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: 31247**
 dates:
+  start: "1989"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB89-178
+  sequence_number: "1477"
+nga_accession:
+- "2000.177.21"
+specifications: Series of 31 unique 1-color screenprints
+colors_or_sequence: 1. black (screen)
+dimensions: 53.3 x 177.8 cm (21 x 70 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 31 unique prints, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Mark Kenneally, Mark Mahaffey, James Reid, Mark Schultz, Claudio
+    Stickar
+  edition_printing: Stanley Baden, Carmen Schilaci, Mark Schultz
+  edition_production: null
+fabrication_notes: null
+remarks: The image shows one of 31 unique prints. Each work is numbered consecutively with a 7-digit "Borofsky
+  number," conceived by the artist and utilized in many of his Gemini works. *Numbers in the title and
+  image change with each work in the edition. Borofsky numbers 3124727 through 3124757 are associated
+  with this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0006/00061006.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=129

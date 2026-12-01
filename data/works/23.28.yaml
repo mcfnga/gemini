@@ -1,11 +1,42 @@
 catnum: "23.28"
-status: draft-pdf
+status: draft-archive
 sort: 485
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Billy Wilder
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: DH76-765
+  sequence_number: "715"
+nga_accession:
+- "1991.74.62"
+specifications: 3-color lithograph
+colors_or_sequence: 1. black (stone - litho crayon), 2. yellow (aluminum), 3. red (aluminum)
+dimensions: 96.5 x 71.1 cm (38 x 28 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Okawara
+edition: 43 plus 11 AP, 3 TP, RTP, PPII, 2 SP, 4 GEL
+collaboration:
+  supervision: James Webb
+  experimentation_development: null
+  processing_proofing: James Webb, Mark Stock
+  edition_printing: James Webb, Anthony Zepeda assisted by Edward Henderson and Mark Stock
+  edition_production: null
+fabrication_notes: The image on stone was pulled first on Simpson Coated Label paper and then transferred
+  immediately to Okawara paper.
+remarks: Trial proof I is on Arches 88 paper. Trial proofs II and III are on Rives Lightweight paper.
+  No cancellation proof has been documented yet.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0022/00221004.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=485

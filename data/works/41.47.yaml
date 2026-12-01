@@ -1,11 +1,40 @@
 catnum: "41.47"
-status: draft-pdf
+status: draft-archive
 sort: 1612
 artist_no: 41
 artist: Robert Rauschenberg
+series: Stoned Moon Series
 title: Score
 dates:
+  start: "1969"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: RR69-307
+  sequence_number: "208"
+nga_accession:
+- "1985.47.161"
+specifications: 3-color lithograph
+colors_or_sequence: 1. pink (aluminum), 2. red (stone), 3. red (aluminum)
+dimensions: 66.0 x 49.5 cm (26 x 19 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 75 plus 16 AP, RTP, PP II, 3 GEL, RRF, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Timothy Huchthausen assisted by Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0057/00571009.jpg
+  count: 1
 source:
   pdf_index: page 54
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1612

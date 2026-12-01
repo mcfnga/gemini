@@ -1,11 +1,43 @@
 catnum: "39.10"
-status: draft-pdf
+status: draft-archive
 sort: 1543
 artist_no: 39
 artist: Ken Price
+series: Interior Series
 title: Lizard Cup
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: KP71-5008
+  sequence_number: "333"
+nga_accession:
+- "1983.71.28"
+specifications: 16-color screenprint
+colors_or_sequence: (screen) 1. light blue, 2. medium green, 3. light green, 4. dark green, 5. kelly green,
+  6. brown, 7. forest green, 8. brown, 9. coral, 10. red, 11. maroon, 12. light maroon, 13. flat black,
+  14. medium brown, 15. dark brown, 16. green black (photo - half tone)
+dimensions: 76.2 x 101.6 cm (30 x 40 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 75 plus 9 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Jeffrey Wasserman assisted by Robert Dressen, Richard Ewen
+  edition_production: null
+fabrication_notes: With the exception of the 16th screen, which was a photo linecut stencil made from
+  original art, all color screens were made from hand-cut stencils.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0054/00541012.jpg
+  count: 1
 source:
   pdf_index: page 52
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1543

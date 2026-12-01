@@ -1,11 +1,44 @@
 catnum: "51.3"
-status: draft-pdf
+status: draft-archive
 sort: 2153
 artist_no: 51
 artist: Frank Stella
+series: null
 title: Moultonboro
 dates:
+  start: "1967"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: FS67-112
+  sequence_number: "556"
+nga_accession:
+- "1981.5.265"
+specifications: 9-color lithograph and screenprint
+colors_or_sequence: 1. gray line (polyester screen - hand-cut lacquer stencil), 2. magenta (aluminum),
+  3. blue (aluminum), 4. green (aluminum), 5. dark blue (aluminum), 6. white (aluminum), 7. purple (aluminum),
+  8. transparent purple glaze (aluminum), 9. transparent blue glaze (aluminum)
+dimensions: 43.8 x 56.5 cm (17 1/4 x 22 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 300 gram
+edition: 100 plus 12 AP, 4 TP, RTP, PPII, 3 GEL, 8 CTP, C
+collaboration:
+  supervision: Ronald McPherson, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Daniel Freeman, Kenneth Tyler, Bruce Porter
+  edition_printing: Lithography by Daniel Freeman assisted by Robbin Geiger, Edward Henderson, Barbara
+    Thomason. Screenprinting by Jeffrey Wasserman.
+  edition_production: null
+fabrication_notes: null
+remarks: Color trial proof III is on Italia paper.
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0073/00731017.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2153

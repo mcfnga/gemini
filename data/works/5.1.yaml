@@ -1,11 +1,48 @@
 catnum: "5.1"
-status: draft-pdf
+status: draft-archive
 sort: 54
 artist_no: 5
 artist: Larry Bell
+series: null
 title: Assembled Relief
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: LB87-157
+  sequence_number: "1344"
+nga_accession:
+- "1991.74.4"
+specifications: Series of unique works with watercolor and vapor drawings on cast paper
+colors_or_sequence: null
+dimensions: 50.8 x 40.6 cm (20 x 16 in.)
+notes_on_dimensions: null
+weight: null
+support: Stephan Watson handmade
+edition: 109 unique works
+collaboration:
+  supervision: Stanley Grinstein
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: Larry Bell, Stephen Watson
+  edition_production: null
+fabrication_notes: Aluminum, silicon monoxide and/or quartz were wrapped around a filament inside a vacuum
+  chamber. The filament heated and melted the material into a vapor. The vapor spread out over the entire
+  chamber coating anything in it. The paper to be coated, which was clean in order for the vapor to stick
+  to the surface, was inserted into the chamber. There was no pigment in the vaporized materials. The
+  color came from the interference of the light of the vapor on the surface of the paper. Different colors
+  were achieved by the thickness of the vapor layers. The coating absorbs, transmits, and reflects light.
+  The various cast paper blanks allowed a great deal of spontaneous consideration, since each surface
+  was different and allowed the dispersal of light from the image to be varied throughout the series.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0003/00031006.jpg
+  - d0003/00031005.jpg
+  count: 2
 source:
   pdf_index: page 2
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=54

@@ -1,11 +1,41 @@
 catnum: "28.68"
-status: draft-pdf
+status: draft-archive
 sort: 742
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Black Variation 1
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: EK74-676
+  sequence_number: "589"
+nga_accession:
+- "1985.47.81"
+specifications: 1-color lithograph and intaglio with debossing
+colors_or_sequence: 1. black (aluminum - from hand-cut negative), 2. light gray tone (intaglio - printed
+  from ball-grained aluminum), debossing (hand-cut plastic die - hand-burnished)
+dimensions: 106.7 x 86.4 cm (42 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 25 plus 11 AP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Robert Bigelow, Edward Henderson, Serge Lozingot, James Webb
+  edition_printing: Serge Lozingot assisted by Robert Bigelow, Ed Hamilton
+  edition_production: null
+fabrication_notes: null
+remarks: Cancellation was documented with EK73-644. The same element was used for that edition.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0032/00321005.jpg
+  count: 1
 source:
   pdf_index: page 25
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=742

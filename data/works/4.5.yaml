@@ -1,11 +1,46 @@
 catnum: "4.5"
-status: draft-pdf
+status: draft-archive
 sort: 44
 artist_no: 4
 artist: John Baldessari
+series: A French Horn Player, A Square Blue Moon, and Other Subjects
 title: Accordionist (with Crowd)
 dates:
+  start: "1991"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: JBA91-1270
+  sequence_number: "1609"
+nga_accession: []
+specifications: 25-color screenprint
+colors_or_sequence: 1. magenta (top section), 2. yellow (top section), 3. cyan (top section), 4. black
+  (top section), 5. magenta (lower section), 6. yellow (lower section), 7. cyan (lower section), 8. black
+  (lower section) 9. white (wash dot), 10. white (flat dot), 11. blue (wash dot), 12. gray (flat dot),
+  13. blue (flat dot), 14. orange (flat dot), 15. gray (wash dot), 16. blue (flat dot), 17. orange (flat
+  dot), 18. light gray (wash dot), 19. orange (wash dot), 20. yellow (flat dot), 21. green (flat dot),
+  22. red (flat dot), 23. magenta (flat dot), 24. black (flat dot), 25. light gray (flat dot), 26. magenta
+  (wash dot), 27. yellow (wash dot), 28. red (wash dot), 29. light gray (wash dot), 30. black (wash dot),
+  31. green (wash dot), 32. white (dot outlines), 33. TW 4103 Clearcoat
+dimensions: 120.3 x 101.3 cm (47 3/8 x 39 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 45 plus 8 AP, RTP, PPII, 3 GEL, 5 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Reid, Carmen Schilaci, Claudio Stickar
+  edition_printing: Jennifer Azzarone, Stanley Baden, James Reid, Stephanie Wagner
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled or signed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0003/00031002.jpg
+  count: 1
 source:
   pdf_index: page 2
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=44

@@ -1,11 +1,41 @@
 catnum: "31.102"
-status: draft-pdf
+status: draft-archive
 sort: 1075
 artist_no: 31
 artist: Roy Lichtenstein
+series: Interior Series
 title: La Sortie
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RL90-1221
+  sequence_number: "1500"
+nga_accession: []
+specifications: 6-color woodcut
+colors_or_sequence: (woodblock) 1. yellow, 2. medium red, 3. new light green, 4. X blue, 5. green, 6.
+  black (key block)
+dimensions: 148.6 x 205.7 cm (58 1/2 x 81 in.)
+notes_on_dimensions: null
+weight: null
+support: PTI 4-ply Museum Board
+edition: 60 plus 14 AP, RTP, 2 PP, 3 GEL, 6 SP, C
+collaboration:
+  supervision: Mark Mahaffey, James Reid
+  experimentation_development: null
+  processing_proofing: James Baughman, Margaret Parr, James Reid
+  edition_printing: Stanley Baden, James Baughman, Kenneth Farley, Mark Mahaffey, Karoline McKay, Kyle
+    Militzer, Carlos Moreno, Carmen Schilaci, Phil Silverman
+  edition_production: null
+fabrication_notes: The woodblocks were Baltic Birch.
+remarks: The cancellation proof is on Supra 88.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441012.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1075

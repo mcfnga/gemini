@@ -1,11 +1,40 @@
 catnum: "41.252"
-status: draft-pdf
+status: draft-archive
 sort: 1817
 artist_no: 41
 artist: Robert Rauschenberg and Darryl Pottorf
+series: Quattro Mani Marrakech
 title: Quattro Mani Marrakech II
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: DP/RR99-5270
+  sequence_number: "1850"
+nga_accession: []
+specifications: 22-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. black, 5. magenta, 6. yellow, 7. cyan,
+  8. black, 9. gray green, 10. gray blue, 11. green, 12. warm yellow, 13. gray green, 14. blue green,
+  15. black, 16. black, 17. gray blue, 18. orange, 19. brown, 20. warm gray, 21. red, 22. gray
+dimensions: 91.4 x 91.4 cm (36 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Lanaquarelle
+edition: 50 plus 10 AP, TP, RTP, PP II, 2 GEL, 11 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, Maureen M. Staley
+  edition_printing: Richard Kaz, Carmen Schilaci, Maureen M. Staley
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Rives BFK paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY; © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1817

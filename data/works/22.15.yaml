@@ -1,11 +1,41 @@
 catnum: "22.15"
-status: draft-pdf
+status: draft-archive
 sort: 442
 artist_no: 22
 artist: Michael Heizer
+series: Scrap Metal Drypoints
 title: 'Scrap Metal Drypoint #1'
 dates:
+  start: "1978"
+  signature: "1978"
   publication: "1978"
+  notes: null
+gemini:
+  work_number: MH78-3013
+  sequence_number: "822"
+nga_accession:
+- "1981.5.19"
+specifications: 1-color drypoint
+colors_or_sequence: 1. sepia (aluminum)
+dimensions: 90.8 x 215.9 cm (35 3/4 x 85 in.)
+notes_on_dimensions: null
+weight: null
+support: Uncalendered Arches 88
+edition: 15 plus 4 AP, RTP, PPII, 2 GEL, C
+collaboration:
+  supervision: Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Timothy Isham, Anthony Zepeda
+  edition_printing: Mark Stock, Anthony Zepeda
+  edition_production: null
+fabrication_notes: Scrap metal plates were cut into shapes specified by the artist and printed utilizing
+  existing surface corrosion and scratches.
+remarks: The cancellation proof has been pulled but not signed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0020/00201006.jpg
+  count: 1
 source:
   pdf_index: page 15
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=442

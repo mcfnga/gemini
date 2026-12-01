@@ -1,11 +1,42 @@
 catnum: "35.1"
-status: draft-pdf
+status: draft-archive
 sort: 1147
 artist_no: 35
 artist: Elizabeth Murray
+series: null
 title: Jump
 dates:
+  start: "1992"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: EM92-1320
+  sequence_number: "1573"
+nga_accession: []
+specifications: 2-panel, 6-color lithograph
+colors_or_sequence: '(aluminum) panel A/B: 1. red, 2. green, 3. pink; panel B/B: 4. red, 5. green, 6.
+  yellow'
+dimensions: 32.4 x 50.5 cm (12 3/4 x 19 7/8 in.)
+notes_on_dimensions: The above dimensions describe the overall diptych with 3/8 in. between panels. Each
+  panel is 12 3/4 x 9 3/4 in.
+weight: null
+support: St. Cuthberts Somerset white
+edition: 100 plus 18 AP, RTP, PP III, 3 GEL, 22 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Reid, Carmen Schilaci, Claudio Stickar
+  edition_printing: James Reid, Carmen Schilaci, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: The left side panel is signed A/B. The right side panel is signed B/B.
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive:
+  - d0089/00891011.jpg
+  count: 1
 source:
   pdf_index: page 39
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1147

@@ -1,11 +1,43 @@
 catnum: "35.28"
-status: draft-pdf
+status: draft-archive
 sort: 1334
 artist_no: 35
 artist: Elizabeth Murray
+series: null
 title: Body and Soul
 dates:
+  start: "2001"
+  signature: "2001"
   publication: "2001"
+  notes: null
+gemini:
+  work_number: EM01-1480
+  sequence_number: "1898"
+nga_accession: []
+specifications: 16-color lithograph and screenprint, hand cut and collaged
+colors_or_sequence: 1. green (aluminum), 2. green (aluminum), 3. magenta (aluminum), 4. magenta (aluminum),
+  5. blue (aluminum), 6. white flat over green (screen), 7. white flat over green (screen), 8. white flat
+  over magenta (screen), 9. blue (screen), 10. blue (screen), 11. magenta glaze (screen), 12. magenta
+  glaze (screen), 13. deep red (screen), 14. deep red (screen), 15. bright red (screen), 16. blue black
+  (screen)
+dimensions: 114.3 x 114.3 cm (45 x 45 in.)
+notes_on_dimensions: Size indicates mounted dimensions.
+weight: null
+support: Rives BFK white
+edition: 35 plus 8 AP, TP, 2 CTP, RTP, PP II, 2 GEL, 8 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Richard Kaz, Minyoung Park, James Reid, Amy Robinson
+  edition_printing: Richard Kaz, James Reid, Amy Robinson
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 45
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1334

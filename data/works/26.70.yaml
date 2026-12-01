@@ -1,11 +1,44 @@
 catnum: "26.70"
-status: draft-pdf
+status: draft-archive
 sort: 632
 artist_no: 26
 artist: Jasper Johns
+series: Casts from Untitled
 title: Feet
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: JJ73-630
+  sequence_number: "504"
+nga_accession:
+- "1981.5.195"
+specifications: 3-color lithograph
+colors_or_sequence: 1. yellow (stone), 2. transparent yellow (aluminum), 2. white (aluminum)
+dimensions: 78.1 x 57.8 cm (30 3/4 x 22 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Richard de Bas Narcisse
+edition: 47 plus 10 AP, TP, RTP, PPII, 3 GEL, 8 OP, C
+collaboration:
+  supervision: Kenneth Tyler and Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Daniel Freeman, Serge Lozingot, Charles Ritt, Kenneth Tyler
+  edition_printing: James Webb assisted by Barbara Thomason
+  edition_production: null
+fabrication_notes: null
+remarks: The same stone and plates were used for printing edition JJ73-630A, a state edition of 12 that
+  was printed before the cancellation proof was pulled. 1 trial proof with a hole was pulled on Angoumois
+  a la Main handmade paper. Of the 8 other proofs that were pulled, 2, printed on Angoumois a la Main
+  handmade paper, are of the uncorrected stone in black. The other 6 are two sets of elements in black
+  showing each element printed singly in black. These were printed on 320 gram Arches paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0028/00281009.jpg
+  count: 1
 source:
   pdf_index: page 22
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=632

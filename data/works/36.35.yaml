@@ -1,11 +1,41 @@
 catnum: "36.35"
-status: draft-pdf
+status: draft-archive
 sort: 1416
 artist_no: 36
 artist: Bruce Nauman
+series: Fingers and Holes
 title: Untitled
 dates:
+  start: "1985"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: BN85-1125
+  sequence_number: "1632"
+nga_accession: []
+specifications: 4-color lithograph and screenprint
+colors_or_sequence: 1. black (aluminum - ball-grained plate) , 2. gray (screen), 3. red (screen), 4. transparent
+  red (screen)
+dimensions: 76.2 x 101.6 cm (30 x 40 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 50 plus 8 AP, TP, RTP, PP II, 2 GEL, 3 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, James Hirahara, Claudio Stickar, Stephanie Wagner
+  edition_printing: Stanley Baden, James Reid assisted by Desiree Scott, Stephanie Wagner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0049/00491005.jpg
+  count: 1
 source:
   pdf_index: page 48
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1416

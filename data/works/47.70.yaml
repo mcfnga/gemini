@@ -1,11 +1,42 @@
 catnum: "47.70"
-status: draft-pdf
+status: draft-archive
 sort: 1988
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Vesturey III
 dates:
+  start: "1991"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RS91-3181
+  sequence_number: "1553"
+nga_accession: []
+specifications: 1-color intaglio construction
+colors_or_sequence: 1. black (copper - lift ground, flat bite, aquatint)
+dimensions: 180.7 x 89.2 cm (71 1/8 x 35 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Meirat Velasquez and Japanese Kozo
+edition: 35 plus 10 AP, 2 TP, RTP, PP II, 3 GEL, 2 C
+collaboration:
+  supervision: James Reid, Claudio Stickar
+  experimentation_development: null
+  processing_proofing: Scott Griffith, Mark Mahaffey, Mark Schultz, Claudio Stickar
+  edition_printing: Mark Mahaffey, Claudio Stickar
+  edition_production: null
+fabrication_notes: An intaglio construction combines two sheets of paper using double-sided adhesive while
+  ink is simultaneously being applied and run through the press.
+remarks: The 2 trial proofs are on Yoshio Kozo paper and measure 71 1/4 x 35 1/4 in. 2 cancellation proofs
+  are on Fabriano Murillo paper.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0071/00711017.jpg
+  count: 1
 source:
   pdf_index: page 67
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1988

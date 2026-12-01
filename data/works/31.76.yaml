@@ -1,11 +1,47 @@
 catnum: "31.76"
-status: draft-pdf
+status: draft-archive
 sort: 1049
 artist_no: 31
 artist: Roy Lichtenstein
+series: Paintings Series
 title: 'Two Paintings: Green Lamp'
 dates:
+  start: "1983"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: RL83-1080
+  sequence_number: "1140"
+nga_accession:
+- "1988.74.91"
+specifications: 8-color woodcut, lithograph, screenprint, and collage
+colors_or_sequence: 1. black (aluminum - tusche wash transfer drawing), 2. black/light green (aluminum
+  - photo/photo flat), 3. hansa yellow light/green (wood block - 12-ply), 4. blue (wood block -12-ply),
+  5. black (wood block - key block - 11-ply), 6. silver (screen), 7. silver foil (collage)
+dimensions: 98.4 x 134.6 cm (38 3/4 x 53 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Alan Holoubek, Serge Lozingot, Ronald McPherson, James Reid, Chris Sukimoto, Anthony
+    Zepeda
+  edition_printing: Serge Lozingot, Ronald McPherson, Chris Sukimoto
+  edition_production: null
+fabrication_notes: 'All wood blocks were Baltic Birch. Step 6, the silver screenprint, included a combination
+  of 5 printings: 2 flat white, 1 gloss white, and 2 silver. Step 7, the silver foil, involved the coating
+  of 2 mil clear Mylar with acrylic pressure-sensitive adhesive and then a release paper. Using a hot-stamping,
+  metallic foil was rolled onto the Mylar. The foil was then die-cut, hand-applied and run through the
+  litho press.'
+remarks: Cancellation was documented with RL80-944. The same elements were used for that edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431007.jpg
+  count: 1
 source:
   pdf_index: page 35
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1049

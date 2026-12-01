@@ -1,11 +1,41 @@
 catnum: "39.31"
-status: draft-pdf
+status: draft-archive
 sort: 1564
 artist_no: 39
 artist: Ken Price
+series: null
 title: Curley
 dates:
+  start: "2005"
+  signature: null
   publication: "2005"
+  notes: null
+gemini:
+  work_number: KP05-2212
+  sequence_number: "2044"
+nga_accession: []
+specifications: fired and painted clay in a wooden display box
+colors_or_sequence: null
+dimensions: 11.4 x 10.2 x 7.6 cm (4 1/2 x 4 x 3 in.)
+notes_on_dimensions: 'Box size: 19 x 18 x 8 in.'
+weight: null
+support: null
+edition: 35 plus 6 AC, 1 SC, CTP 9
+collaboration:
+  supervision: Ken Price, James Reid
+  experimentation_development: Mandy Stapleford
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Debbie Long, Jackson Price, Mandy Stapleford
+fabrication_notes: The original prototype was made by the artist. The two piece plaster press mold was
+  made by Mandy Stapleford from the original prototype. Mandy Stapleford also assisted in surfacing and
+  firing the cast pieces. The pieces were painted by Debbie Long and Jackson Price.
+remarks: The mold has been destroyed. No signature; edition number and publication information is handwritten
+  on the bottom of each piece.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 53
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1564

@@ -1,11 +1,42 @@
 catnum: "33.4"
-status: draft-pdf
+status: draft-archive
 sort: 1104
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Kite on Gibson Beach
 dates:
+  start: "1987"
+  signature: "1987"
   publication: "1987"
+  notes: null
+gemini:
+  work_number: MM87-1161
+  sequence_number: "1337"
+nga_accession:
+- "1991.74.157"
+specifications: 14-color lithograph
+colors_or_sequence: (aluminum - tusche wash on Mylar - photo plate) 1. yellow, 2. light brown, 3. orange,
+  4. rose, 5. green, 6. purple, 7. pink, 8. dark red, 9. turquoise, 10. purple, 11. brown/blue/turquoise,
+  12. blue
+dimensions: 103.2 x 115.6 cm (40 5/8 x 45 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 56 plus 10 AP, 2 TP, RTP, PP II, 3 GEL, SP, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Michelle Reis, Gordon Smith
+  edition_printing: Ryu Okabayashi, Michelle Ries, Gordon Smith
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0045/00451007.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1104

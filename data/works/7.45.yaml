@@ -1,11 +1,45 @@
 catnum: "7.45"
-status: draft-pdf
+status: draft-archive
 sort: 118
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: American Indian Flowers
 dates:
+  start: "1986"
+  signature: "1986"
   publication: "1989"
+  notes: null
+gemini:
+  work_number: JB86-5164
+  sequence_number: "1396"
+nga_accession: []
+specifications: 6-color screenprint
+colors_or_sequence: 1. red/brown/blue/white (screen - unique blended flat), 2. black (screen - photo Mylar/photo
+  screen), 3. red (screen - numbers, each print individually numbered)
+dimensions: 128.9 x 106.7 cm (50 3/4 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 27 plus 3 CTP, RTP, PPII, 3 GEL, SP, all unique prints
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: James McGowan, Ronald McPherson, Dirk Walters
+  edition_printing: James McGowan, Ronald McPherson, Dirk Walters, Hope Weiss
+  edition_production: null
+fabrication_notes: null
+remarks: In addition to the signature and edition number, each print is numbered consecutively with a
+  7-digit "Borofsky number," conceived by the artist and utilized in many of his Gemini works. Borofsky
+  numbers 2984240 through 2984276 (excluding 2984275) are associated with this edition. The same elements
+  were used in JB86-83 through JB86-155. No cancellation proof exists. The screen was washed out at completion
+  of edition printing.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0005/00051013.jpg
+  - d0005/00051014.jpg
+  count: 2
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=118

@@ -1,11 +1,51 @@
 catnum: "8.2"
-status: draft-pdf
+status: draft-archive
 sort: 172
 artist_no: 8
 artist: Daniel Buren
+series: null
 title: Five Out of Eleven
 dates:
+  start: "1988"
+  signature: "1989"
   publication: "1989"
+  notes: null
+gemini:
+  work_number: DB88-1180
+  sequence_number: "1416"
+nga_accession:
+- "2000.177.74"
+specifications: Series of 55 unique 10-panel arrangements of 5-color lithographs
+colors_or_sequence: (aluminum) 1. black (code A - hand-cut, photo plate), 2. blue (code B - hand-cut,
+  photo plate), 3. brown (code C - hand-cut, photo plate), 4. dark green (code D - hand-cut, photo plate),
+  5. light green (code E - hand-cut, photo plate), 6. gray (code F - hand-cut, photo plate), 7. orange
+  (code G - hand-cut, photo plate), 8. pink (code H - hand-cut, photo plate), 9. violet (code I - hand-cut,
+  photo plate), 10. red (code J - hand-cut, photo plate), 11. yellow (code K - hand-cut, photo plate)
+dimensions: 247.7 x 529.6 cm (97 1/2 x 208 1/2 in.)
+notes_on_dimensions: The installed dimensions are stated as 97 1/2 x 208 1/2 in. However, maximum dimensions
+  are variable according to the artist's instructions. The framed dimensions of each panel are 48 x 40
+  1/2 in. Unframed dimensions are 46 X 38 1/2 in.
+weight: null
+support: Rives BFK
+edition: 55 unique works
+collaboration:
+  supervision: Claudio Stickar
+  experimentation_development: null
+  processing_proofing: Claudio Stickar, Phil Silverman, Robin Taylor
+  edition_printing: Claudio Stickar, Mark Mahaffey
+  edition_production: null
+fabrication_notes: null
+remarks: The image shown is one of 55 unique works. The orientation code is on the verso of each top row
+  panel and lower right corner of each bottom row panel. Each 10-panel arrangement consists of five pairs
+  of cut and framed elements that are 1-color lithographs. The variations are created by the systematic
+  combination of 5 colors chosen from a palette of 11 colors. An 8 1/2 x 11-in. signature certificate
+  is included with each work. No cancellation proof has yet been pulled.
+copyright_line: © 2011 Daniel Buren / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0007/00071009.jpg
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=172

@@ -1,11 +1,40 @@
 catnum: "41.45"
-status: draft-pdf
+status: draft-archive
 sort: 1610
 artist_no: 41
 artist: Robert Rauschenberg
+series: Stoned Moon Series
 title: Local Means
 dates:
+  start: "1969"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: RR69-303
+  sequence_number: "206"
+nga_accession: []
+specifications: 4-color lithograph
+colors_or_sequence: 1. yellow (aluminum), 2. magenta (aluminum), 3. blue (aluminum), 4. gray blue (stone)
+dimensions: 82.2 x 110.0 cm (32 3/8 x 43 5/16 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 11 plus RTP, PP II, 2 WP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Charles Ritt assisted by Ronald Olds
+  edition_production: null
+fabrication_notes: null
+remarks: Two working proofs were made using the 1st printing (yellow), 2nd printing (magenta), and 4th
+  printing (gray-blue). They were drawn on by the artist.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0093/00931005.jpg
+  count: 1
 source:
   pdf_index: page 54
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1610

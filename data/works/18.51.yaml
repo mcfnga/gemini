@@ -1,11 +1,48 @@
 catnum: "18.51"
-status: draft-pdf
+status: draft-archive
 sort: 359
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Mountain's Gate
 dates:
+  start: "1982"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: SF82-1067
+  sequence_number: "1151"
+nga_accession:
+- 1989.55.21.a
+- 1989.55.21.b
+specifications: 2-panel, 11-color lithograph
+colors_or_sequence: '(aluminum - tusche wash) 1. left panel: black (plate B); 2. left panel: silver black
+  (plate B); 3. left panel: red black (plate C); 4. left panel: blue black (plate C); 5. left panel: green
+  black (plate G); 6. right panel: black (plate A); 7. right panel: blue black (plate B); 8. right panel:
+  black (plate B); 9. right panel: green black (plate C); 10. right panel: silver black (plate C); 11.
+  right panel: blue (plate G)'
+dimensions: 152.4 x 254.0 cm (60 x 100 in.)
+notes_on_dimensions: The above dimensions are for the assembled lithograph with the panels placed side
+  by side. Individual panels measure 60 x 50 in.. When framed, panels should be spaced 3/4 in. apart.
+weight: null
+support: Arches 88
+edition: 15 plus 4 AP, RTP, PPII, 3 GEL, TP, 3 CTP, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Alan Holoubek, Serge Lozingot, James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Alan Holoubek, Anthony Zepeda
+  edition_production: null
+fabrication_notes: The prints were exposed to light and air while the ink was drying to create a bronzing
+  effect.
+remarks: The same printing plates were used for SF82-1069.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0015/00151013.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=359

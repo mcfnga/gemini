@@ -1,11 +1,43 @@
 catnum: "7.42"
-status: draft-pdf
+status: draft-archive
 sort: 115
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Berlin Dream (Close Up) at No.*
 dates:
+  start: "1986"
+  signature: "1986"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: JB86-5161
+  sequence_number: "1274"
+nga_accession: []
+specifications: 1-color screenprint on mirrored Plexiglas
+colors_or_sequence: 1. black (screen)
+dimensions: 144.8 x 195.6 cm (57 x 77 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 8 plus 3 CTP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: James McGowan, Ronald McPherson, Dirk Walters
+  edition_printing: James McGowan, Ronald McPherson, Dirk Walters
+  edition_production: null
+fabrication_notes: null
+remarks: In addition to the signature and edition number, each work was numbered consecutively with a
+  7-digit "Borofsky number," conceived by the artist and utilized in many of his Gemini works. Borofsky
+  numbers 2994006 through 2994015 are associated with this edition. *Numbers in the title change with
+  each work in the edition. No cancellation proof exists. The screen was washed out at completion of edition
+  printing. The color trial proofs are in blue.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0005/00051011.jpg
+  count: 1
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=115

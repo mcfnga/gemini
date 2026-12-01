@@ -1,11 +1,41 @@
 catnum: "32.2"
-status: draft-pdf
+status: draft-archive
 sort: 1099
 artist_no: 32
 artist: Man Ray
+series: null
 title: Hands
 dates:
+  start: "1966"
+  signature: "1966"
   publication: "1966"
+  notes: null
+gemini:
+  work_number: MR66-1195
+  sequence_number: "21"
+nga_accession:
+- "1981.5.131"
+specifications: 2-color screenprint
+colors_or_sequence: (screen) 1. black, 2. silver
+dimensions: 68.6 x 53.3 cm (27 x 21 in.)
+notes_on_dimensions: null
+weight: null
+support: Plexiglas
+edition: 40 plus 10 AP, 6 TP, RTP, PP II, 2 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Man Ray Trust / Artists Rights Society, New York / ADAGP, Paris; © Gemini G.E.L.
+  and the Artist
+images:
+  archive:
+  - d0045/00451003.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1099

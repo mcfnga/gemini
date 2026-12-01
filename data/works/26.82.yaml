@@ -1,11 +1,44 @@
 catnum: "26.82"
-status: draft-pdf
+status: draft-archive
 sort: 647
 artist_no: 26
 artist: Jasper Johns
+series: 6 Lithographs (after 'Untitled 1975'), 1976
 title: '#1 (after ''Untitled 1975''), 1976'
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: JJ76-780
+  sequence_number: "740"
+nga_accession:
+- "1990.27.25"
+specifications: 11-color lithograph
+colors_or_sequence: (aluminum) 1. gray, 2. yellow, 3. red, 4. blue, 5. transparent yellow, 6. transparent
+  red, 7. transparent blue, 8. orange, 9. purple, 10. green, 11. white
+dimensions: 76.5 x 75.9 cm (30 1/8 x 29 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK newsprint gray
+edition: 60 plus 13 AP, 2 TP, RTP, PPII, 3 GEL, WP, 20 EB
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Mark Stock and Anthony Zepeda
+  edition_printing: James Webb assisted by Serge Lozingot, Ronald McPherson, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: All plates used for colors were drawn with tusche and lithographic crayon. The cancellation proof
+  was documented with JJ76-781 and the same elements were used for that edition. 1 trial proof is on Arches
+  black paper and 1 trial proof is on Umbria paper. 1 working proof is on Cover Stock paper. 20 elements
+  in black were printed on Arches 88 paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0028/00281017.jpg
+  count: 1
 source:
   pdf_index: page 22
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=647

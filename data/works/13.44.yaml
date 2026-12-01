@@ -1,11 +1,41 @@
 catnum: "13.44"
-status: draft-pdf
+status: draft-archive
 sort: 256
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Yellow Brick
 dates:
+  start: "1982"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: RD82-1062
+  sequence_number: "1116"
+nga_accession:
+- "1988.74.19"
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. yellow (flat), 2. black (photo plate shot from mezzotint screen), 3.
+  black (tusche wash)
+dimensions: 109.5 x 86.4 cm (43 1/8 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 23 plus 6 AP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Richard Garst, Alan Holoubek, James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Kevin Kennedy, Serge Lozingot, Chris Sukimoto
+  edition_production: null
+fabrication_notes: null
+remarks: The same elements were used for RD82-1062A.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0010/00101008.jpg
+  count: 1
 source:
   pdf_index: page 9
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=256

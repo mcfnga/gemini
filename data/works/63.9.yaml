@@ -1,11 +1,42 @@
 catnum: "63.9"
-status: draft-pdf
+status: draft-archive
 sort: 2305
 artist_no: 63
 artist: Brice Marden
+series: null
 title: Eagles Mere Muses (State)
 dates:
+  start: "1999"
+  signature: "2003"
   publication: "2003"
+  notes: 2/18, 4/18, 6/18, 8/18, 10/18, 12/18, 14/18, 16/18, 18/18, AP3/4, AP4/4, RTP, PPII, 2 GEL, CTP1/2,
+    and CTP2/2 were signed in 2002.
+gemini:
+  work_number: BM99-1431A
+  sequence_number: "1873"
+nga_accession: []
+specifications: 5-color etching and lithograph
+colors_or_sequence: 1. gray (copper), 2. blue (aluminum), 3. green (aluminum), 4. gray (aluminum), 5.
+  orange (aluminum)
+dimensions: 55.9 x 76.2 cm (22 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin white
+edition: 18 plus 4 AP, TP, 2 CTP, RTP, PP II, 2 GEL, 4 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Matthew Jackson, Richard Kaz, Minyoung Park, Carmen Schilaci, James
+    Reid, Maureen M. Staley, Jennifer Turner
+  edition_printing: Minyoung Park, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Brice Marden / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 77
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2305

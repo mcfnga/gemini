@@ -1,11 +1,41 @@
 catnum: "2.2"
-status: draft-pdf
+status: draft-archive
 sort: 4
 artist_no: 2
 artist: Josef Albers
+series: White Line Squares
 title: White Line Square II
 dates:
+  start: "1966"
+  signature: "1966"
   publication: "1966"
+  notes: null
+gemini:
+  work_number: JA66-1152
+  sequence_number: "3"
+nga_accession:
+- "1985.47.2"
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. transparent light gray, 2. medium light gray, 3. medium gray
+dimensions: 53.3 x 53.3 cm (21 x 21 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 125 plus 15 AP, 10 TP, RTP, PPII, 2 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Bernard Bleha
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 The Josef and Anni Albers Foundation / Artists Rights Society (ARS), New York;
+  © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0001/00011005.jpg
+  count: 1
 source:
   pdf_index: page 1
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=4

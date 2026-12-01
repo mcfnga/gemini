@@ -1,11 +1,42 @@
 catnum: "41.250"
-status: draft-pdf
+status: draft-archive
 sort: 1815
 artist_no: 41
 artist: Robert Rauschenberg
+series: Marrakitch
 title: Vamp
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: RR99-5268
+  sequence_number: "1842"
+nga_accession:
+- "2007.52.2"
+specifications: 18-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. black, 5. magenta touch, 6. magenta touch,
+  7. gray green touch, 8. black touch, 9. aqua touch, 10. blue green touch, 11. red touch, 12. red touch,
+  13. cream touch, 14. orange touch, 15. green touch, 16. violet touch, 17. lime green touch, 18. gray
+  touch
+dimensions: 59.7 x 80.0 cm (23 1/2 x 31 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: John Koller HMP tan canvas
+edition: 50 plus 8 AP, TP, RTP, PP II, 2 GEL, 6 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, Maureen M. Staley
+  edition_printing: Richard Kaz, Maureen M. Staley
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Rives BFK.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1815

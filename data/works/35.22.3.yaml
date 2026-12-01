@@ -1,11 +1,44 @@
 catnum: "35.22.3"
-status: draft-pdf
+status: draft-archive
 sort: 1261
 artist_no: 35
 artist: Elizabeth Murray
+series: Series 23
 title: 'Whazzat #20'
 dates:
+  start: "1996"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: EM96-212
+  sequence_number: "1685"
+nga_accession: []
+specifications: Pastel over collaged lithograph
+colors_or_sequence: null
+dimensions: 86.4 x 59.1 cm (34 x 23 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 6 unique pieces, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Eric Donato, Paul Gellman
+  edition_printing: James Reid
+  edition_production: null
+fabrication_notes: The artist's work began with 8 Mylar drawings made in March 1996, two each of four
+  images. Each image consisted of a line drawing and a wash drawing. Gemini printers then transferred
+  each Mylar drawing onto a photo lithographic plate. The artist chose five colors (red, green, light
+  blue, dark blue, and black). Five impressions were printed from each plate in each color. This produced
+  a body of 200 prints from which the artist cut and collaged the 23 unique pieces and added unique color
+  pastel to each work. A clear coating was sprayed on each work to reduce flaking of the pastel material.
+remarks: null
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 0
 source:
   pdf_index: page 43
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1261

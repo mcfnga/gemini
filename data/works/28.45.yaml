@@ -1,11 +1,42 @@
 catnum: "28.45"
-status: draft-pdf
+status: draft-archive
 sort: 719
 artist_no: 28
 artist: Ellsworth Kelly
+series: Third Curve Series
 title: Talmont
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: EK73-656
+  sequence_number: "676"
+nga_accession:
+- "1985.47.90"
+specifications: 1-color lithograph with embossing
+colors_or_sequence: 1. black (aluminum - from hand-cut negative), 2. embossing (hand-cut plastic die -
+  hand-burnished)
+dimensions: 86.4 x 104.1 cm (34 x 41 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 16 plus 9 AP, RTP, PP II, 3 GEL
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Robert Bigelow, Charles Ritt
+  edition_printing: 'Charles Ritt assisted by Robert Bigelow; Embossing: Serge Lozingot'
+  edition_production: null
+fabrication_notes: null
+remarks: The same element was used for EK73-653, EK73-657, EK73-659, EK73-662, EK73-663, EK73-665, EK73-668,
+  and EK73-669. Cancellation was documented with EK73-653.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0087/00871006.jpg
+  count: 1
 source:
   pdf_index: page 24
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=719

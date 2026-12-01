@@ -1,11 +1,42 @@
 catnum: "51.67"
-status: draft-pdf
+status: draft-archive
 sort: 2217
 artist_no: 51
 artist: Frank Stella
+series: null
 title: Referendum '70
 dates:
+  start: "1970"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: FS70-362A
+  sequence_number: "228"
+nga_accession: []
+specifications: 7-color screenprint
+colors_or_sequence: (screen) 1. yellow, 2. pink, 3. orange, 4. green, 5. gray, 6. black, 7. gray
+dimensions: 101.6 x 101.6 cm (40 x 40 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: "150"
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Jeffrey Wasserman assisted by Robert Dressen
+  edition_production: null
+fabrication_notes: null
+remarks: FS70-362A is a poster edition of 150 of FS70-362. The two editions share the same image but FS70-362
+  lacks "Referendum '70" in 2 1/2 in. high letters that stretch below the base of the image, which measures
+  32 in. across.
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0076/00761018.jpg
+  count: 1
 source:
   pdf_index: page 74
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2217

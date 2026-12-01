@@ -1,11 +1,41 @@
 catnum: "41.26"
-status: draft-pdf
+status: draft-archive
 sort: 1591
 artist_no: 41
 artist: Robert Rauschenberg
+series: Stoned Moon Series
 title: Sack
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: RR69-282
+  sequence_number: "166"
+nga_accession:
+- "1991.74.253"
+specifications: 5-color lithograph
+colors_or_sequence: (stone) 1. tan, 2. burnt brown, 3. gold brown, 4. silver tan, 5. transparent tan
+dimensions: 101.6 x 71.1 cm (40 x 28 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 60 plus 10 AP, RTP, PP II, 3 GEL, RRF, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Daniel Freeman assisted by Ronald Adams, Stewart Henderson, Andrew Vlady
+  edition_production: null
+fabrication_notes: The stone cracked during the proofing of the edition in the second printing. The edition
+  was printed with the stone in this condition.
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0093/00931001.jpg
+  count: 1
 source:
   pdf_index: page 54
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1591

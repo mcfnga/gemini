@@ -1,11 +1,48 @@
 catnum: "26.76.3"
-status: draft-pdf
+status: draft-archive
 sort: 640
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Four Panels from Untitled 1972 (Grays and Black)
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: JJ73-708
+  sequence_number: "615"
+nga_accession:
+- "1981.5.44"
+specifications: 1 panel from a 4-panel, 5-color lithograph
+colors_or_sequence: (aluminum) 1. transparent light gray, 2. transparent light gray, 3. transparent dark
+  gray, 4. black, 5. transparent gray
+dimensions: 104.1 x 81.3 cm (41 x 32 in.)
+notes_on_dimensions: null
+weight: null
+support: HMP Koller handmade gray
+edition: 20 plus 7 AP, RTP, 3 PPII, OK JJ, 10 EB, 2 C
+collaboration:
+  supervision: Charles Ritt, James Webb
+  experimentation_development: null
+  processing_proofing: Daniel Freeman, Serge Lozingot, Charles Ritt, James Webb
+  edition_printing: Daniel Freeman, Serge Lozingot, Charles Ritt, James Webb, assisted by Anthony Zepeda,
+    Barbara Thomason
+  edition_production: null
+fabrication_notes: null
+remarks: '10 elements in black were printed in 2 sets with each element printed singly in black on Rives
+  Roll paper and signed 1/2 and 2/2. The printer''s proofs were signed PPII, PPIII, and PPIV. The other
+  proof was signed "OK JJ." All OK JJ proofs were assigned to Jasper Johns while the right to print proofs
+  were given to the printers. 2 cancellation proofs are on Rives Roll paper. Panels may be displayed side
+  by side in the following 4 arrangements: (A/D, B/D, C/D, D/D); (B/D, C/D, D/D, A/D); (C/D, D/D, A/D,
+  B/D); (D/D, A/D, B/D,C/D).'
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0086/00861016.jpg
+  - d0094/00941005.jpg
+  count: 1
 source:
   pdf_index: page 22
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=640

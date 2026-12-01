@@ -1,11 +1,40 @@
 catnum: "31.116"
-status: draft-pdf
+status: draft-archive
 sort: 1089
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Venetian School II
 dates:
+  start: "1995"
+  signature: "1996"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: RL95-5218
+  sequence_number: "1666"
+nga_accession:
+- "2003.146.19"
+specifications: 4-color screenprint
+colors_or_sequence: (screen) 1. ultramarine blue, 2. light blue, 3. light blue, 4. light green, 5. black
+dimensions: 120.5 x 86.0 cm (47 7/16 x 33 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor
+edition: 50 plus 10 AP, 1 RTP, 1 PPII, 2 GEL, C, 10 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Hirahara, Wendy Nield, James Reid, Desiree Scott
+  edition_printing: Robert Meyer, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0079/00791001.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1089

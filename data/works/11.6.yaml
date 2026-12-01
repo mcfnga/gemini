@@ -1,11 +1,40 @@
 catnum: "11.6"
-status: draft-pdf
+status: draft-archive
 sort: 197
 artist_no: 11
 artist: William Crutchfield
+series: Americana Suite
 title: Old Jenny
 dates:
+  start: "1967"
+  signature: "1967"
   publication: "1967"
+  notes: null
+gemini:
+  work_number: WC67-1181
+  sequence_number: "58"
+nga_accession:
+- "1991.74.18"
+specifications: 2-color lithograph and watercolor
+colors_or_sequence: 1. black (stone), 2. transparent pale red (aluminum)
+dimensions: 30.5 x 49.5 cm (12 x 19 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 56 plus 9 AP, 2 TP, RTP, PPII, 2 GEL, 2 OP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Robert de la Rocha, Fred Ganis, James Webb
+  edition_production: null
+fabrication_notes: The artist watercolored the edition by hand.
+remarks: The documentation sheet lists no further information regarding the other proofs.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0008/00081004.jpg
+  count: 1
 source:
   pdf_index: page 7
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=197

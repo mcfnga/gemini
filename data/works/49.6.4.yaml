@@ -1,11 +1,50 @@
 catnum: "49.6.4"
-status: draft-pdf
+status: draft-archive
 sort: 2092
 artist_no: 49
 artist: Keith Sonnier
+series: Abaca Code
 title: 'Abaca Code-Circles: CIV'
 dates:
+  start: "1975"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: KS75-1
+  sequence_number: "669"
+nga_accession: []
+specifications: Series of 14 unique hand-cast and hand-stamped paper works
+colors_or_sequence: null
+dimensions: 223.5 x 223.5 cm (88 x 88 in.)
+notes_on_dimensions: The dimensions listed above represent diameter.
+weight: null
+support: Rag paper cotton and Manila hemp
+edition: 10 unique variations and 3 proofs
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: Peter Carlson, Robert Knisel, Ronald McPherson, Anthony Zepeda
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Robert Knisel, Ronald McPherson, Victor Schiro, Anthony Zepeda
+fabrication_notes: A circular mold (deckle bar) was set up with smaller rectangular molds positioned inside
+  it. Paper pulp was beaten with water, poured into the mold, and partially drained. Paper pulp of a second
+  color was then beaten with water and poured into the smaller rectangular forms, which were then removed.
+  The composition consisted of cotton rags, sisal, and hemp. Draining continued until the paper was dry
+  enough to remove the mold. When freed, the piece was clamped between felts and metal screens and allowed
+  to dry. Metal stamps were tooled to the artist's specifications. The pieces were hand-stamped by inking
+  the metal stamps and pounding them with a sledgehammer.
+remarks: 'The series consists of 10 coded variations and 4 proofs: CI (red, black rectangles), CII (red,
+  white rectangles), CIII (green, white rectangles), CIV (white, green rectangles), CV (yellow, black
+  rectangles), CVI (black, yellow rectangles), CVII (blue, black rectangles), CVIII (black, blue rectangles),
+  CIX (white, black rectangles), CX (black, white rectangles), CIAP (silver, red/blue rectangles), CI
+  (proof - white, red rectangles), GIII (blue, black rectangles), GIV (black/blue rectangles). Cancellation
+  is not applicable.'
+copyright_line: © 2011 Keith Sonnier / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 0
 source:
   pdf_index: page 70
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2092

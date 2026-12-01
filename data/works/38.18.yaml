@@ -1,11 +1,40 @@
 catnum: "38.18"
-status: draft-pdf
+status: draft-archive
 sort: 1480
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Typewriter Eraser
 dates:
+  start: "1969"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: CO70-310
+  sequence_number: "182"
+nga_accession:
+- "1991.74.182"
+specifications: 3-color lithograph
+colors_or_sequence: 1. pink (aluminum), 2. transparent red brown (stone), 3. green black (stone)
+dimensions: 31.1 x 24.1 cm (12 1/4 x 9 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 100 plus 20 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Charles Ritt assisted by Andrew Vlady, Richard Wilke
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0051/00511016.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1480

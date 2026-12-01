@@ -1,11 +1,45 @@
 catnum: "28.200"
-status: draft-pdf
+status: draft-archive
 sort: 876
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: EK/Spectrum I
 dates:
+  start: "1988"
+  signature: "1990"
   publication: "1990"
+  notes: null
+gemini:
+  work_number: EK88-1194
+  sequence_number: "1434"
+nga_accession:
+- "2006.120.5"
+specifications: 7-color lithograph
+colors_or_sequence: (aluminum) 1. yellow (flat), 2. orange (flat), 3. red (flat), 4. purple (flat), 5.
+  blue (flat), 6. green (flat), 7. black (photo)
+dimensions: 65.1 x 238.8 cm (25 5/8 x 94 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 50 plus 12 AP, TP, RTP, PP II, 3 GEL, SP 9, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Mark Mahaffey, James Reid, Mark Schultz, Claudio Stickar, Robin
+    Taylor
+  edition_printing: James Baughman, Claudio Stickar
+  edition_production: null
+fabrication_notes: The photographic element was printed from a positive working photo lithographic plate
+  on top of color flats. The right to print proof (standard) was achieved by proofing with twelve separate
+  printing plates. The edition printing was realized through seven printings. All six black elements were
+  printed from a single plate.
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0038/00381004.jpg
+  count: 1
 source:
   pdf_index: page 30
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=876

@@ -1,11 +1,40 @@
 catnum: "52.2"
-status: draft-pdf
+status: draft-archive
 sort: 2245
 artist_no: 52
 artist: Wayne Thiebaud
+series: null
 title: Suckers State II
 dates:
+  start: "1967"
+  signature: "1967"
   publication: "1968"
+  notes: null
+gemini:
+  work_number: WT67-162A
+  sequence_number: "86"
+nga_accession:
+- "1991.74.230"
+specifications: 1-color lithograph
+colors_or_sequence: 1. red (stone)
+dimensions: 40.6 x 55.9 cm (16 x 22 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 150 plus 10 AP, 9 TP, PPII, RTP, 3 GEL, 2 CTP
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Daniel Gualdoni, Bruce Lowney, Charles Ritt
+  edition_production: null
+fabrication_notes: null
+remarks: The stone was also used for edition printing WT67-162.
+copyright_line: © Wayne Thiebaud / VAGA, New York, NY; © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0078/00781002.jpg
+  count: 1
 source:
   pdf_index: page 75
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2245

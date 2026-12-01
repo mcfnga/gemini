@@ -1,11 +1,49 @@
 catnum: "51.59"
-status: draft-pdf
+status: draft-archive
 sort: 2209
 artist_no: 51
 artist: Frank Stella
+series: Stacks
 title: Pastel Stack
 dates:
+  start: "1967"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: FS70-353
+  sequence_number: "227"
+nga_accession:
+- "1979.75.7"
+specifications: 41-color screenprint
+colors_or_sequence: '(screen) 1.Tint A gray + color #1 pink, 2. Tint A gray + color #2 light violet, 3.
+  Tint A gray + color #3 light violet, 4. Tint B gray + color #4 light blue gray, 5. Tint B gray + color
+  #5 gray blue, 6. Tint B gray + color #6 light blue, 7. Tint A gray + color #1 pink, 8. Tint A gray +
+  color #1 pink + color 8 pink, 9. Tint A gray + color #9 gray pink, 10. Tint A gray + color #10 peach,
+  11. Tint A gray + color #11 peach + color #12 pink, 12. Tint C yellow gray + color #13 gray, 13. Tint
+  B yellow gray + color #14 off-white, 14. Tint B yellow gray + color #15 light brown gray, 15. Tint B
+  yellow gray + color #16 brown gray, 16. Tint C yellow gray + color #17 green, 17. Tint C yellow gray
+  + color #18 off-white, 18. Tint C yellow gray + color #19 white, 19. Tint C yellow gray + color #20
+  off-white, 20. color #21 light green'
+dimensions: 104.1 x 71.1 cm (41 x 28 in.)
+notes_on_dimensions: null
+weight: null
+support: English vellum, graph
+edition: 100 plus 15 AP, RTP, PPII, 3 GEL, 10 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Adolph Rischner assisted by Kenneth Tyler
+  edition_production: null
+fabrication_notes: Plates for tints were hand-brushed while all other plates were hand-cut.
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0076/00761012.jpg
+  count: 1
 source:
   pdf_index: page 74
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2209

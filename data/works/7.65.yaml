@@ -1,11 +1,50 @@
 catnum: "7.65"
-status: draft-pdf
+status: draft-archive
 sort: 138
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Man With a Briefcase at No. 3274***
 dates:
+  start: "1990"
+  signature: "1990"
   publication: "1990"
+  notes: null
+gemini:
+  work_number: JB90-170
+  sequence_number: "1461"
+nga_accession: []
+specifications: Series of 58 unique woodcuts on handmade paper
+colors_or_sequence: Multicolor
+dimensions: 233.7 x 99.1 cm (92 x 39 in.)
+notes_on_dimensions: Dimensions vary due to the shrinkage of the handmade paper during the drying process.
+weight: null
+support: Handmade paper
+edition: 58 unique works
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: Julie Bach, Annoush Bargamian, Jimi Bentley, Cindee Bessman, John Fitzgerald,
+    Eric Garding, Kenneth Herrand, Phil Jerrome, Joe Lewandowski, Mary McGilvray, Edan MacPherson, Ronald
+    McPherson, Quinn Rob
+  processing_proofing: null
+  edition_printing: Julie Bach, Annoush Bargamian, Jimi Bentley, Cindee Bessman, John Fitzgerald, Eric
+    Garding, Kenneth Herrand, Phil Jerrome, Joe Lewandowski, Mary McGilvray, Edan MacPherson, Roanald
+    McPherson, Quinn Ro
+  edition_production: null
+fabrication_notes: The handmade paper was created by La Paloma. Each work is unique with certain techniques
+  applying to some, but not all of the works. All pieces have the figure, which was cut entirely from
+  a woodblock. Six different woodblocks were utilized altogether. These were sandblasted for deep texture,
+  then inked in intaglio or woodblock fashion. In some cases cast paper or multicolored paper pulp was
+  applied to the surface and some pieces were hand- or spray-painted through a stencil by the artist.
+remarks: The image shown is one of 58 unique works. Each work was numbered consecutively with a 7-digit
+  "Borofsky number," conceived by the artist and utilized in many of his Gemini works. *Numbers in the
+  title and image change with each work in the edition. Borofsky numbers 3274676 through 3274727 and 5876442
+  through 5876446 are associated with this edition including a duplicated 3274718.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0006/00061015.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=138

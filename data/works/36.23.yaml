@@ -1,11 +1,41 @@
 catnum: "36.23"
-status: draft-pdf
+status: draft-archive
 sort: 1404
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: Double Face
 dates:
+  start: "1980"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: BN80-989
+  sequence_number: "943"
+nga_accession:
+- "1988.74.99"
+specifications: 2-color lithograph
+colors_or_sequence: (stone - tusche, litho crayon) 1. black , 2. black
+dimensions: 66.0 x 91.4 cm (26 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 50 plus 13 AP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Christine Fox, James Reid, Charles Ritt
+  edition_printing: Christine Fox, Charles Ritt
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0048/00481014.jpg
+  count: 1
 source:
   pdf_index: page 47
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1404

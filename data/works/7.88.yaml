@@ -1,11 +1,40 @@
 catnum: "7.88"
-status: draft-pdf
+status: draft-archive
 sort: 161
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Male/Female
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: JB99-1424
+  sequence_number: "1826"
+nga_accession: []
+specifications: 6-color lithograph and screenprint
+colors_or_sequence: 1. peach (screen), 2. black (screen), 3. ochre/yellow (aluminum), 4. blue green (aluminum),
+  5. transparent yellow (screen), 6. gold yellow (screen)
+dimensions: 120.7 x 83.2 cm (47 1/2 x 32 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 35 plus 8 AP, TP, CTP, RTP, PP II, 2 GEL, 2 SP
+collaboration:
+  supervision: Richard Kaz, James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, Minyoung Park, James Reid, Maureen M. Staley, Jennifer Turner
+  edition_printing: Richard Kaz, Minyoung Park, Maureen M. Staley, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: As JB99-1424 was produced from the same lithographic plate as JB99-1423, the plate was cancelled
+  and the proof serves as the cancellation. proof for JB99-1423, JB99-1424, JB99-1425, and JB99-1426.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=161

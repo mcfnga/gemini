@@ -1,11 +1,47 @@
 catnum: "7.66"
-status: draft-pdf
+status: draft-archive
 sort: 139
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Bronze Casting with Numbers
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB90-175
+  sequence_number: "1468"
+nga_accession: []
+specifications: Cast bronze with black patina and unique hand-numbering
+colors_or_sequence: null
+dimensions: 12.7 x 22.9 x 20.3 cm (5 x 9 x 8 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: "25"
+collaboration:
+  supervision: James Reid
+  experimentation_development: Peter Carlson, Frank Grasso
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Peter Carlson Enterprises
+fabrication_notes: A flexible rubber mold was made from an original clay model furnished by the artist.
+  Wax copies identical to the original model were cast from the rubber mold. Each wax copy was encased
+  with a ceramic material and then removed from the ceramic shell through a steam melting process. The
+  impression cavity left in the ceramic shell after removing the wax became the solid core into which
+  molten bronze was poured. After the metal solidified, the ceramic shell was removed from each casting,
+  giving them a hand-applied patina. The artist then randomly numbered each piece with a permanent enamel
+  marking pen.
+remarks: The image shown is one of 25 works with unique numbering configurations. Identification and documentation
+  information has been etched and engraved into the base. No Borofsky number is associated with this edition.
+  The mold was destroyed as cancellation.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0006/00061016.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=139

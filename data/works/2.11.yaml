@@ -1,11 +1,41 @@
 catnum: "2.11"
-status: draft-pdf
+status: draft-archive
 sort: 13
 artist_no: 2
 artist: Josef Albers
+series: White Line Squares
 title: White Line Square XI
 dates:
+  start: "1966"
+  signature: "1966"
   publication: "1966"
+  notes: null
+gemini:
+  work_number: JA66-1161
+  sequence_number: "12"
+nga_accession:
+- "1985.47.11"
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. light rose, 2. magenta, 3. maroon
+dimensions: 53.3 x 53.3 cm (21 x 21 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 125 plus 10 AP, 5 TP, RTP, PPII, 2 GEL, 8 PP, 3 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 The Josef and Anni Albers Foundation / Artists Rights Society (ARS), New York;
+  © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0001/00011013.jpg
+  count: 1
 source:
   pdf_index: page 1
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=13

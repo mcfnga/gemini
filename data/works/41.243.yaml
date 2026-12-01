@@ -1,11 +1,40 @@
 catnum: "41.243"
-status: draft-pdf
+status: draft-archive
 sort: 1808
 artist_no: 41
 artist: Robert Rauschenberg
+series: Marrakitch
 title: Slink
 dates:
+  start: "1999"
+  signature: "1999"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: RR99-5261
+  sequence_number: "1835"
+nga_accession: []
+specifications: 12-color screenprint
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. black, 5. magenta touch, 6. cyan touch,
+  7. magenta touch, 8. magenta touch, 9. blue touch, 10. blue green touch, 11. cyan touch, 12. magenta
+  touch
+dimensions: 77.5 x 59.7 cm (30 1/2 x 23 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: John Koller HMP off-white
+edition: 52 plus 8 AP, TP, RTP, PP II, 2 GEL, 8 SP, CI, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, Maureen M. Staley
+  edition_printing: Richard Kaz, Maureen M. Staley
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Rives BFK paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 61
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1808

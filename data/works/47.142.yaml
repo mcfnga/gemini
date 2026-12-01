@@ -1,11 +1,39 @@
 catnum: "47.142"
-status: draft-pdf
+status: draft-archive
 sort: 2060
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Galileo Galilei (State)
 dates:
+  start: "2000"
+  signature: "2002"
   publication: "2002"
+  notes: null
+gemini:
+  work_number: RS01-3311A
+  sequence_number: "1927"
+nga_accession: []
+specifications: 1-color photogravure with chine collé
+colors_or_sequence: 1. black (copper - photogravure)
+dimensions: 48.9 x 38.7 cm (19 1/4 x 15 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Kozo on Hahnemühle Copperplate warm white
+edition: 25 plus 8 AP, TP, RTP, PP II, 2 GEL, 5 SP
+collaboration:
+  supervision: Jennifer Turner, James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Turner
+  edition_printing: Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 69
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2060

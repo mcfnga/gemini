@@ -1,11 +1,40 @@
 catnum: "11.17"
-status: draft-pdf
+status: draft-archive
 sort: 208
 artist_no: 11
 artist: William Crutchfield
+series: null
 title: Ira Gershwin
 dates:
+  start: "1968"
+  signature: "1968"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: WC68-214
+  sequence_number: "629"
+nga_accession:
+- "1990.27.2"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone)
+dimensions: 50.8 x 43.2 cm (20 x 17 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 20 plus RTP, PPII, 2 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Daniel Freeman
+  edition_printing: Daniel Freeman
+  edition_production: null
+fabrication_notes: A transfer drawing was used to place the image on the stone.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0008/00081013.jpg
+  count: 1
 source:
   pdf_index: page 7
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=208

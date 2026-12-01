@@ -1,11 +1,43 @@
 catnum: "36.28"
-status: draft-pdf
+status: draft-archive
 sort: 1409
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: Untitled
 dates:
+  start: "1983"
+  signature: null
   publication: "1987"
+  notes: null
+gemini:
+  work_number: BN83-2123
+  sequence_number: "1324"
+nga_accession: []
+specifications: Cast iron sculpture with grit blast finish
+colors_or_sequence: null
+dimensions: 25.1 x 217.3 x 217.3 cm (9 7/8 x 85 9/16 x 85 9/16 in.)
+notes_on_dimensions: The size listed above describes the dimensions of the piece assembled.
+weight: null
+support: null
+edition: 25 plus 8 AC, 2 PC, GEL, SC
+collaboration:
+  supervision: Mari Andrews, Stanley Grinstein, William Padien
+  experimentation_development: Stanley Grinstein, William Padien
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Globe Iron Foundry
+fabrication_notes: A single beam was made in wood by the artist. This model was used to cast a plaster
+  mold. The plaster mold was used to sandcast each iron beam in the edition. For presentation, two beams
+  were assembled with one beam centered and balanced on the other, forming a cross.
+remarks: The special copy is the National Gallery of Art proof. Cancellation is not applicable. The mold
+  was destroyed at the completion of the edition.
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0048/00481018.jpg
+  count: 1
 source:
   pdf_index: page 47
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1409

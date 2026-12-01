@@ -1,11 +1,41 @@
 catnum: "26.88"
-status: draft-pdf
+status: draft-archive
 sort: 653
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: 0 through 9
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: JJ76-786
+  sequence_number: "765"
+nga_accession: []
+specifications: 2-color lithograph
+colors_or_sequence: '(aluminum) 1. black (film line shot image of numerals applied to lithographic photo
+  plate), 2. black and transparent (transfer pulled of #1 plate and applied to #2 plate with entire image
+  counteretched and added to with litho crayon and tusche wash)'
+dimensions: 25.4 x 19.1 cm (10 x 7 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Torinoko
+edition: 63 plus 12 AP, 4 HC, RTP, PP II, 3 GEL, 2 C
+collaboration:
+  supervision: null
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proofs are on Rives BFK paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0029/00291003.jpg
+  count: 1
 source:
   pdf_index: page 22
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=653

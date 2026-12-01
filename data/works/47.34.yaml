@@ -1,11 +1,41 @@
 catnum: "47.34"
-status: draft-pdf
+status: draft-archive
 sort: 1952
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Glenda Lough
 dates:
+  start: "1984"
+  signature: "1984"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RS84-5156
+  sequence_number: "1215"
+nga_accession:
+- "1989.55.68"
+specifications: 3-color screenprint and Paintstik on coated paper
+colors_or_sequence: (screen) 1. black (flat), 2. black (Paintstik), 3. black (Paintstik)
+dimensions: 195.6 x 108.0 cm (77 x 42 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 19 plus 7 AP, RTP, PP II, 3 GEL, NGA
+collaboration:
+  supervision: Rick Weiss
+  experimentation_development: null
+  processing_proofing: Totti d'Angelo, James McGowan, Ronald McPherson, Rick Weiss
+  edition_printing: Ronald McPherson, Rick Weiss
+  edition_production: null
+fabrication_notes: The paper was coated with a clear catalyzed urethane prior to printing.
+remarks: No cancellation proof exists. The screen was washed out at the completion of edition printing.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0070/00701001.jpg
+  count: 1
 source:
   pdf_index: page 66
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1952

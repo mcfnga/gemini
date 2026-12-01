@@ -1,11 +1,48 @@
 catnum: "54.1"
-status: draft-pdf
+status: draft-archive
 sort: 2247
 artist_no: 54
 artist: Andy Warhol
+series: null
 title: Vote McGovern
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: AW72-5046
+  sequence_number: "396"
+nga_accession:
+- "1984.104.23"
+- "1985.47.229"
+specifications: 16-color screenprint
+colors_or_sequence: 1. blue (handmade lacquer stencil), 2. transparent yellow (handmade lacquer stencil),
+  3. orange (permanent emulsion photo screen), 4. magenta (permanent emulsion photo screen), 5. light
+  orange (permanent emulsion photo screen), 6. gray (permanent emulsion photo screen), 7. yellow orange
+  (hand-cut lacquer stencil), 8. magenta (hand-cut lacquer stencil), 9. red (hand-cut lacquer stencil),
+  10. purple (hand-cut lacquer stencil), 11. yellow (hand-cut lacquer stencil), 12. transparent magenta
+  (hand-cut lacquer stencil), 13. red/black/yellow (hand-cut lacquer stencil), 14. black (permanent emulsion
+  photo screen)
+dimensions: 106.7 x 106.7 cm (42 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 250 plus RTP, PPII, 3 GEL, 16 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Jeffrey Wasserman assisted by Robert Dressen, Robert Knisel
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Andy Warhol Foundation for the Visual Arts, Inc. / Artists Rights Society (ARS),
+  New York, New York; © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0078/00781004.jpg
+  count: 1
 source:
   pdf_index: page 75
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2247

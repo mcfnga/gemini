@@ -1,11 +1,48 @@
 catnum: "38.65"
-status: draft-pdf
+status: draft-archive
 sort: 1527
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Hard Times Bulb - Night
 dates:
+  start: "1994"
+  signature: "1995"
   publication: "1995"
+  notes: null
+gemini:
+  work_number: CO94-180
+  sequence_number: "1644"
+nga_accession: []
+specifications: 1-color lithograph with chine collé and metal collage
+colors_or_sequence: 1. black (aluminum - photo)
+dimensions: 80.0 x 61.0 cm (31 1/2 x 24 in.)
+notes_on_dimensions: null
+weight: null
+support: Dieu Donné handmade gray
+edition: 27 unique works
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid, Desiree Scott
+  edition_printing: James Reid, Desiree Scott
+  edition_production: null
+fabrication_notes: Eighteen individual drawings of the cord, socket, filament, and shadow were drawn on
+  Mylar by the artist and were transferred to eighteen lithographic plates. Each plate was used twice.
+  One print was pulled on gray paper and another on tan paper. The bulb shape was created by the process
+  of chine collé, laying down a thin sheet of Japanese paper onto the surface of the plate at the point
+  of printing. An adhesive was applied to the back side of the collé, so that as the impression was printed,
+  the collé was adhered to the gray or tan paper. Each collé was cut from a separate template made by
+  the artist that was used twice, once on each of the paper types. A coathanger was individually shaped
+  by the artist and then powder-coated and suspended from a clear-coated straight pin that was located
+  in each print by the artist.
+remarks: The cancellation proof has been pulled by not yet signed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0054/00541002.jpg
+  - d0054/00541003.jpg
+  count: 2
 source:
   pdf_index: page 51
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1527

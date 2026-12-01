@@ -1,11 +1,52 @@
 catnum: "31.111"
-status: draft-pdf
+status: draft-archive
 sort: 1084
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Wallpaper with Blue Floor Interior
 dates:
+  start: "1990"
+  signature: "1992"
   publication: "1992"
+  notes: null
+gemini:
+  work_number: RL90-5196
+  sequence_number: "1558"
+nga_accession:
+- "2003.146.9"
+specifications: 5-panel, 9-color screenprint
+colors_or_sequence: '(screen - panels described as 1-5, left to right) panel 1: 1. white, 2. black line,
+  3. light yellow, 4. white, 5. dark green, 6. yellow, 7. ultra blue, 8. ultra blue, 9. ultra blue, 10.
+  clear top coat, 11. clear coat (back), 12. Mylar backing; panel 2: 1. white, 2. black line, 3. yellow,
+  4. light yellow, 5. white, 6. light green, 7. white, 8. green, 9. light red, 10 ultra blue, 11. ultra
+  blue, 12. ultra blue, 13. clear top coat, 14. clear coat (back), 15. Mylar backing; panel 3: 1. white,
+  2. black line, 3. yellow, 4. yellow, 5. pink, 6. pink, 7. light yellow, 8. ultra blue, 9. clear top
+  coat, 10. clear coat (back), 11. Mylar backing; panel 4: 1. white, 2. black line, 3. yellow, 4. pink,
+  5. yellow, 6. light yellow, 7. white, 8. green, 9. ultra blue, 10. ultra blue, 11. clear top coat, 12.
+  clear coat (back), 13. Mylar backing; panel 5: 1. white, 2. black line, 3. yellow, 4. red. 5. light
+  yellow, 6. white, 7. light green, 8. green, 9. white, 10. ultra blue, 11. clear top coat, 12. clear
+  coat (back), 13. Mylar backing'
+dimensions: 259.1 x 381.0 cm (102 x 150 in.)
+notes_on_dimensions: Above dimensions are overall size. Each panel measures 102 x 30 7/16 in.
+weight: null
+support: Paper Technologies, Inc. Waterleaf
+edition: 300 plus 50 AP, RTP, PP II, 3 GEL, SP, C
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Julie Back, John Fitzgerald, Eric Garding, Kenneth Herrrand, Joe Lewandowski, Edan
+    McPherson, Ronald McPherson
+  edition_printing: Julie Back, John Fitzgerald, Eric Garding, David Gregory, Kenneth Herrrand, Joe Lewandowski,
+    Edan McPherson, Ronald McPherson
+  edition_production: null
+fabrication_notes: This print was created in 36 runs.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441020.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1084

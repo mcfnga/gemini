@@ -1,11 +1,43 @@
 catnum: "35.14"
-status: draft-pdf
+status: draft-archive
 sort: 1237
 artist_no: 35
 artist: Elizabeth Murray
+series: The Lament Series
 title: Falling Leaf
 dates:
+  start: "1994"
+  signature: "1995"
   publication: "1995"
+  notes: null
+gemini:
+  work_number: EM94-3221
+  sequence_number: "1657"
+nga_accession: []
+specifications: 5-color intaglio
+colors_or_sequence: (copper) 1. jaune de chrome, 2. laque de garance, 3. bleu océan, 4. Payne's gray,
+  5. thalo green
+dimensions: 32.4 x 26.7 cm (12 3/4 x 10 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 39 plus 10 AP, TP, CTP, RTP, PP II, 3 GEL, 4 EB, 4 EC, Final Element, 8 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, Eric Donato, James Hirahara, Claudio Stickar
+  edition_printing: Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: 'The following proofs vary in size from the edition: 4 elements in color (15 x 17 in.) and 4
+  elements in black (14 7/8 x 17 1/4 in.). The final element is a late state. The special proofs are on
+  Lanaquarelle Watercolor paper.'
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive:
+  - d0047/00471009.jpg
+  count: 1
 source:
   pdf_index: page 42
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1237

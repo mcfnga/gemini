@@ -1,11 +1,42 @@
 catnum: "31.26"
-status: draft-pdf
+status: draft-archive
 sort: 999
 artist_no: 31
 artist: Roy Lichtenstein
+series: Modern Head Series
 title: 'Modern Head #4'
 dates:
+  start: "1969"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: RL70-247
+  sequence_number: "245"
+nga_accession:
+- "1981.83.11"
+specifications: Engraved, anodized and printed aluminum
+colors_or_sequence: 1. engraved design, 2. blue anodizing, 3. clear lacquer, 4. light blue (flat), 5.
+  dark blue (flat), 6. black, 7. clear lacquer
+dimensions: 52.7 x 43.8 cm (20 3/4 x 17 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 100 plus 7 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Joseph Stratman
+  edition_production: null
+fabrication_notes: Both the engraving and printing were accomplished by special flat-bed automatic machines.
+  The printing elements were special photographic plates made for this process.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0040/00401019.jpg
+  count: 1
 source:
   pdf_index: page 34
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=999

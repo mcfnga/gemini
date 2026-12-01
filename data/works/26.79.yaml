@@ -1,11 +1,41 @@
 catnum: "26.79"
-status: draft-pdf
+status: draft-archive
 sort: 644
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Ale Cans
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: JJ75-706
+  sequence_number: "613"
+nga_accession:
+- "1981.5.41"
+specifications: 4-color lithograph
+colors_or_sequence: 1. dark gray (stone), 2. black (stone), 3. dark gray (stone), 4. gray (aluminum)
+dimensions: 52.1 x 66.0 cm (20 1/2 x 26 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Washi
+edition: 46 plus 11 AP, TP, RTP, PPII, 3 GEL, 8 EB, 2 C
+collaboration:
+  supervision: Charles Ritt, James Webb
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Anthony Zepeda
+  edition_printing: Anthony Zepeda assisted by Serge Lozingot
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proofs are on Arches Roll paper. 8 elements in black were printed on Rives Roll
+  paper showing each element printed singly in black. These are in 2 sets signed 1/2 and 2/2.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0028/00281014.jpg
+  count: 1
 source:
   pdf_index: page 22
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=644

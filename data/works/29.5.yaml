@@ -1,11 +1,44 @@
 catnum: "29.5"
-status: draft-pdf
+status: draft-archive
 sort: 950
 artist_no: 29
 artist: Edward Kienholz
+series: null
 title: The Marriage Icon
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: EK72-2034
+  sequence_number: "367"
+nga_accession:
+- "1981.5.205"
+specifications: Edition sculpture with photo offset lithograph printed paper, a photograph, watercolor,
+  polyester resin, oak wood, Plexiglass, nylon lace and a brass tag
+colors_or_sequence: null
+dimensions: 32.1 x 132.1 x 3.2 cm (12 5/8 x 52 x 1 1/4 in.)
+notes_on_dimensions: null
+weight: 8 lbs
+support: null
+edition: 75 plus 3 TP
+collaboration:
+  supervision: Kenneth Tyler, Jeff Sanders assisted by Peter Carlson, Raul Guerrero, Gary Reams
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: A 3-dimensional object consisting of an oak frame and Plexiglass with photo offset-printed
+  Arches paper. A photograph and nylon lace are mounted to Arches black paper. Each work was watercolored
+  by hand with polyester resin applied by the artist. The work was signed and numbered on a brass plate
+  attached to the frame.
+remarks: The offset printing plates were destroyed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0039/00391001.jpg
+  count: 1
 source:
   pdf_index: page 32
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=950

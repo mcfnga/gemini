@@ -1,11 +1,41 @@
 catnum: "41.208"
-status: draft-pdf
+status: draft-archive
 sort: 1773
 artist_no: 41
 artist: Robert Rauschenberg
+series: Double Feature
 title: Grid Gull
 dates:
+  start: "1992"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: RR92-1327
+  sequence_number: "1589"
+nga_accession: []
+specifications: 5-color lithograph
+colors_or_sequence: (aluminum) 1. pearlescent and silver (wash plate), 2. blue (drawing plate), 3. gray
+  (drawing plate), 4. gray (drawing plate), 5. orange (drawing plate)
+dimensions: 94.6 x 68.6 cm (37 1/4 x 27 in.)
+notes_on_dimensions: Size is approximate due to the irregular edges of the paper.
+weight: null
+support: Japanese Washi
+edition: 50 plus 10 AP, 5 TP, 2 CTP, RTP, PP II, 3 GEL, C, 9 SP, Element in Black
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Darryl Pottorf, James Reid, Carmen Schilaci, Claudio Stickar
+  edition_printing: Carmen Schilaci assisted by Jennifer Azzarone
+  edition_production: null
+fabrication_notes: Pearlescent and silver are counted as a single color.
+remarks: Trail proofs 1, 2, and 4 are on Arches 88 and measure 37 x 26 in. The cancellation proof is on
+  Arches 88 paper. The element in black is on Rives BFK paper and measures 37 1/2 x 26 in.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0065/00651015.jpg
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1773

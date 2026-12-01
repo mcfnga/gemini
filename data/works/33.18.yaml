@@ -1,11 +1,43 @@
 catnum: "33.18"
-status: draft-pdf
+status: draft-archive
 sort: 1118
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Fokker DVII
 dates:
+  start: "2001"
+  signature: "2002"
   publication: "2002"
+  notes: null
+gemini:
+  work_number: MM01-1463
+  sequence_number: "1904"
+nga_accession: []
+specifications: 19-color lithograph and screenprint
+colors_or_sequence: 1. light brown (aluminum), 2. dark brown (aluminum), 3. high contrast brown (aluminum),
+  4. full brown wing (aluminum), 5. overall brown (aluminum), 6. green high contrast (aluminum), 7. blue
+  high contrast (aluminum), 8. purple high contrast (aluminum), 9. black line (aluminum), 10. brown (aluminum),
+  11. green (screen), 12. purple (screen), 13. orange (screen), 14. bright blue (screen), 15. blue gray
+  (screen), 16. black (screen), 17. red (screen), 18. clay background (screen), 19. ochre yellow (screen)
+dimensions: 114.9 x 81.9 cm (45 1/4 x 32 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Tiepolo
+edition: 35 plus 8 AP, RTP, PP II, 2 GEL, 8 SP, C
+collaboration:
+  supervision: Richard Kaz, James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Richard Kaz, Minyoung Park, James Reid, Amy Robinson, Carmen Schilaci,
+    Maureen Staley
+  edition_printing: Richard Kaz, Minyoung Park, James Reid, Maureen Staley
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 38
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1118

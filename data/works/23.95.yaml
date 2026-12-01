@@ -1,11 +1,44 @@
 catnum: "23.95"
-status: draft-pdf
+status: draft-archive
 sort: 552
 artist_no: 23
 artist: David Hockney
+series: Some New Prints
 title: Slow Forest
 dates:
+  start: "1993"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: DH93-1364
+  sequence_number: "1603"
+nga_accession:
+- "2000.177.77"
+specifications: 8-color lithograph and screenprint
+colors_or_sequence: 1. transparent ultramarine (aluminum - photo plate), 2. ultramarine (aluminum - photo
+  plate), 3. navy (aluminum - photo plate), 4. green (aluminum - photo plate), 5. red (aluminum - photo
+  plate), 6. brown (screen - photo screen), 7. green (screen - photo screen), 8. yellow (screen - photo
+  screen)
+dimensions: 63.5 x 83.8 cm (25 x 33 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 68 plus 14 AP, TP, RTP, PPII, 3 GEL, 10 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Jennifer Azzarone, Stanley Baden, James Reid, Carmen Schilaci, Mark Schultz, Claudio
+    Stickar
+  edition_printing: Jennifer Azzarone, Stanley Baden, James Reid, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0025/00251007.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=552

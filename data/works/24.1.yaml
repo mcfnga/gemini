@@ -1,11 +1,41 @@
 catnum: "24.1"
-status: draft-pdf
+status: draft-archive
 sort: 555
 artist_no: 24
 artist: Bryan Hunt
+series: null
 title: Untitled (Table Lamp with Crater Lake)
 dates:
+  start: "1986"
+  signature: null
   publication: "1989"
+  notes: Signature date is not applicable.
+gemini:
+  work_number: BH86-2145
+  sequence_number: "1395"
+nga_accession: []
+specifications: Lamp edition sculpture of steel, copper, and bronze
+colors_or_sequence: null
+dimensions: 74.9 x 34.3 x 22.9 cm (29 1/2 x 13 1/2 x 9 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 20 plus 6 AP, 2 TP, P
+collaboration:
+  supervision: Mari Andrews, Stanley Grinstein, Joseph Helman, Warren Kolner
+  experimentation_development: Bryan Hunt
+  processing_proofing: null
+  edition_printing: null
+  edition_production: David Henderson, Warren Kolner, Lorenzo Studios
+fabrication_notes: The steel base was formed to the artist's specifications. A copper shade covers the
+  electrical socket and bulb. A cast bronze piece representing a palm lake sits on a small steel shelf
+  in the middle area of the lamp.
+remarks: The prototype is stamped 1/50. Cancellation is not applicable.
+copyright_line: © 2011 Bryan Hunt / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0025/00251010.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=555

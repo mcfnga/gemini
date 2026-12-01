@@ -1,11 +1,41 @@
 catnum: "31.41"
-status: draft-pdf
+status: draft-archive
 sort: 1014
 artist_no: 31
 artist: Roy Lichtenstein
+series: Mirror Series
 title: 'Mirror #7'
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: RL72-440
+  sequence_number: "388"
+nga_accession:
+- "1985.47.125"
+specifications: 5-color lithograph and screenprint
+colors_or_sequence: 1. yellow (aluminum), 2. red (aluminum), 3. blue (aluminum), 4. black (aluminum),
+  5. off-white (screen)
+dimensions: 99.1 x 64.8 cm (39 x 25 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 80 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Serge Lozingot assisted by Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0041/00411014.jpg
+  count: 1
 source:
   pdf_index: page 34
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1014

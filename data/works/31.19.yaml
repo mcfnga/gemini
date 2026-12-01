@@ -1,11 +1,41 @@
 catnum: "31.19"
-status: draft-pdf
+status: draft-archive
 sort: 992
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Peace Through Chemistry I
 dates:
+  start: "1969"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: RL70-240
+  sequence_number: "190"
+nga_accession:
+- "1981.5.60"
+specifications: 5-color lithograph and screenprint
+colors_or_sequence: 1. yellow (aluminum), 2. red (aluminum - dot), 3. red (aluminum - flat), 4. blue (aluminum),
+  5. black (screen)
+dimensions: 95.9 x 161.3 cm (37 3/4 x 63 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 32 plus 6 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Charles Ritt assisted by Ronald Adams, Ronald Olds. Screenprinting by Adolph Rischner
+  edition_production: null
+fabrication_notes: Elements 2 and 3 were printed in half sections and run through the press twice.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0040/00401012.jpg
+  count: 1
 source:
   pdf_index: page 34
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=992

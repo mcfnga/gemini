@@ -1,11 +1,42 @@
 catnum: "43.9"
-status: draft-pdf
+status: draft-archive
 sort: 1843
 artist_no: 43
 artist: James Rosenquist
+series: The Glass Wishes
 title: Blood in Warm Water
 dates:
+  start: "1980"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: JR80-3041
+  sequence_number: "1017"
+nga_accession:
+- "1988.74.136"
+specifications: 3-color aquatint
+colors_or_sequence: (copper) 1. blue, 2. red, 3. orange
+dimensions: 85.1 x 67.3 cm (33 1/2 x 26 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: St. Cuthberts Somerset Satin
+edition: 59 plus 12 AP, RTP, PP II, 2 SP, 3 GEL, 6 WP, 4 PP, NGA, C
+collaboration:
+  supervision: Patrick Lenhart, Charles Levine, Jacob Samuel, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Donald Saff, Jacob Samuel, Patrick Lenhart, Charles Levine
+  edition_printing: Kenneth Farley, Sarah Todd
+  edition_production: null
+fabrication_notes: null
+remarks: Of the 6 working proofs, 4 are on Italia paper and measure 40 x 28 in., another is on Italia
+  paper and measures 27 3/4 x 20 in., and another is on unknown paper and measures 30 3/4 x 20 3/4 in.
+  4 progressive proofs are on Italia paper and all measure 39 7/8 x 28 in.
+copyright_line: © James Rosenquist and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0066/00661009.jpg
+  count: 1
 source:
   pdf_index: page 62
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1843

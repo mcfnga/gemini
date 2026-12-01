@@ -1,11 +1,43 @@
 catnum: "47.76"
-status: draft-pdf
+status: draft-archive
 sort: 1994
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Eidid II
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RS90-3183
+  sequence_number: "1555"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper - crayon lift, flat bite, aquatint)
+dimensions: 64.5 x 75.9 cm (25 3/8 x 29 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Murillo
+edition: 49 plus 10 AP, 5 TP, RTP, PP II, 2 GEL, 2 C, SP
+collaboration:
+  supervision: James Reid, Claudio Stickar
+  experimentation_development: null
+  processing_proofing: James Baughman, Michael Cascadden, Kenneth Farley, Scott Griffith, Mark Mahaffey,
+    Karoline McKay, Carlos Moreno, James Reid, Carmen Schilaci, Cecil Schmidt, Mark Schultz, Claudio Stickar
+  edition_printing: Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: 'The trial proofs vary as follows: TP 1/5 measures 24 3/4 x 28 7/8 in.; TP 2/5 is on Yoshio Kozo
+  paper and measures 25 1/2 x 30 in.; TP 3/5 measures 25 x 30 in.; TP 4/5 measures 25 1/4 x 30 in.; TP
+  5/5 is on German Etching paper and measures 20 3/4 x 30 1/4 in.'
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0072/00721003.jpg
+  count: 1
 source:
   pdf_index: page 67
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1994

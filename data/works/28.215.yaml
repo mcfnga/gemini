@@ -1,11 +1,38 @@
 catnum: "28.215"
-status: draft-pdf
+status: draft-archive
 sort: 891
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Untitled
 dates:
+  start: "1996"
+  signature: "1997"
   publication: "1997"
+  notes: null
+gemini:
+  work_number: EK96-1400
+  sequence_number: "1705"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. red (aluminum)
+dimensions: 40.6 x 49.5 cm (16 x 19 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white 330 gram
+edition: 47 plus 8 AP, RTP, PP II, 2 GEL, 10 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Patricia Mitchell, James Reid, Claudio Stickar
+  edition_printing: James Reid
+  edition_production: James Reid
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 30
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=891

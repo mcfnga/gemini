@@ -1,11 +1,43 @@
 catnum: "34.10"
-status: draft-pdf
+status: draft-archive
 sort: 1134
 artist_no: 34
 artist: Robert Motherwell
+series: null
 title: 'Pauillac, #2'
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: RM73-562
+  sequence_number: "473"
+nga_accession:
+- "1991.74.171"
+specifications: 7 color lithograph, screenprint, paper collage and pochoir
+colors_or_sequence: 1. orange flat (aluminum), 2. white flat (screenprint), 3. acrylic white (pochoir
+  - paint applied with stencil and brush), 4. acrylic blue (pochoir - paint applied with stencil and brush),
+  5. blue flat (collage - printed on Hawthorne of Larroque and hand-torn), 6. Château Latour label (collage
+  - hand-torn 4-color photo offset lithograph)
+dimensions: 91.4 x 45.7 cm (36 x 18 in.)
+notes_on_dimensions: null
+weight: null
+support: Georges Duchêne, Moulin de Larroque Hawthorne
+edition: 55 plus 12 AP, 3 TP, RTP, PP II, 3 GEL, PP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ronald McPherson, Ronald Olds, Kenneth Tyler
+  edition_production: null
+fabrication_notes: null
+remarks: The title Pauillac refers to the region in France where the wine Château Latour is made.
+copyright_line: © Dedalus Foundation, Inc./ VAGA, New York, NY; © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0046/00461008.jpg
+  count: 1
 source:
   pdf_index: page 38
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1134

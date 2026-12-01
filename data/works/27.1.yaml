@@ -1,11 +1,46 @@
 catnum: "27.1"
-status: draft-pdf
+status: draft-archive
 sort: 674
 artist_no: 27
 artist: Donald Judd
+series: null
 title: Untitled
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: DJ71-2028
+  sequence_number: "284"
+nga_accession:
+- "2001.74.12"
+specifications: Edition sculpture of stainless steel and acrylic sheet
+colors_or_sequence: null
+dimensions: 10.2 x 58.4 x 68.6 cm (4 x 23 x 27 in.)
+notes_on_dimensions: null
+weight: 32 lb.
+support: null
+edition: 50 plus 3 AC, 3 PC
+collaboration:
+  supervision: Jeff Sanders, Kenneth Tyler assisted by Don Diamond, Paul Muff
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Jeff Sanders, Kenneth Tyler assisted by Don Diamond, Paul Muff
+fabrication_notes: 'This edition sculpture was made with 16 gage #4 finish stainless steel with 1/8" coffee
+  brown acrylic sheet. It consists of a stainless steel outer tube with an interior tube of plastic. The
+  stainless steel was sheared and broken into shape. The inside surfaces of the two stainless steel components
+  were coated with a filled epoxy cement and the acrylic sleeve was slid into position. The stainless
+  steel bottom panel was cemented into place and the entire assembly was clamped to insure an excellent
+  lamination.'
+remarks: Signature, edition number, Gemini chop, and copyright were etched electronically onto the bottom
+  side. All jigs and fixtures have been destroyed as cancellation.
+copyright_line: © Donald Judd Estate/VAGA, New York, NY; © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0030/00301001.jpg
+  count: 1
 source:
   pdf_index: page 23
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=674

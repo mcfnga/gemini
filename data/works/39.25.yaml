@@ -1,11 +1,44 @@
 catnum: "39.25"
-status: draft-pdf
+status: draft-archive
 sort: 1558
 artist_no: 39
 artist: Ken Price
+series: null
 title: Chet
 dates:
+  start: "1991"
+  signature: "1991"
   publication: "1991"
+  notes: Each cup was signed as completed in 1991 or 1992.
+gemini:
+  work_number: KP91-2178
+  sequence_number: "1539"
+nga_accession: []
+specifications: Glazed earthenware cup in a wooden display box
+colors_or_sequence: null
+dimensions: 10.5 x 15.2 x 7.9 cm (4 1/8 x 6 x 3 1/8 in.)
+notes_on_dimensions: 'Box size: 8 x 10 3/8 x 5 3/4 in.'
+weight: null
+support: null
+edition: 25 plus 10 AP, RTP, 1 SC
+collaboration:
+  supervision: Octavio Molina, James Reid, Henry Takemoto
+  experimentation_development: James Reid, Henry Takemoto
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Cup by Henry Takemoto, Happy Price. Box by Alan Brubaker, James Reid.
+fabrication_notes: 'The cups were slip cast from a plaster mold. After the bisque-firing, each piece was
+  hand-glazed with Duncan and Mayco glazes. Latex resist was used to mask off each color area during glazing.
+  Each piece was glaze-fired twice at Cone 7. Glazes used were: Mayco 204 - alpine blue; Duncan 614 -
+  matador red; Mayco 643 - tangerine. The display box was designed by the artist and constructed from
+  Red Birch, frosted glass, and clear glass.'
+remarks: The artist signed the bottom of each cup with pen and ink. The identification number and copyright
+  information was rubber-stamped below the artist's signature. The mold was destroyed by the artist.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0055/00551007.jpg
+  count: 1
 source:
   pdf_index: page 52
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1558

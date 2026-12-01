@@ -1,11 +1,44 @@
 catnum: "26.59"
-status: draft-pdf
+status: draft-archive
 sort: 621
 artist_no: 26
 artist: Jasper Johns
+series: Casts from Untitled
 title: Sketch from Untitled I
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: JJ73-620
+  sequence_number: "498"
+nga_accession:
+- "1985.47.62"
+specifications: 11-color lithograph
+colors_or_sequence: (aluminum) 1. golden yellow (1st element), 2. transparent mauve (2nd element), 3.
+  gray (3rd element), 4. yellow (4th element), 5. blue (4th element), 6. green (5th element), 7. red (5th
+  element), 8. peach (5th element), 9. black (6th element), 10. orange (6th element), 11. violet (6th
+  element)
+dimensions: 109.2 x 73.7 cm (43 x 29 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 50 plus 10 AP, RTP, PPII, 3 GEL, 12 OP, C
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler, James Webb
+  edition_printing: Charles Ritt assisted by Edward Henderson
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 320 gram paper. The 12 other proofs are elements in black
+  . These are 2 sets of impressions in black of each printing element.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0028/00281003.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=621

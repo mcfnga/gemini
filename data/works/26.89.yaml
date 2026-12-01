@@ -1,11 +1,39 @@
 catnum: "26.89"
-status: draft-pdf
+status: draft-archive
 sort: 654
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: 0 through 9 From Sarah Lawrence Bookplate
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: JJ76-787
+  sequence_number: "738"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: (aluminum) 1. black (photo plate - counteretched and wash applied)
+dimensions: 29.2 x 27.3 cm (11 1/2 x 10 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Mulberry
+edition: 10 HC, RTP, GEL, 2 C
+collaboration:
+  supervision: Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Anthony Zepeda, Victor Schiro
+  edition_printing: Anthony Zepeda assisted by Victor Schiro
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proofs are on Rives BFK paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0029/00291004.jpg
+  count: 1
 source:
   pdf_index: page 22
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=654

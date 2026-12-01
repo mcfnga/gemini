@@ -1,11 +1,43 @@
 catnum: "13.21"
-status: draft-pdf
+status: draft-archive
 sort: 233
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Five Block Row
 dates:
+  start: "1974"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RD74-5078
+  sequence_number: "544"
+nga_accession:
+- "1985.47.37"
+specifications: 25-color screenprint
+colors_or_sequence: '(screen) 1. light green, 2. red, 3. blue violet, 4. gray #16, 5. red, 6. turquoise
+  #20, 7. brown, 8. gray #12, 9. magenta, 10. turquoise #16, 11. purple, 12. gray #8, 13. turquoise #12,
+  14. blue, 15. gray #4, 16. yellow green, 17. turquoise #8, 18. white, 19. yellow, 20. olive green, 21.
+  blue, 22. turquoise #4, 23. dark green, 24. dark red, 25. overprint varnish'
+dimensions: 31.1 x 66.7 cm (12 1/4 x 26 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 50 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Gary Reams
+  edition_printing: Gary Reams
+  edition_production: null
+fabrication_notes: All screenprints were made from hand-cut stencils.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0084/00841018.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=233

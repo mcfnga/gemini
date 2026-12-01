@@ -1,11 +1,51 @@
 catnum: "41.80"
-status: draft-pdf
+status: draft-archive
 sort: 1645
 artist_no: 41
 artist: Robert Rauschenberg
+series: Pages and Fuses
 title: Page 5
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RR73-630
+  sequence_number: "518"
+nga_accession:
+- "1981.5.236"
+specifications: Handmade paper and cord
+colors_or_sequence: null
+dimensions: 53.3 x 68.6 cm (21 x 27 in.)
+notes_on_dimensions: Each sheet is 21 x 27 in.; overall dimensions with cord are 48 x 29 in.
+weight: null
+support: Handmade paper
+edition: 23 plus 7 AP, RTP, 2 GEL, SP
+collaboration:
+  supervision: Vera Freeman, Marius Peraudeau, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: The series Pages and Fuses was created at the Moulin a Papier Richard de Bas in Ambert,
+  France where paper has been made since the 14th century. In August 1973 the artist and his collaborators
+  spent four days at the paper mill constructing the standards for eleven editions. The master papermaker,
+  Marius Peraudeau, completed the editions while carefully following the set standards. Each piece in
+  this edition, Page 5, contains two sheets of natural-fiber handmade paper each formed into a mold shaped
+  to the design of the artist. A length of cord was laminated into the two sheets as they were being formed,
+  connecting them. The pieces were pressed and left to dry naturally. The mold for this edition was destroyed.
+  Documents dated January 26, 1974 recording this destruction are on file with the Registry of Ambert.
+remarks: It was the artist's intention that Page 5 be presented in a manner that would allow it to be
+  easily removed and held. Special drawers were designed for this presentation. The sheets are contained
+  in separate drawers, each resting at the bottom, with the connecting cord hanging freely at the right.
+  The artist's signature was embossed on each piece and the chop, print, and identification numbers were
+  placed on the reverse.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0059/00591001.jpg
+  count: 1
 source:
   pdf_index: page 55
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1645

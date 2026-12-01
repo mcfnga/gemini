@@ -1,11 +1,42 @@
 catnum: "41.217"
-status: draft-pdf
+status: draft-archive
 sort: 1782
 artist_no: 41
 artist: Robert Rauschenberg
+series: Speculations
 title: Break (Speculations)
 dates:
+  start: "1994"
+  signature: "1997"
   publication: "1997"
+  notes: null
+gemini:
+  work_number: RR94-5214
+  sequence_number: "1714"
+nga_accession: []
+specifications: 19-color screenprint
+colors_or_sequence: (screen) 1. magenta (tent), 2. yellow (tent), 3. cyan (tent), 4. black (tent), 5.
+  magenta (rubble), 6. yellow (rubble), 7. cyan (rubble), 8. black (rubble), 9. sepia (spot color), 10.
+  magenta (chair), 11. yellow (chair), 12. cyan (chair), 13. black (chair), 14. sepia (spot color), 15.
+  gray (spot color), 16. dark gray (spot color), 17. magenta (wash), 18. yellow (wash), 19. cyan (wash)
+dimensions: 174.6 x 118.7 cm (68 3/4 x 46 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor 640 gram
+edition: 37 plus 10 AP, RTP, PPII, 2 GEL, C, CI, 8 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Kadie Davison, Richard Kaz, James Reid
+  edition_printing: Kadie Davison, Richard Kaz
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0080/00801015.jpg
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1782

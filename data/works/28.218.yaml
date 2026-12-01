@@ -1,11 +1,39 @@
 catnum: "28.218"
-status: draft-pdf
+status: draft-archive
 sort: 894
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: White Curve
 dates:
+  start: "1997"
+  signature: "1998"
   publication: "1998"
+  notes: null
+gemini:
+  work_number: EK97-1405
+  sequence_number: "1745"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. gray (aluminum)
+dimensions: 42.2 x 41.9 cm (16 5/8 x 16 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 75 plus 20 AP, 15 PAP, RTP, 3 PP II, 2 GEL, 34 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid
+  edition_printing: Matthew Jackson, Richard Kaz, James Reid, Aaron Turner
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit the Henry Geldzahler Estate AIDS Project in 1998. The cancellation
+  proof has not yet been pulled.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 30
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=894

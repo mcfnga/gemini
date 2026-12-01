@@ -1,11 +1,43 @@
 catnum: "29.8"
-status: draft-pdf
+status: draft-archive
 sort: 953
 artist_no: 29
 artist: Edward Kienholz and Nancy Reddin Kienholz
+series: null
 title: The Econo-Can
 dates:
+  start: "1976"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: EK76-2040
+  sequence_number: "750"
+nga_accession:
+- "1981.5.207"
+specifications: Edition sculpture of metal with a Fresnel lens system
+colors_or_sequence: null
+dimensions: 30.5 x 21.9 x 21.6 cm (12 x 8 5/8 x 8 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 55 plus 12 AC, 3 SC, 3 GEL, 3 P
+collaboration:
+  supervision: Peter Carlson, Ronald McPherson, Jeff Sanders
+  experimentation_development: Peter Carlson, Ronald McPherson, Jeff Sanders
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Peter Carlson, Ronald McPherson, Jeff Sanders
+fabrication_notes: Openings were cut in a tin can. Components were then assembled and soldered onto the
+  can. Knobs were cemented into place and the base and cord were attached. A printed and engraved brass
+  tag was signed and numbered by the artist and attached to each sculpture prior to the artist's hand-application
+  of the epoxy resin.
+remarks: Cancellation is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0039/00391004.jpg
+  count: 1
 source:
   pdf_index: page 32
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=953

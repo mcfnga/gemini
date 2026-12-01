@@ -1,11 +1,42 @@
 catnum: "23.16"
-status: draft-pdf
+status: draft-archive
 sort: 473
 artist_no: 23
 artist: David Hockney
+series: null
 title: Wind
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: DH73-508
+  sequence_number: "440"
+nga_accession:
+- "1990.27.23"
+specifications: 11-color lithograph and screenprint
+colors_or_sequence: 1. light blue (aluminum), 2. medium blue (stone), 3. dark blue (stone), 4. yellow
+  (aluminum), 5. red (aluminum), 6. gray (stone), 7. pink (aluminum), 8. blue (aluminum), 9. dark gray
+  (screen), 10. dark green (screen), 11. blue (screen)
+dimensions: 101.6 x 78.7 cm (40 x 31 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 98 plus 12 AP, RTP, PPII, 3 GEL, 2 SP, CTP, WP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Daniel Freeman assisted by Serge Lozingot, Ronald Olds, Kenneth Tyler, Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0021/00211012.jpg
+  count: 1
 source:
   pdf_index: page 16
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=473

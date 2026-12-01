@@ -1,11 +1,41 @@
 catnum: "51.39"
-status: draft-pdf
+status: draft-archive
 sort: 2189
 artist_no: 51
 artist: Frank Stella
+series: null
 title: Irving Blum Memorial Edition
 dates:
+  start: "1967"
+  signature: "1967"
   publication: "1967"
+  notes: null
+gemini:
+  work_number: FS67-159
+  sequence_number: "74"
+nga_accession:
+- "1991.74.199"
+specifications: 1-color lithograph
+colors_or_sequence: 1. metallic silver (aluminum)
+dimensions: 66.0 x 78.7 cm (26 x 31 in.)
+notes_on_dimensions: null
+weight: null
+support: English vellum, graph
+edition: 16 plus 3 AP, 2 TP, RTP, PP II, 2 GEL, C, 12 State Proofs
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: 'Trial proofs are on Wove #4 paper.'
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0075/00751013.jpg
+  count: 1
 source:
   pdf_index: page 73
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2189

@@ -1,11 +1,41 @@
 catnum: "13.4"
-status: draft-pdf
+status: draft-archive
 sort: 216
 artist_no: 13
 artist: Ronald Davis
+series: Rectangle Series
 title: Four Circle
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: RD71-414
+  sequence_number: "360"
+nga_accession:
+- "1985.47.26"
+specifications: 6-color lithograph and screenprint
+colors_or_sequence: 1. blue (stone), 2. green (stone), 3. transparent silver-purple (aluminum), 4. gold
+  (stone), 5. red (stone), 6. metallic gold varnish (screen)
+dimensions: 76.2 x 99.7 cm (30 x 39 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 70 plus 9 AP, RTP, PPII, 3 GEL, 3 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ronald Olds assisted by Stuart Henderson, James Webb, Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0008/00081017.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=216

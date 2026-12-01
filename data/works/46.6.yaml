@@ -1,11 +1,41 @@
 catnum: "46.6"
-status: draft-pdf
+status: draft-archive
 sort: 1916
 artist_no: 46
 artist: Donald Saff
+series: null
 title: Lytton's Prologue
 dates:
+  start: "1983"
+  signature: "1984"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: DS83-3118
+  sequence_number: "1247"
+nga_accession:
+- "1989.55.61"
+specifications: 5-color gravure and aquatint with hand-coloring
+colors_or_sequence: (copper) 1. yellow (aquatint), 2. graphite (soft ground), 3. red (gravure), 4. black
+  (gravure)
+dimensions: 78.4 x 60.3 cm (30 7/8 x 23 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Rosapina white
+edition: 18 plus 4 AP, RTP, PP II, 2 GEL, TP, NGA, C
+collaboration:
+  supervision: Kenneth Farley, Doris Simmelink
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Doris Simmelink
+  edition_printing: Kenneth Farley, Doris Simmelink
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0068/00681006.jpg
+  count: 1
 source:
   pdf_index: page 64
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1916

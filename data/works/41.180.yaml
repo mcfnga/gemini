@@ -1,11 +1,50 @@
 catnum: "41.180"
-status: draft-pdf
+status: draft-archive
 sort: 1745
 artist_no: 41
 artist: Robert Rauschenberg
+series: Tibetan Keys and Locks
 title: Tibetan Locks (Curtain)
 dates:
+  start: "1986"
+  signature: "1986"
   publication: "1987"
+  notes: null
+gemini:
+  work_number: RR86-2143
+  sequence_number: "1311"
+nga_accession: []
+specifications: Edition wall relief with decals in photoscreenprint, hand-painted screenprint ink, aluminum,
+  powder-coating, and polyurethane
+colors_or_sequence: null
+dimensions: 76.2 x 76.2 x 29.2 cm (30 x 30 x 11 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 21 plus 8 AC, 2 GEL, SP, CI
+collaboration:
+  supervision: Mari Andrews, Ronald McPherson, James Reid
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Mari Andrews, Tom Carrol, Mick Chapick, Kenneth Herrand, Ann Johnston, Diana Kingsley,
+    Gary Knowlton, James Linza, Victor Lozano, Gary Macheel, Larry Mantello, James McGowan, Ronald McPherson,
+    Blue McRight, Octavio Molina, James Reid, Kieth Stevens, Tyler Vlahovich, Dirk Walter, Hope Weiss,
+    Therm-O-Namel, Action Finishes
+fabrication_notes: First, each welded shape was sanded and powder-coated. The photographs were collaged
+  and screenprinted onto adhesive-coated decal paper. These decals were applied to the surface of each
+  piece. One area of hand-painting was included on each work and once the decal application and this hand-painting
+  were completed, each piece was heated to a temperature of 200 degrees Farenheit for fifteen minutes
+  to bond the decals to the surface of the sculpture. Heat was released during this baking process through
+  an air hole that can be found on each work. Edition numbers were hand-painted. A clearcoat was sprayed
+  on each piece as the final step.
+remarks: The photographs were taken by the artist during his trip to Tibet. Each edition sculpture received
+  the artist's signature in English and Tibetan upon completion. Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0064/00641006.jpg
+  count: 1
 source:
   pdf_index: page 59
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1745

@@ -1,11 +1,41 @@
 catnum: "24.2"
-status: draft-pdf
+status: draft-archive
 sort: 556
 artist_no: 24
 artist: Bryan Hunt
+series: null
 title: Untitled (Floor Lamp with Palm Lake)
 dates:
+  start: "1986"
+  signature: null
   publication: "1989"
+  notes: Signature date is not applicable.
+gemini:
+  work_number: BH86-2146
+  sequence_number: "1394"
+nga_accession: []
+specifications: Lamp edition sculpture of steel, copper, and bronze
+colors_or_sequence: null
+dimensions: 148.6 x 55.9 x 43.2 cm (58 1/2 x 22 x 17 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 20 plus 4 AP, TP, P
+collaboration:
+  supervision: Mari Andrews, Stanley Grinstein, Joseph Helman, Warren Kolner
+  experimentation_development: Bryan Hunt
+  processing_proofing: null
+  edition_printing: null
+  edition_production: David Henderson, Warren Kolner, Lorenzo Studios
+fabrication_notes: The steel base was formed to the artist's specifications. A copper shade covers the
+  electrical socket and bulb. A cast bronze piece representing a lake sits on a small steel shelf approximately
+  1/3 of the distance up from the base.
+remarks: The trial proof is stamped 7/50 and the prototype is stamped 1/50. Cancellation is not applicable.
+copyright_line: © 2011 Bryan Hunt / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0025/00251011.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=556

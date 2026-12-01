@@ -1,11 +1,42 @@
 catnum: "41.138"
-status: draft-pdf
+status: draft-archive
 sort: 1703
 artist_no: 41
 artist: Robert Rauschenberg
+series: American Pewter with Burroughs
 title: American Pewter with Burroughs VI
 dates:
+  start: "1981"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: RR81-1015
+  sequence_number: "951"
+nga_accession:
+- "1988.74.110"
+specifications: 5-color lithograph with embossing
+colors_or_sequence: 1. black (aluminum), 2. silver (aluminum), 3. orange (aluminum), 4. blue (aluminum),
+  5. red (stone), 6. embossing (magnesium - photoengraved)
+dimensions: 80.6 x 59.1 cm (31 3/4 x 23 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Barcham Green Crisbrook
+edition: 43 plus 9 AP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Christine Fox, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Christine Fox, Krystine Graziano, Alan Holoubek, Serge Lozingot, Ronald McPherson,
+    James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Krystine Graziano, Alan Holoubek, James Reid, Chris Sukimoto
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0062/00621002.jpg
+  count: 1
 source:
   pdf_index: page 57
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1703

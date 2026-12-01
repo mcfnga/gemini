@@ -1,11 +1,42 @@
 catnum: "18.6"
-status: draft-pdf
+status: draft-archive
 sort: 314
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Yunan
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: SF71-405
+  sequence_number: "314"
+nga_accession:
+- "1986.90.8"
+specifications: 5-color lithograph
+colors_or_sequence: 1. yellow (aluminum), 2. red (stone), 3. magenta (aluminum), 4. green (stone), 5.
+  blue (stone)
+dimensions: 72.4 x 106.7 cm (28 1/2 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 66 plus 7 AP, 2 TP, RTP, PPII, 3 GEL, 10 CTP, 1 WP, 1 SP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Stuart Henderson assisted by Ronald Adams, Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0013/00131011.jpg
+  count: 1
 source:
   pdf_index: page 11
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=314

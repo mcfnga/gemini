@@ -1,11 +1,40 @@
 catnum: "28.258"
-status: draft-pdf
+status: draft-archive
 sort: 934
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Orange
 dates:
+  start: "2004"
+  signature: "2004"
   publication: "2004"
+  notes: null
+gemini:
+  work_number: EK04-1507
+  sequence_number: "2018"
+nga_accession:
+- "2005.97.5"
+specifications: 1-color lithograph
+colors_or_sequence: 1. orange (aluminum)
+dimensions: 40.6 x 30.5 cm (16 x 12 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 250, 44 AP, TP, RTP, PP II, 2 GEL, 20 SP, 10 PAP, 2 C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Beaumont Buck, James Reid
+  edition_printing: Beaumont Buck
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit America Coming Together (ACT) to help Democratic candidates
+  from the federal, state, and local levels during the 2004 campaign.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 32
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=934

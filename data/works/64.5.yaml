@@ -1,11 +1,41 @@
 catnum: "64.5"
-status: draft-pdf
+status: draft-archive
 sort: 2318
 artist_no: 64
 artist: Darryl Pottorf
+series: null
 title: Truck Stop de Marra Kech
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: DP99-5273
+  sequence_number: "1843"
+nga_accession: []
+specifications: 12-color screenprint with pencil drawing
+colors_or_sequence: (screen) 1. magenta, 2. yellow, 3. cyan, 4. black, 5. black touch, 6. magenta touch,
+  7. yellow touch, 8. magenta touch, 9. blue touch, 10. yellow touch, 11. white touch, 12. ultramarine
+  blue
+dimensions: 91.4 x 68.6 cm (36 x 27 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin 500 gram
+edition: 50 plus 8 AP, RTP, PP II, 2 GEL, 9 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Minyoung Park, James Reid
+  edition_printing: Minyoung Park, James Reid
+  edition_production: null
+fabrication_notes: The artist drew a horizontal pencil line above the truck window on the right side of
+  the print when signing the edition.
+remarks: The cancellation proof is on Rives BFK paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 78
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2318

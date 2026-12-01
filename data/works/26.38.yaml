@@ -1,11 +1,42 @@
 catnum: "26.38"
-status: draft-pdf
+status: draft-archive
 sort: 597
 artist_no: 26
 artist: Jasper Johns
+series: Fragment-According to What Series
 title: Coathanger and Spoon
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: JJ71-381
+  sequence_number: "290"
+nga_accession:
+- "1981.5.188"
+specifications: 7-color lithograph
+colors_or_sequence: 1. gray (aluminum), 2. light green (stone), 3. black (stone), 4. light green transparent
+  (aluminum), 5. transparent black (aluminum), 6. red to yellow to blue (aluminum - blended colors in
+  one printing), 7. green-black to white (aluminum - blended colors in one printing)
+dimensions: 86.4 x 64.1 cm (34 x 25 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches
+edition: 76 plus 12 AP, 3 TP, RTP, PPII, 3 GEL, 20 OP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Charles Ritt assisted by Ronald Adams
+  edition_production: null
+fabrication_notes: null
+remarks: Among the 20 other proofs are 2 black proofs of each printing element made on edition paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0086/00861005.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=597

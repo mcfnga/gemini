@@ -1,11 +1,39 @@
 catnum: "36.51"
-status: draft-pdf
+status: draft-archive
 sort: 1432
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: Verso Recto (State II)
 dates:
+  start: "1998"
+  signature: "1998"
   publication: "1998"
+  notes: null
+gemini:
+  work_number: BN98-3266B
+  sequence_number: "1753"
+nga_accession: []
+specifications: 2-color lithograph and screenprint
+colors_or_sequence: 1. black (lithographic wash), 2. black (screen) [made from element used to print BN96-3266]
+dimensions: 56.5 x 73.0 cm (22 1/4 x 28 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Gravure
+edition: 50 plus 10 AP, TP, RTP, PP II, 3 GEL, 5 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Matthew Jackson, Richard Kaz, Aaron Turner, Jennifer Turner
+  edition_printing: Richard Kaz, James Reid, Aaron Turner, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 48
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1432

@@ -1,11 +1,40 @@
 catnum: "41.203"
-status: draft-pdf
+status: draft-archive
 sort: 1768
 artist_no: 41
 artist: Robert Rauschenberg
+series: Illegal Tender L.A.
 title: Fest
 dates:
+  start: "1991"
+  signature: "1992"
   publication: "1992"
+  notes: Date inscribed is 1991-1992.
+gemini:
+  work_number: RR91-1286
+  sequence_number: "1535"
+nga_accession: []
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum) 1. yellow, 2. rose red, 3. blue, 4. black
+dimensions: 66.0 x 53.3 cm (26 x 21 in.)
+notes_on_dimensions: null
+weight: null
+support: HMP Koller handmade off-white
+edition: 51 plus 10 AP, RTP, PP II, 2 GEL, C, RRF, 4 SP
+collaboration:
+  supervision: Darryl Pottorf, James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Kenneth Farley, Mark Mahaffey, Kyle Millitzer, James Reid, Carmen
+    Schilaci, Mark Schultz, Claudio Stickar
+  edition_printing: Kenneth Farley
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 white paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0065/00651010.jpg
+  count: 1
 source:
   pdf_index: page 59
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1768

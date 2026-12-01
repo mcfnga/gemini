@@ -1,11 +1,39 @@
 catnum: "28.227"
-status: draft-pdf
+status: draft-archive
 sort: 903
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Black Curve
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: EK99-1450
+  sequence_number: "1809"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 76.2 x 58.1 cm (30 x 22 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 35 plus 10 AP, 3 TP, RTP, PP II, 2 GEL, 7 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid, Amy Robinson
+  edition_printing: Xavier Fumat, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: Because EK99-1446 and EK99-1450 were produced from the same lithographic plate, the cancellations
+  from EK99-1446 serve as the cancellations for EK99-1450.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 31
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=903

@@ -1,11 +1,41 @@
 catnum: "26.103"
-status: draft-pdf
+status: draft-archive
 sort: 668
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Cicada
 dates:
+  start: "1981"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: JJ81-1003
+  sequence_number: "923"
+nga_accession:
+- "1988.74.67"
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum - liquid tusche and litho pencil) 1. red , 2. blue, 3. yellow, 4. black
+dimensions: 88.9 x 66.0 cm (35 x 26 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 58 plus 12 AP, RTP, PP II, 3 GEL, NGA, WP, 8 EB, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Christine Fox, Serge Lozingot, James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Christine Fox, Chris Sukimoto
+  edition_production: null
+fabrication_notes: Element 1 was reworked and became the 3rd element of JJ81-1003. Element 2 was reworked
+  and became the 1st element of JJ81-1003. Element 3 was reworked and became the 2nd element from JJ81-1003.
+remarks: null
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0029/00291017.jpg
+  count: 1
 source:
   pdf_index: page 23
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=668

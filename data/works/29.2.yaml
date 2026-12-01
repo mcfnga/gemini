@@ -1,11 +1,46 @@
 catnum: "29.2"
-status: draft-pdf
+status: draft-archive
 sort: 947
 artist_no: 29
 artist: Edward Kienholz
+series: null
 title: 'Documentation Book: Five Car Stud and Sawdy'
 dates:
+  start: "1971"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: EK71-2024A
+  sequence_number: "380"
+nga_accession:
+- "1991.74.133"
+specifications: Photo offset reproductions, photographs, and magazine clippings in a plastic three-ring
+  binder with acetate sheet protectors
+colors_or_sequence: null
+dimensions: 29.2 x 26.7 x 6.3 cm (11 1/2 x 10 1/2 x 2 1/2 in.)
+notes_on_dimensions: null
+weight: 4 1/2 lb.
+support: null
+edition: 55 signed and numbered for the EdK71-2024 edition only plus 44 signed and unnumbered, 3 AC, "A"
+  prototype
+collaboration:
+  supervision: Kenneth Tyler, Jeff Sanders assisted by Edward Kienholz, Peter Carlson, Raul Guerrero
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: This hand-assembled book is comprised of proof sheets and enlarged photographic images,
+  articles, clippings, and a text written by and signed by the artist. It documents the construction of
+  the Five Car Stud tableau from its inception to the installation at Gemini G.E.L. for the purpose of
+  creating the Sawdy multiple.
+remarks: The work was signed and numbered on a brass plate attached to frame. The offset plates were destroyed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0088/00881014.jpg
+  - d0088/00881015.jpg
+  count: 2
 source:
   pdf_index: page 32
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=947

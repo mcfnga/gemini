@@ -1,11 +1,43 @@
 catnum: "51.62"
-status: draft-pdf
+status: draft-archive
 sort: 2212
 artist_no: 51
 artist: Frank Stella
+series: Newfoundland Series
 title: River of Ponds III
 dates:
+  start: "1970"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: FS70-356
+  sequence_number: "272"
+nga_accession:
+- "1991.74.219"
+specifications: 9-color lithograph
+colors_or_sequence: '(aluminum) 1. red flat, 2. purple flat, 3. purple line, 4. orange flat, 5. green
+  flat, 6. brown gray flat, 7. black flat, 8. gloss varnish (printed over color #6), 9. gloss varnish
+  (printed over color #2)'
+dimensions: 96.5 x 96.5 cm (38 x 38 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 75 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Ronald Olds assisted by Daniel Freeman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0076/00761015.jpg
+  count: 1
 source:
   pdf_index: page 74
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2212

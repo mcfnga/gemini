@@ -1,11 +1,41 @@
 catnum: "51.44"
-status: draft-pdf
+status: draft-archive
 sort: 2194
 artist_no: 51
 artist: Frank Stella
+series: Aluminum Series
 title: Six Mile Bottom
 dates:
+  start: "1970"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: FS70-314
+  sequence_number: "216"
+nga_accession:
+- "1991.74.204"
+specifications: 3-color lithograph and screenprint
+colors_or_sequence: 1. light gray (screen), 2. metallic silver (aluminum), 3. varnish (aluminum)
+dimensions: 40.6 x 55.9 cm (16 x 22 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 75 plus 6 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Andrew Vlady assisted by Timothy Isham
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0075/00751018.jpg
+  count: 1
 source:
   pdf_index: page 74
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2194

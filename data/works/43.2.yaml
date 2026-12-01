@@ -1,11 +1,41 @@
 catnum: "43.2"
-status: draft-pdf
+status: draft-archive
 sort: 1836
 artist_no: 43
 artist: James Rosenquist
+series: null
 title: Head Stand
 dates:
+  start: "1977"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: JR77-822
+  sequence_number: "777"
+nga_accession:
+- "1981.5.248"
+specifications: 10-color lithograph
+colors_or_sequence: (aluminum) 1. green, 2. yellow, 3. blue/gray, 4. orange, 5. brown, 6. red, 7. red,
+  8. blue, 9. red, 10. black
+dimensions: 56.5 x 112.1 cm (22 1/4 x 44 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Okawara
+edition: 39 plus 9 AP, 3 TP, 3 HC, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot, James Webb, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Mark Stock, James Webb,
+  edition_printing: Edward Henderson, James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proof 2/3 is on Stonehenge Roll paper.
+copyright_line: © James Rosenquist and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0066/00661002.jpg
+  count: 1
 source:
   pdf_index: page 62
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1836

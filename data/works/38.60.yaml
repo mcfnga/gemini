@@ -1,11 +1,43 @@
 catnum: "38.60"
-status: draft-pdf
+status: draft-archive
 sort: 1522
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Study for Sneaker Lace - Black
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: CO89-1233
+  sequence_number: "1521"
+nga_accession: []
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. dark gray (wash), 2. blue gray, 3. light gray
+dimensions: 170.2 x 105.4 cm (67 x 41 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 35 plus 10 AP, 9 TP, RTP, PP II, 3 GEL, C, 6 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Baughman, Kenneth Farley, Diana Kingsley, Mark Mahaffey, Carlos Moreno, Ryu
+    Okabayashi, Carmen Schilaci, Claudio Stickar
+  edition_printing: James Baughman, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: 'Paper and dimensions of the trial proofs vary as follows: TP 1 Rives BFK white (66 x 42 in.),
+  TP 2 Rives BFK white (66 x 42 in.), TP 3 Arches 88 black (66 x 42 in.), TP 4 Arches 88 black (66 x 42
+  in.), TP 5 Rives BFK white (66 x 42 in.), TP 6 Rives BFK white (66 x 42 in.), TP 7 Arches 88 black (66
+  x 42 in.), TP 8 Rives BFK white (68 1/2 x 42 in.), and TP 9 Rives BFK white (69 x 40 in.).'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0053/00531016.jpg
+  count: 1
 source:
   pdf_index: page 51
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1522

@@ -1,11 +1,40 @@
 catnum: "23.79"
-status: draft-pdf
+status: draft-archive
 sort: 536
 artist_no: 23
 artist: David Hockney
+series: null
 title: 'Big Celiaprint #1'
 dates:
+  start: "1981"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: DH81-955
+  sequence_number: "980"
+nga_accession:
+- "1988.74.62"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - tusche wash)
+dimensions: 120.7 x 143.5 cm (47 1/2 x 56 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 100 plus 15 AP, RTP, PPII, 2 SP, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Alan Holoubek, Yasutoshi Ishibashi, Serge Lozingot, James Reid, Anthony Zepeda
+  edition_printing: Krystine Graziano, Michael Harrigan, Alan Holoubek
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0024/00241013.jpg
+  count: 1
 source:
   pdf_index: page 18
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=536

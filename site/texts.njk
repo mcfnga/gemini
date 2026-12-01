@@ -6,11 +6,17 @@ permalink: /texts/
 ---
 <h1>Essays &amp; guide</h1>
 {% if catalogue.texts.length %}
-<ul class="text-list">
-{% for t in catalogue.texts %}
-  <li><a href="{{ t.url }}">{{ t.title }}</a>{% if t.status == "needs-review" %} <span class="src">draft</span>{% endif %}</li>
-{% endfor %}
-</ul>
+<p class="lede">The texts of the original online catalogue (2001–2024), recovered from the National Gallery of Art's web archive.</p>
+{% for g in catalogue.textGroups %}{% if g.key != "hidden" %}
+<section class="text-group">
+  <h2>{{ g.label }}</h2>
+  <ol class="text-list{% if g.key != 'essay' %} plain{% endif %}">
+  {% for t in g.texts %}
+    <li><a href="{{ t.url }}">{{ t.title | replace("Essay: ", "") }}</a>{% if t.status == "needs-review" %} <span class="src">draft</span>{% endif %}</li>
+  {% endfor %}
+  </ol>
+</section>
+{% endif %}{% endfor %}
 {% else %}
 <p class="lede">The catalogue's essay, user guide, glossary, glossary of impressions and credits are being recovered from the 2024 archive of the original site. They will appear here once imported and reviewed.</p>
 {% endif %}

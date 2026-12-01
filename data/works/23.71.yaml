@@ -1,11 +1,39 @@
 catnum: "23.71"
-status: draft-pdf
+status: draft-archive
 sort: 528
 artist_no: 23
 artist: David Hockney
+series: A Series of Hand Drawn Lithographs from 1979-80
 title: Celia Pondering
 dates:
+  start: "1980"
+  signature: "1995"
   publication: "1995"
+  notes: null
+gemini:
+  work_number: DH80-977
+  sequence_number: "1648"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. sepia (aluminum)
+dimensions: 94.0 x 76.2 cm (37 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 30 plus 8 AP, RTP, PPII, SP, 2 GEL
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid, Desiree Scott
+  edition_printing: Eric Donato, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: No cancellation proof has been documented yet.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0024/00241005.jpg
+  count: 1
 source:
   pdf_index: page 18
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=528

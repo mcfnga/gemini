@@ -1,11 +1,39 @@
 catnum: "47.128"
-status: draft-pdf
+status: draft-archive
 sort: 2046
 artist_no: 47
 artist: Richard Serra
+series: Venice Notebook 2001
 title: 'Venice Notebook 2001, #5'
 dates:
+  start: "2001"
+  signature: "2002"
   publication: "2002"
+  notes: Portions of the edition were signed on several dates beginning in 2002 and completed in 2003.
+gemini:
+  work_number: RS01-3318
+  sequence_number: "1913"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 flat (sprayed onto entire surface)
+dimensions: 40.6 x 45.7 cm (16 x 18 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Tiepolo
+edition: 60 plus 10 AP, TP, RTP, PP II, 2 GEL, 6 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat
+  edition_printing: Xavier Fumat
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 69
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2046

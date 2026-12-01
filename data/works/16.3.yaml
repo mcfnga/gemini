@@ -1,11 +1,46 @@
 catnum: "16.3"
-status: draft-pdf
+status: draft-archive
 sort: 293
 artist_no: 16
 artist: Mark di Suvero
+series: null
 title: Delivered Word
 dates:
+  start: "1979"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: MdS80-2054
+  sequence_number: "932"
+nga_accession: []
+specifications: 4-piece edition sculpture of copper-plated aluminum
+colors_or_sequence: null
+dimensions: 44.5 x 29.2 x 1.6 cm (17 1/2 x 11 1/2 x 5/8 in.)
+notes_on_dimensions: The configuration of the edition sculpture is variable and many sizes are possible.
+  The listed dimensions represent the sculpture in its most compact arrangement, fit together like a puzzle.
+weight: null
+support: null
+edition: 75 plus 11 AC, 5 SP, 3 GEL, NGA, P
+collaboration:
+  supervision: Peter Carlson, Stanley Grinstein, Nancy Jones
+  experimentation_development: Stanley Grinstein, Ronald McPherson
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Peter Carlson, Stanley Grinstein, Nancy Jones
+fabrication_notes: The 4 pieces of each sculpture were cut from an aluminum plate on a 20 in. band saw
+  using a 3/16 in. blade with 4 teeth per inch. The burring of cut edges was done with a 9 carbide-cutter
+  and die-grinder. The surface of the 5/8 in. aluminum was left with its natural finish, copper-plated,
+  given a patina of liver of sulfur, and then gently hand-burnished to enhance the shine and patina.
+remarks: The artist's signature was inscribed by hand on the face of one of the 4 sculpture pieces. Gemini
+  documentation information was stamped on the edge. The prototype has a rough steel finish. Cancellation
+  is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0012/00121005.jpg
+  - d0012/00121006.jpg
+  count: 2
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=293

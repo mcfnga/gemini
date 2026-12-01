@@ -1,11 +1,43 @@
 catnum: "18.30"
-status: draft-pdf
+status: draft-archive
 sort: 338
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Point
 dates:
+  start: "1975"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: SF75-729
+  sequence_number: "709"
+nga_accession:
+- "1981.5.170"
+specifications: 5-color lithograph
+colors_or_sequence: '(stone) 1. black (plate #1), 2. black (plate #2), 3. black (plate #3), 4. black (plate
+  #4), 5. black (plate #5)'
+dimensions: 91.4 x 91.4 cm (36 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 26 plus 10 AP, 3 TP, CTP, RTP, PPII, 3 GEL, WP, 5 PP, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, James Webb
+  edition_printing: Serge Lozingot, Ronald McPherson assisted by Edward Henderson, James Webb, Anthony
+    Zepeda
+  edition_production: null
+fabrication_notes: All of the stones were created using tusche wash.
+remarks: All of the stones were also used for SF75-726 and SF75-727.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0085/00851006.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=338

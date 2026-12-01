@@ -1,11 +1,43 @@
 catnum: "15.13"
-status: draft-pdf
+status: draft-archive
 sort: 282
 artist_no: 15
 artist: Richard Diebenkorn
+series: null
 title: 'Untitled #2'
 dates:
+  start: "1992"
+  signature: null
   publication: "1993"
+  notes: Estate stamped 1993
+gemini:
+  work_number: RiDi92-1330
+  sequence_number: "1592"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 27.9 x 38.1 cm (11 x 15 in.)
+notes_on_dimensions: null
+weight: null
+support: Hahnemühle German etching
+edition: 53 plus 8 AP, OKP, RTP, PPII, 3 GEL, 2 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Reid
+  edition_printing: James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: 'The cancellation proof was printed on Arches 88 paper. On January 19, 1993, the artist signed
+  the RTP as "OK to Print." The edition was printed but remained unsigned at his death on March 30, 1993.
+  On September 13, 1993, all unsigned prints were screenprinted with the estate stamp approved by Phyllis
+  Diebenkorn, the artist''s widow, and subsequently numbered by the Gemini curator. Edition numbers 1-30,
+  AP1 through AP8, and SP1 are portfolios which consist of Untitled #1 through Untitled #8.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0011/00111014.jpg
+  count: 1
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=282

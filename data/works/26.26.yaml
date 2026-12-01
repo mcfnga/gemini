@@ -1,11 +1,47 @@
 catnum: "26.26"
-status: draft-pdf
+status: draft-archive
 sort: 585
 artist_no: 26
 artist: Jasper Johns
+series: Lead Reliefs
 title: The Critic Smiles
 dates:
+  start: "1968"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: JJ69-218
+  sequence_number: "130"
+nga_accession:
+- "1985.4.1"
+specifications: Lead relief with polystyrene and wood backing in an aluminum frame
+colors_or_sequence: null
+dimensions: 58.4 x 43.2 cm (23 x 17 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 60 plus 10 AP, 2 TP, RTP, 3 GEL
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: null
+  edition_production: null
+fabrication_notes: The models for the reliefs were created by the artist in either wax or plaster. From
+  these models, cast metal and epoxy forming molds were made. Very soft cold-rolled sheet lead (.015)
+  was formed in these molds to create the relief image. After forming, the metal embossment was adhered
+  to rigid polystyrene backings supported with wood. The three layers of materials were encased in a welded
+  aluminum frame. Each lead surface was cleaned to permit natural oxidation through the years. In this
+  series of five lead reliefs, three of them incorporated additions of surface materials other than lead.
+  The Critic Smiles has a tin-leafed toothbrush handle and a cast gold crown glued over four teeth.
+remarks: Each original was hand-signed and numbered by the artist with an electric steel stylus. The Gemini
+  chop was hand-stamped into the lead. The cancellation proof is not applicable.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0026/00261008.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=585

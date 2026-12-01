@@ -1,11 +1,41 @@
 catnum: "23.15"
-status: draft-pdf
+status: draft-archive
 sort: 472
 artist_no: 23
 artist: David Hockney
+series: null
 title: Snow Without Color
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: DH73-506A
+  sequence_number: "446"
+nga_accession:
+- "1981.5.181"
+specifications: 9-color lithograph and screenprint
+colors_or_sequence: 1. black (stone), 2. black (stone), 3. black (stone), 4. black (stone), 5. black (stone),
+  6. gray (aluminum), 7. black (stone), 8. transparent white (screen), 9. white (screen)
+dimensions: 101.6 x 81.3 cm (40 x 32 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 38 plus 10 AP, TP, RTP, SP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Serge Lozingot, James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: This is the state edition of DH73-506.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0021/00211011.jpg
+  count: 1
 source:
   pdf_index: page 16
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=472

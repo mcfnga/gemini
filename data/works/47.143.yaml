@@ -1,11 +1,39 @@
 catnum: "47.143"
-status: draft-pdf
+status: draft-archive
 sort: 2061
 artist_no: 47
 artist: Richard Serra
+series: Venice Notebook 2001
 title: 'Venice Notebook 2001, #18'
 dates:
+  start: "2001"
+  signature: "2003"
   publication: "2003"
+  notes: null
+gemini:
+  work_number: RS03-3338
+  sequence_number: "1965"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 flat (sprayed onto entire surface)
+dimensions: 40.6 x 45.7 cm (16 x 18 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Tiepolo
+edition: 60 plus 11 AP, TP, RTP, PP II, 2 GEL, 5 SP
+collaboration:
+  supervision: Xavier Fumat, James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Carmen Schilaci
+  edition_printing: Xavier Fumat
+  edition_production: null
+fabrication_notes: null
+remarks: The trial proof is on Arches Cover paper. The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 69
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2061

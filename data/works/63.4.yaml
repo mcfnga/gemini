@@ -1,11 +1,40 @@
 catnum: "63.4"
-status: draft-pdf
+status: draft-archive
 sort: 2300
 artist_no: 63
 artist: Brice Marden
+series: null
 title: Greyer Muses
 dates:
+  start: "1999"
+  signature: "2001"
   publication: "2001"
+  notes: null
+gemini:
+  work_number: BM99-1433
+  sequence_number: "1868"
+nga_accession: []
+specifications: 3-color etching and lithograph
+colors_or_sequence: 1. green (copper), 2. red (copper), 3. green gray (aluminum)
+dimensions: 55.9 x 76.2 cm (22 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin white
+edition: 45 plus 8 AP, TP, RTP, PP II, 2 GEL, 4 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Matthew Jackson, Richard Kaz, James Reid, Amy Robinson, Maureen M.
+    Staley, Jennier Turner
+  edition_printing: Xavier Fumat, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Brice Marden / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 77
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2300

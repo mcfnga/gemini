@@ -1,11 +1,41 @@
 catnum: "39.2"
-status: draft-pdf
+status: draft-archive
 sort: 1535
 artist_no: 39
 artist: Ken Price
+series: Figurine Cup Series
 title: Figurine Cup II
 dates:
+  start: "1969"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: KP69-268
+  sequence_number: "194"
+nga_accession:
+- "1985.47.147"
+specifications: 8-color lithograph
+colors_or_sequence: 1. yellow (aluminum), 2. umber (aluminum), 3. green (aluminum), 4. light green (aluminum),
+  5. peach (aluminum), 6. purple (aluminum), 7. blue (aluminum), 8. greens (colored pencil)
+dimensions: 55.9 x 45.7 cm (22 x 18 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 60 plus 6 AP, TP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Timothy Huchthausen assisted by Andrew Vlady
+  edition_production: null
+fabrication_notes: The artist shaded inside the cup top with colored pencils.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0054/00541005.jpg
+  count: 1
 source:
   pdf_index: page 52
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1535

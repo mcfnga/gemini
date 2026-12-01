@@ -1,11 +1,42 @@
 catnum: "33.8"
-status: draft-pdf
+status: draft-archive
 sort: 1108
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Black Rainbow Over Oedipus at Thebes II
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: MM87-1165
+  sequence_number: "1391"
+nga_accession:
+- "1991.74.161"
+specifications: 5-color lithograph and screenprint
+colors_or_sequence: 1. stone yellow (screen), 2. stone yellow (screen), 3. blue (aluminum - tusche wash
+  on Mylar - photo plate), 4. purple (aluminum - tusche wash on Mylar - photo plate), 5. white (aluminum
+  - tusche wash on Mylar - photo plate)
+dimensions: 119.4 x 146.1 cm (47 x 57 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 32 plus 8 AP, CTP, RTP, PP II, 3 GEL, SP
+collaboration:
+  supervision: Kenneth Farley
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Claudio Stickar
+  edition_printing: Kenneth Farley, Ryu Okabayashi
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was documented with MM87-1164.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0045/00451011.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1108

@@ -1,11 +1,42 @@
 catnum: "63.2"
-status: draft-pdf
+status: draft-archive
 sort: 2298
 artist_no: 63
 artist: Brice Marden
+series: null
 title: Eagles Mere Muses
 dates:
+  start: "1999"
+  signature: "2001"
   publication: "2001"
+  notes: null
+gemini:
+  work_number: BM99-1431
+  sequence_number: "1866"
+nga_accession:
+- "2001.74.9"
+specifications: 5-color etching and lithograph
+colors_or_sequence: 1. gray (copper), 2. blue (aluminum), 3. green (aluminum), 4. gray (aluminum), 5.
+  orange (aluminum)
+dimensions: 55.9 x 76.2 cm (22 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin white
+edition: 45 plus 8 AP, TP, RTP, PP II, 2 GEL, 2 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Matthew Jackson, Richard Kaz, James Reid, Amy Robinson, Maureen M.
+    Staley, Jennifer Turner
+  edition_printing: Amy Robinson, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Brice Marden / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 77
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2298

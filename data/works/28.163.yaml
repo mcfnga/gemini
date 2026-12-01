@@ -1,11 +1,40 @@
 catnum: "28.163"
-status: draft-pdf
+status: draft-archive
 sort: 839
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Blue Curve (State I)
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: EK87-1168A
+  sequence_number: "1350"
+nga_accession:
+- "1991.74.117"
+specifications: 1-color lithograph
+colors_or_sequence: 1. blue (aluminum - texture)
+dimensions: 95.2 x 213.4 cm (37 1/2 x 84 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 15 plus 6 AP, TP, CTP, RTP, 3 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Diedre Austin, Ryu Okabayashi, James Reid
+  edition_printing: Diedre Austin, Kenneth Farley, Serge Lozingot, Andrew Rubin, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: Cancellation was documented with EK87-1168. The same element was used for that edition.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0036/00361008.jpg
+  count: 1
 source:
   pdf_index: page 28
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=839

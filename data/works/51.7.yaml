@@ -1,11 +1,44 @@
 catnum: "51.7"
-status: draft-pdf
+status: draft-archive
 sort: 2157
 artist_no: 51
 artist: Frank Stella
+series: null
 title: Ossipee
 dates:
+  start: "1967"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: FS67-116
+  sequence_number: "550"
+nga_accession:
+- "1983.71.32"
+specifications: 9-color lithograph and screenprint
+colors_or_sequence: 1. gray line (polyester screen - hand-cut lacquer stencil), 2. gray (aluminum), 3.
+  transparent gray (aluminum), 4. burnt orange (aluminum), 5. transparent orange (aluminum), 6. orange
+  (aluminum), 7. gray blue (aluminum), 8. transparent gray glaze (aluminum), 9. transparent burnt orange
+  glaze (aluminum)
+dimensions: 43.8 x 56.5 cm (17 1/4 x 22 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 300 gram
+edition: 100 plus 10 AP, 4 TP, RTP, PPII, 3 GEL, 4 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Ronald McPherson, Bruce Porter, Kenneth Tyler
+  edition_printing: Lithography by Bruce Porter assisted by Robbin Geiger. Screenprinting by Jeffrey Wasserman.
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0074/00741001.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2157

@@ -1,11 +1,46 @@
 catnum: "18.33"
-status: draft-pdf
+status: draft-archive
 sort: 341
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Untitled
 dates:
+  start: "1976"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: SF76-791
+  sequence_number: "752"
+nga_accession:
+- "1991.74.38"
+specifications: 10-color lithograph
+colors_or_sequence: '(aluminum) 1. black (plate #1 - left triangle), 2. victory blue (plate #1 - right
+  triangle), 3. blue stone bright cyan (plate #5 - left triangle), 4. green/black (plate #5 - right triangle),
+  5. off-cerulean blue (plate #4 - left triangle), 6. red/black (plate #4 - right triangle), 7. blue/black
+  (plate #3 - left triangle), 8. stone special blue (plate #3 - right triangle), 9. stone monastral green
+  (plate #2 - left triangle), 10. green/black oriental (plate #2 - right triangle)'
+dimensions: 129.4 x 129.5 cm (50 15/16 x 51 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 25 plus 8 AP, 5 TP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Mark Stock, James Webb
+  edition_printing: Mark Stock assisted by Edward Henderson
+  edition_production: null
+fabrication_notes: null
+remarks: 'Cancellation was documented with SF76-790. Plates #1, #3, #4, and #5 were also used in SF75-728,
+  SF75-730, and SF76-790. Plate #2 was also used in SF-75-730 and SF76-790.'
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0014/00141015.jpg
+  count: 1
 source:
   pdf_index: page 12
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=341

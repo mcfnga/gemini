@@ -1,11 +1,41 @@
 catnum: "41.215"
-status: draft-pdf
+status: draft-archive
 sort: 1780
 artist_no: 41
 artist: Robert Rauschenberg
+series: Speculations
 title: Daze (Speculations)
 dates:
+  start: "1994"
+  signature: "1997"
   publication: "1997"
+  notes: null
+gemini:
+  work_number: RR94-5212
+  sequence_number: "1710"
+nga_accession: []
+specifications: 10-color screenprint
+colors_or_sequence: (screen) 1. magenta (chairs), 2. yellow (chairs), 3. cyan (chairs), 4. black (chairs),
+  5. sepia (spot color), 6. magenta (water), 7. yellow (water), 8. cyan (water), 9. black (water), 10.
+  sepia (spot color)
+dimensions: 132.1 x 80.6 cm (52 x 31 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Lana Lanaquarelle Watercolor 640 gram
+edition: 39 plus 8 AP, RTP, PPII, 2 GEL, C, 4 SP, CI
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Kadie Davison, Richard Kaz, James Reid
+  edition_printing: Kadie Davison, Richard Kaz
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0080/00801013.jpg
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1780

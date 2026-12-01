@@ -1,11 +1,40 @@
 catnum: "31.84"
-status: draft-pdf
+status: draft-archive
 sort: 1057
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Yellow Brushstroke
 dates:
+  start: "1984"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RL84-3128
+  sequence_number: "1250"
+nga_accession:
+- "1989.55.50"
+specifications: 2-color photoetching
+colors_or_sequence: (copper) 1. yellow (hand-drawn transparency), 2. black (photo)
+dimensions: 78.7 x 50.5 cm (31 x 19 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 40 plus 11 AP, RTP, PP II, 3 GEL, SP, C
+collaboration:
+  supervision: Kenneth Farley
+  experimentation_development: null
+  processing_proofing: Doris Simmelink, Kenneth Farley
+  edition_printing: Kenneth Farley
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has been pulled but not yet signed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431015.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1057

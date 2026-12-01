@@ -1,11 +1,45 @@
 catnum: "39.29"
-status: draft-pdf
+status: draft-archive
 sort: 1562
 artist_no: 39
 artist: Ken Price
+series: null
 title: Bolivar
 dates:
+  start: "1998"
+  signature: "1998"
   publication: "1998"
+  notes: 1/25 through 10/25 were signed in 1998; 11/25 through 24/25 were signed in 1999; 25/25, AC1/9
+    through AC9/9, 2 GEL, and SP1/5 through SP5/5 were signed in 2000.
+gemini:
+  work_number: KP98-2183
+  sequence_number: "1767"
+nga_accession:
+- "2001.74.13"
+specifications: Fired and painted clay
+colors_or_sequence: null
+dimensions: 19.1 x 20.3 x 15.2 cm (7 1/2 x 8 x 6 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 25 plus 9 AP, 2 GEL, 5 SP
+collaboration:
+  supervision: Henry Takemoto, Ken Price, Happy Price
+  experimentation_development: Henry Takemoto, Ken Price, Happy Price
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Henry Takemoto, Ken Price, Happy Price
+fabrication_notes: 'Henry Takemoto made the molds and then cast and fired the pieces. The interior and
+  exterior of each object were surfaced and painted with a 50/50 mix of Mars black and Thalo blue Liquitex,
+  then sanded and repainted with transparent acrylic paint. Each facet of the sculpture was coated with
+  light emerald green and white Liquitex. The putty on the body consists of powder (Fixall) and Golden''s
+  Polymer Medium (gloss). This was sanded and coated with thinned transparent Hooker''s green Liquitex.
+  For extra surface strength, Nova Color #205 Matte Varnish was used on the entire body except the face.'
+remarks: Henry Takemoto broke the mold, in effect canceling the edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 53
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1562

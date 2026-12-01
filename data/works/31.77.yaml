@@ -1,11 +1,48 @@
 catnum: "31.77"
-status: draft-pdf
+status: draft-archive
 sort: 1050
 artist_no: 31
 artist: Roy Lichtenstein
+series: Paintings Series
 title: Painting on Canvas
 dates:
+  start: "1983"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: RL83-1081
+  sequence_number: "1141"
+nga_accession:
+- "1988.74.92"
+specifications: 10-color woodcut, lithograph, screenprint, and collage
+colors_or_sequence: 1. gray (aluminum - tusche wash transfer drawing), 2. blue (aluminum - tusche wash
+  transfer drawing) 3. (aluminum - green - photo flat), 4. tan/light green (aluminum - photo flat), 4.
+  blue (aluminum - photo flat), 5. hansa yellow light (aluminum - photo flat), 6. black (photo), 7. blue/black
+  (wood block - key block - 11-ply), 8. silver (screen), 9. silver foil (collage)
+dimensions: 85.7 x 73.3 cm (33 3/4 x 28 7/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Krystine Graziano, Alan Holoubek, Serge Lozingot, Ronald McPherson,
+    James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Krystine Graziano, Alan Holoubek, Kevin Kennedy, Ronald McPherson
+  edition_production: null
+fabrication_notes: 'Wood block was Baltic Birch. The 8th printing, the silver screenprint ,actually consisted
+  of 5 printings: 2 flat white, 1 gloss white, and 2 silver. For the 9th printing, the silver foil, 2
+  mil clear Mylar was coated with acrylic pressure-sensitive adhesive and then a release paper. Using
+  a hot-stamping, metallic foil was rolled onto the Mylar. The foil was then die-cut, hand-applied and
+  run through the litho press.'
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431008.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1050

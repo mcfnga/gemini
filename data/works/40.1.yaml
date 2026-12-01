@@ -1,11 +1,40 @@
 catnum: "40.1"
-status: draft-pdf
+status: draft-archive
 sort: 1565
 artist_no: 40
 artist: Joseph Raffael
+series: null
 title: Boy Touching Man Touching Upper Lip
 dates:
+  start: "1966"
+  signature: "1967"
   publication: "1967"
+  notes: null
+gemini:
+  work_number: JR66-2001
+  sequence_number: "24"
+nga_accession:
+- "1985.47.152"
+specifications: 1-color lithograph
+colors_or_sequence: 1. brown black (stone)
+dimensions: 58.4 x 71.8 cm (23 x 28 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Zerkall Copperplate deluxe
+edition: 100 plus 10 AP, 4 TP, RTP, PPII, 2 GEL, PR, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: All proofs outside the edition are on German etching paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0055/00551011.jpg
+  count: 1
 source:
   pdf_index: page 53
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1565

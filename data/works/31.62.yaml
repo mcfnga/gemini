@@ -1,11 +1,41 @@
 catnum: "31.62"
-status: draft-pdf
+status: draft-archive
 sort: 1035
 artist_no: 31
 artist: Roy Lichtenstein
+series: Expressionist Woodcuts
 title: Reclining Nude
 dates:
+  start: "1980"
+  signature: "1980"
   publication: "1980"
+  notes: null
+gemini:
+  work_number: RL80-938
+  sequence_number: "880"
+nga_accession:
+- "1981.5.214"
+specifications: 4-color woodcut and embossing
+colors_or_sequence: 1. beige (wood block), 2. yellow (wood block), 3. blue (wood block - key block), 4.
+  black (wood block), 5. texture (felt blanket), 6. embossing (wood block - key block from blue run)
+dimensions: 88.9 x 102.9 cm (35 x 40 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 50 plus 13 AP, RTP, PP II, 6 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Martin Klein, Larry Krueger, Richard Garst, James Reid, Anthony Zepeda,
+  edition_printing: Christine Fox, Richard Garst, James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_production: null
+fabrication_notes: All wood blocks were 9-ply Baltic Birch.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0042/00421013.jpg
+  count: 1
 source:
   pdf_index: page 35
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1035

@@ -1,11 +1,41 @@
 catnum: "20.10"
-status: draft-pdf
+status: draft-archive
 sort: 393
 artist_no: 20
 artist: Robert Graham
+series: null
 title: Untitled
 dates:
+  start: "1981"
+  signature: "1983"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: RG81-2112
+  sequence_number: "1138"
+nga_accession: []
+specifications: Unglazed porcelain edition sculpture
+colors_or_sequence: null
+dimensions: 10.2 x 6.3 x 4.4 cm (4 x 2 1/2 x 1 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 15 plus 3 AP
+collaboration:
+  supervision: Sidney Felsen, Mineo Mizuno
+  experimentation_development: Mineo Mizuno
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Mineo Mizuno
+fabrication_notes: The edition sculptures were slip cast from a plaster mold that was derived from the
+  artist's wax original. Each piece was fired at cone 7 (2250° F).
+remarks: The same mold was used to make RG81-16. A signature plaque was adhered to the back. Cancellation
+  is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0085/00851012.jpg
+  count: 1
 source:
   pdf_index: page 14
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=393

@@ -1,11 +1,43 @@
 catnum: "38.15"
-status: draft-pdf
+status: draft-archive
 sort: 1477
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Profile Airflow -- Test Mold, Front End
 dates:
+  start: "1968"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: CO72-2009
+  sequence_number: "420"
+nga_accession:
+- "1991.74.181"
+specifications: Molded polyurethane relief over screenprint on Plexiglas installed in a welded aluminum
+  frame
+colors_or_sequence: null
+dimensions: 47.0 x 39.7 x 10.2 cm (18 1/2 x 15 5/8 x 4 in.)
+notes_on_dimensions: null
+weight: 12 lb.
+support: null
+edition: 50 plus 10 AP, RTP, PP II, 3 GEL
+collaboration:
+  supervision: Kenneth Tyler, Jeff Sanders assisted by Peter Carlson, Gary Reams, Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: The elastrometric polyurethane casting was produced from the same type of material
+  and in much the same way as the casting of Profile Airflow. The image was screenprinted on a clear acrylic
+  sheet in black and gray. A white opaque acrylic sheet backs the assembly.
+remarks: The mold was destroyed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0051/00511014.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1477

@@ -1,11 +1,54 @@
 catnum: "35.2.3"
-status: draft-pdf
+status: draft-archive
 sort: 1150
 artist_no: 35
 artist: Elizabeth Murray
+series: Thirty-Eight
 title: Wednesday
 dates:
+  start: "1993"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: EM93-179
+  sequence_number: "1581"
+nga_accession: []
+specifications: 23-color lithograph and screenprint construction with collage and pastel
+colors_or_sequence: 'The cut-out figure is printed on both sides; 6 printing runs on each side: (aluminum)
+  1. red, 2. red, 3. red, 4. red, 5. green, 6. blue. Blue base; 6 printing runs: 1. blue (aluminum), 2.
+  blue (aluminum), 3. blue (aluminum), 4. blue (aluminum), 5. red (aluminum), 6. yellow (screen). Yellow
+  base; 5 printing runs: 1. black (screen), 2. yellow (screen), 3. yellow (screen), 4. yellow (screen),
+  5. transparent gray (aluminum)'
+dimensions: 76.2 x 58.4 x 6.3 cm (30 x 23 x 2 1/2 in.)
+notes_on_dimensions: Above dimensions are approximate as they vary among the impressions.
+weight: null
+support: Meirat Velasquez and Georges Duchêne, Moulin de Colombe white, 4-ply museum board
+edition: 38 unique works
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Reid, Carmen Schilaci, Mark Schultz, Ourania Stamus, Claudio
+    Stickar
+  edition_printing: Stanley Baden, James Reid, Carmen Schilaci, Mark Schultz, Ourania Stamus, Claudio
+    Stickar
+  edition_production: null
+fabrication_notes: 'Each unique piece consists of three paper elements collaged with Duramount "R" pressure-sensitive
+  adhesive. The artist drew on each piece with one or more of the following materials: Rowney, Grumbacher,
+  Diane Townsend, Sennilier, and Caran D''Ache pastel chalks. The figure, made of Colombe handmade paper,
+  was printed on two sides and embossed using a textured plate created by the artist. The printed figures
+  were then cut out by hand, shaped by the artist into unique configurations, and collaged to the blue
+  base. The blue base, made of Meirat Velasquez handmade paper, had sections cut out and removed. Then
+  it was collaged onto the yellow base. The printed yellow base, made of 4-ply Museum board, was designed
+  to serve as the background for the blue cut-out shape and the multicolored figure. Both the blue and
+  the yellow sections were cut into the same configurations. Each piece received a protective coating
+  of TW Graphics 5103 clear upon completion.'
+remarks: null
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 0
 source:
   pdf_index: page 39
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1150

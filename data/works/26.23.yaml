@@ -1,11 +1,40 @@
 catnum: "26.23"
-status: draft-pdf
+status: draft-archive
 sort: 582
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Alphabet
 dates:
+  start: "1968"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: JJ68-211
+  sequence_number: "126"
+nga_accession:
+- "1978.92.8"
+specifications: 2-color lithograph
+colors_or_sequence: 1. medium gray (aluminum), 2. black (stone)
+dimensions: 78.7 x 78.7 cm (31 x 31 in.)
+notes_on_dimensions: null
+weight: null
+support: Hahnemühle German etching
+edition: 70 plus 9 AP, TP, RTP, PPII, 3 GEL, WP, OP, 2 C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: James Webb assisted by Daniel Freeman
+  edition_production: null
+fabrication_notes: null
+remarks: The trial proof is on Warren Exp. The documentation sheet assigns the other proof to Jasper Johns.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0086/00861003.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=582

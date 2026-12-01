@@ -1,11 +1,41 @@
 catnum: "26.49"
-status: draft-pdf
+status: draft-archive
 sort: 608
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Souvenir Black State
 dates:
+  start: "1971"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: JJ71-427A
+  sequence_number: "351"
+nga_accession:
+- "1981.5.189"
+specifications: 7-color lithograph
+colors_or_sequence: 1. transparent gray flat (aluminum), 2. black (stone), 3. transparent gray flat (aluminum),
+  4. transparent gray halftone (aluminum), 5. black (aluminum), 6. black (aluminum), 7. black (aluminum)
+dimensions: 86.4 x 67.3 cm (34 x 26 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 16 plus AP, RTP, WP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Serge Lozingot, George Page assisted by Charles DeLong, Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0027/00271010.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=608

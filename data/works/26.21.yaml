@@ -1,11 +1,41 @@
 catnum: "26.21"
-status: draft-pdf
+status: draft-archive
 sort: 580
 artist_no: 26
 artist: Jasper Johns
+series: Color Numerals Series
 title: Figure 9
 dates:
+  start: "1968"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: JJ68-205
+  sequence_number: "125"
+nga_accession:
+- "1990.71.8"
+specifications: 3-color lithograph
+colors_or_sequence: 1. orange/green/purple (stone - colors rolled at once with color bleed), 2. transparent
+  orange/green/purple (aluminum - colors rolled at once with color bleed), 3. opaque white (aluminum)
+dimensions: 96.5 x 78.7 cm (38 x 31 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 40 plus 12 AP, 8 TP, RTP, PPII, 3 GEL, 3 CTP, 2 C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Charles Ritt assisted by John Dill, Stuart Henderson, James Webb, Richard Wilke
+  edition_production: null
+fabrication_notes: 'Colors read as: top - orange, center - green, bottom - purple.'
+remarks: The key stone here is different from that used for the edition JJ68-197.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0026/00261005.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=580

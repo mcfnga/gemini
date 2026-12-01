@@ -1,11 +1,46 @@
 catnum: "38.61"
-status: draft-pdf
+status: draft-archive
 sort: 1523
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Sneaker Lace Sculpture
 dates:
+  start: "1988"
+  signature: "1991"
   publication: "1990"
+  notes: null
+gemini:
+  work_number: CO90-171
+  sequence_number: "1458"
+nga_accession: []
+specifications: Hand-painted stainless steel edition sculpture
+colors_or_sequence: null
+dimensions: 132.1 x 62.2 x 106.7 cm (52 x 24 1/2 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 12 unique works, 3 AC
+collaboration:
+  supervision: James Reid
+  experimentation_development: James Reid
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Frank Grasso (Sculptor's Gallery), Donald Lippincott (Lippincott Inc.)
+fabrication_notes: 'The original model was made from canvas covered with casting resin in four parts:
+  toe, laces, tongue, and bow. A latex mold was made from the original pieces in 16 parts and then cast
+  in 17 / 4 stainless steel. After the steel was cast, the parts were sent to Lippincott Inc. for assembly,
+  priming, and finishing. The artist then hand-painted the sculpture with latex paints. Each piece was
+  coated with a 50% matte, 50 % gloss mixture of Golden''s mineral spirit varnish, which is a mineral
+  spirit soluble acrylic varnish with UV light filters and stabilizers.'
+remarks: The artist's signature "C.O." is welded into the metal under the tongue area. The identification
+  and edition number are screenprinted onto a brushed aluminum tag and affixed to the bottom of the sculpture
+  with epoxy. The mold was destroyed as cancellation.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0053/00531017.jpg
+  count: 1
 source:
   pdf_index: page 51
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1523

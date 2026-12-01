@@ -1,11 +1,41 @@
 catnum: "26.61"
-status: draft-pdf
+status: draft-archive
 sort: 623
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Untitled
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: JJ73-624
+  sequence_number: "633"
+nga_accession: []
+specifications: 9-color lithograph
+colors_or_sequence: 1. yellow (aluminum), 2. orange (aluminum), 3. red (aluminum), 4. green (aluminum),
+  5. blue (aluminum), 6. violet (aluminum), 7. gray (photo plate), 8. brown (aluminum), 9. black (aluminum
+  - crayon), 10. black (aluminum - wash)
+dimensions: 92.7 x 66.0 cm (36 1/2 x 26 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Washi
+edition: 2 TP
+collaboration:
+  supervision: null
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: Daniel Freeman, James Webb
+  edition_production: null
+fabrication_notes: null
+remarks: No edition was printed of this work
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0086/00861006.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=623

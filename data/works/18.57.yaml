@@ -1,11 +1,41 @@
 catnum: "18.57"
-status: draft-pdf
+status: draft-archive
 sort: 365
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Baudelaire
 dates:
+  start: "1986"
+  signature: "1987"
   publication: "1987"
+  notes: null
+gemini:
+  work_number: SF86-1140
+  sequence_number: "1299"
+nga_accession:
+- "1990.27.12"
+specifications: 5-color lithograph
+colors_or_sequence: (aluminum) 1. yellow, 2. yellow, 3. yellow, 4. yellow, 5. yellow
+dimensions: 106.7 x 149.9 cm (42 x 59 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 43 plus 10 AP, 5 CTP, RTP, PPII, 3 GEL, SP
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Michelle Ries
+  edition_printing: Serge Lozingot, Michelle Ries
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not been pulled.
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0015/00151019.jpg
+  count: 1
 source:
   pdf_index: page 13
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=365

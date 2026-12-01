@@ -1,11 +1,42 @@
 catnum: "47.49"
-status: draft-pdf
+status: draft-archive
 sort: 1967
 artist_no: 47
 artist: Richard Serra
+series: Harvey Gantt Portfolio
 title: F*** Helms
 dates:
+  start: "1990"
+  signature: "1990"
   publication: "1990"
+  notes: null
+gemini:
+  work_number: RS90-1245
+  sequence_number: "1454"
+nga_accession: []
+specifications: 1-color screenprint with embossing
+colors_or_sequence: 1. black (screen), 2. embossment (copper)
+dimensions: 35.6 x 38.1 cm (14 x 15 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff
+edition: 250 plus 50 AP, RTP, PP II, 3 GEL, 11 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Baughman
+  edition_printing: Stanley Baden, Kenneth Farley
+  edition_production: null
+fabrication_notes: The copper embossment plate was 6 1/2 x 8 7/8 in.
+remarks: This work was published to benefit the campaign of Harvey Gantt, who ran for a U.S. Senate seat
+  in North Carolina in 1990. No cancellation proof exists. The screen was washed out at the completion
+  of edition printing.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0070/00701016.jpg
+  count: 1
 source:
   pdf_index: page 66
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1967

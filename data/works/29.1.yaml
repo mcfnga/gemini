@@ -1,11 +1,61 @@
 catnum: "29.1"
-status: draft-pdf
+status: draft-archive
 sort: 946
 artist_no: 29
 artist: Edward Kienholz
+series: null
 title: Sawdy
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: EK71-2024
+  sequence_number: "279"
+nga_accession:
+- "1981.5.115"
+specifications: Edition sculpture comprised of a car door, a mirrored window, automotive lacquer, polyester
+  resin, screenprint, fluorescent light, and galvanized sheet metal
+colors_or_sequence: null
+dimensions: 100.3 x 91.4 x 17.8 cm (39 1/2 x 36 x 7 in.)
+notes_on_dimensions: null
+weight: 52 lbs
+support: null
+edition: 50 plus 2 AC, 3 PC
+collaboration:
+  supervision: Jeff Sanders, Kenneth Tyler assisted by Don Blaisdall, Gary Reams
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: A complete prototype of Sawdy without the screenprint was developed by Edward Kienholz
+  and supplied to Gemini. Gemini proceeded to construct another in order to establish the necessary supplies
+  and processes for the complete edition of 55. A Datsun dealer was contracted to import and supply the
+  entire quantity of doors. Each door consists of the door frame as well as the internal mechanisms for
+  moving the window and lock assembly. Using a set of numeral stencils supplied by the artist, masking
+  stencils were hand-cut and positioned on each window prior to the mirroring operation. The maskings
+  were later removed. The metal door frame was given a sheet metal fabricator along with the artist's
+  prototype. Patterns were made and the shadow box was soldered to the exterior side of the door. The
+  door was inletted to permit the fluorescent fixture to be recessed and a metal cover was placed over
+  it, allowing the light to fall only on the print mounted on the back of the shadow box. Variations in
+  interior colors were also based on the availability of Datsun's stock colors. The entire back sides
+  of Sawdy (the exterior of the Datsun door and the back of shadow box) were painted glossy black. The
+  edges and interior sides of the door were painted in 10 different colors. The inside of the shadow box
+  was painted with flat black to match the surface quality of the screenprint. Photographs were taken
+  at night of the artist's large sculpture Five Card Stud after it was assembled on the Gemini lot. The
+  artist selected a view he felt best represented the scene. A half tone screen print was made from the
+  retouched photograph and the edition image was hand-printed. After the units were completed, the artist
+  dripped resin on the backside of the window, over the interior paneling, and on the signed label that
+  was mounted on the side of the door.
+remarks: Signature, edition number, chop, and copyright are on the sticker mounted on the side of the
+  door. The screen was cancelled and all jigs and fixtures were destroyed.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0038/00381017.jpg
+  - d0038/00381018.jpg
+  count: 2
 source:
   pdf_index: page 32
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=946

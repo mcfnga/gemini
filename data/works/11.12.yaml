@@ -1,11 +1,40 @@
 catnum: "11.12"
-status: draft-pdf
+status: draft-archive
 sort: 203
 artist_no: 11
 artist: William Crutchfield
+series: Americana Suite
 title: Covered Wagons
 dates:
+  start: "1966"
+  signature: "1967"
   publication: "1967"
+  notes: null
+gemini:
+  work_number: WC67-2002
+  sequence_number: "64"
+nga_accession:
+- "1991.74.13"
+specifications: 2-color lithograph and watercolor
+colors_or_sequence: 1. black (stone), 2. transparent yellow (aluminum)
+dimensions: 30.5 x 49.5 cm (12 x 19 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 56 plus 12 AP, 5 TP, RTP, PPII, 2 GEL, 2 CTP, CPP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Fred Ganis, James Webb
+  edition_production: null
+fabrication_notes: The artist watercolored the edition by hand.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0008/00081010.jpg
+  count: 1
 source:
   pdf_index: page 7
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=203

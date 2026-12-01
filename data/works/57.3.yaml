@@ -1,11 +1,39 @@
 catnum: "57.3"
-status: draft-pdf
+status: draft-archive
 sort: 2260
 artist_no: 57
 artist: Cecily Brown
+series: null
 title: Untitled
 dates:
+  start: "2005"
+  signature: "2005"
   publication: "2005"
+  notes: null
+gemini:
+  work_number: CBr05-1530
+  sequence_number: "2043"
+nga_accession: []
+specifications: 10-color lithograph
+colors_or_sequence: (aluminum) 1. yellow, 2. mauve, 3. transparent brown, 4. transparent tan, 5. red,
+  6. deep blue green, 7. burgundy, 8. brown, 9. green, 10. ultra deep blue
+dimensions: 101.6 x 74.9 cm (40 x 29 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Velvet soft white
+edition: 35 plus 8 AP, TP, 3 CTP, RTP, PP II, 2 GEL, 6 SP
+collaboration:
+  supervision: Carmen Schilaci, James Reid
+  experimentation_development: null
+  processing_proofing: Jonathan Cross, Xavier Fumat, Carmen Schilaci
+  edition_printing: Jonathan Cross, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 76
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2260

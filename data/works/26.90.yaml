@@ -1,11 +1,44 @@
 catnum: "26.90"
-status: draft-pdf
+status: draft-archive
 sort: 655
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Bookplate for David Grainger Whitney
 dates:
+  start: "1976"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: JJ76-788
+  sequence_number: "739"
+nga_accession:
+- "1991.74.91"
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum) 1. black (litho crayon and liquid tusche), 2. black (photo plate lettering
+  beneath image)
+dimensions: 23.5 x 18.4 cm (9 1/4 x 7 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives LW (lightweight)
+edition: 50 plus AP 4, 10 HC, PPII, 2 GEL, 2 C
+collaboration:
+  supervision: Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Victor Schiro, Mark Stock, Anthony Zepeda,
+  edition_printing: Anthony Zepeda assisted by Mark Stock
+  edition_production: null
+fabrication_notes: null
+remarks: The 10 hors de commerce are only 1 printing and do not include lettering beneath the image. They
+  are on Ronald McPherson handmade paper. 4 artist's proofs, a printer's proof, and 2 Gemini impressions
+  are on Aquarelle Arches, Satine, and Hot Pressed paper, respectively. 2 cancellation proofs are on Rives
+  BFK paper.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0029/00291005.jpg
+  count: 1
 source:
   pdf_index: page 22
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=655

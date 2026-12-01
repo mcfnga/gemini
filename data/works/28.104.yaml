@@ -1,11 +1,43 @@
 catnum: "28.104"
-status: draft-pdf
+status: draft-archive
 sort: 778
 artist_no: 28
 artist: Ellsworth Kelly
+series: Eight Lithographs to Benefit the Foundation for Contemporary Performance Arts, Inc.
 title: St. Martin Tropical Plant
 dates:
+  start: "1981"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: EK81-1027
+  sequence_number: "957"
+nga_accession:
+- "1988.74.86"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - transfer drawing)
+dimensions: 66.0 x 86.4 cm (26 x 34 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 50 plus 8 PAP, 11 AP, 7 TP, RTP, PP II, 3 SP, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Yasutoshi Ishibashi, Anthony Zepeda
+  edition_printing: Joseph Corso, Krystine Graziano, Yasutoshi Ishibashi
+  edition_production: null
+fabrication_notes: null
+remarks: 'The trial proofs vary in paper and size: trial proofs I, II, and III are on Arches buff paper
+  and measure 24 x 32 in. Trial proof IV is on Arches Cover paper and measures 26 x 34 in. Trial proof
+  V is on Arches 88 paper and measures 24 x 32 in. Trial proof VI and VII are on Arches Cover paper and
+  measure 24 x 32 in. The cancellation proof is on Arches 88 paper.'
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0033/00331020.jpg
+  count: 1
 source:
   pdf_index: page 26
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=778

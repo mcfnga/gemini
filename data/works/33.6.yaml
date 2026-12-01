@@ -1,11 +1,43 @@
 catnum: "33.6"
-status: draft-pdf
+status: draft-archive
 sort: 1106
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Our Tramp Steamer Hugging the Horizon off Coconut Island II
 dates:
+  start: "1987"
+  signature: "1987"
   publication: "1987"
+  notes: null
+gemini:
+  work_number: MM87-1163
+  sequence_number: "1339"
+nga_accession:
+- "1991.74.159"
+specifications: 20-color lithograph
+colors_or_sequence: (aluminum - tusche wash on Mylar - photo plate) 1. yellow, 2. lavender, 3. beige,
+  4. light blue, 5. orange, 6. yellow green, 7. emerald green, 8. magenta, 9. ochre, 10. turquoise, 11.
+  purple, 12. light purple, 13. dark brown, 14. sky blue, 15. dark green, 16. royal blue, 17. sky blue,
+  18. blue green, 19. black/blue
+dimensions: 85.1 x 137.2 cm (33 1/2 x 54 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 44 plus 8 AP, 4 TP, RTP, PP II, 3 GEL, SP, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Andrew Rubin, Gordon Smith
+  edition_printing: Serge Lozingot, Ryu Okabayashi, Gordon Smith
+  edition_production: null
+fabrication_notes: null
+remarks: This print includes some of the Mylars used in prints MM87-1159 and MM87-1160.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0045/00451009.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1106

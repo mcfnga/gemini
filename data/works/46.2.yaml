@@ -1,11 +1,41 @@
 catnum: "46.2"
-status: draft-pdf
+status: draft-archive
 sort: 1912
 artist_no: 46
 artist: Donald Saff
+series: null
 title: Trophy for Chiang Yee
 dates:
+  start: "1983"
+  signature: "1984"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: DS83-3114
+  sequence_number: "1243"
+nga_accession:
+- "1989.55.58"
+specifications: 4-color gravure and aquatint with hand-coloring
+colors_or_sequence: (copper) 1. dark blue (aquatint), 2. silver (gravure), 3. red (gravure), 4. black
+  (gravure)
+dimensions: 77.8 x 60.0 cm (30 5/8 x 23 5/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Rosapina white
+edition: 13 plus 4 AP, RTP, PP II, 2 GEL, TP, NGA, C
+collaboration:
+  supervision: Kenneth Farley, Doris Simmelink
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Doris Simmelink
+  edition_printing: Kenneth Farley, Doris Simmelink
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0068/00681002.jpg
+  count: 1
 source:
   pdf_index: page 64
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1912

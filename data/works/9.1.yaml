@@ -1,11 +1,40 @@
 catnum: "9.1"
-status: draft-pdf
+status: draft-archive
 sort: 174
 artist_no: 9
 artist: Vija Celmins
+series: null
 title: Drypoint - Ocean Surface
 dates:
+  start: "1982"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: VC82-3073
+  sequence_number: "1055"
+nga_accession:
+- "1988.74.16"
+specifications: 1-color drypoint
+colors_or_sequence: 1. black (copper)
+dimensions: 66.4 x 51.1 cm (26 1/8 x 20 1/8 in.)
+notes_on_dimensions: The trial proof measures 26 x 20 1/4 in.
+weight: null
+support: Arches Satine
+edition: 75 plus 12 AP, TP, RTP, PPII, 3 GEL, SP, NGA
+collaboration:
+  supervision: Doris Simmelink
+  experimentation_development: null
+  processing_proofing: Doris Simmelink
+  edition_printing: Doris Simmelink
+  edition_production: null
+fabrication_notes: null
+remarks: No cancellation proof has yet been pulled. The plate was left open for the second state VC84-3101.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0007/00071011.jpg
+  count: 1
 source:
   pdf_index: page 6
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=174

@@ -1,11 +1,42 @@
 catnum: "38.46"
-status: draft-pdf
+status: draft-archive
 sort: 1508
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Profiterole - Gray State
 dates:
+  start: "1989"
+  signature: "1990"
   publication: "1990"
+  notes: null
+gemini:
+  work_number: CO89-1215
+  sequence_number: "1444"
+nga_accession:
+- "2000.177.57"
+specifications: 5-color lithograph
+colors_or_sequence: (aluminum - photo plate) 1. gray line (hand-drawn crayon on Mylar), 2. medium gray
+  (hand-painted wash on Mylar), 3. dark gray (hand-painted wash on Mylar), 4. light gray (hand-painted
+  wash on Mylar), 5. black (hand-drawn crayon on Mylar)
+dimensions: 78.7 x 102.9 cm (31 x 40 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: HMP Koller handmade pale gray
+edition: 58 plus 12 AP, RTP, PP II, 3 GEL, SP 4
+collaboration:
+  supervision: Kenneth Farley, Mark Mahaffey, James Reid
+  experimentation_development: null
+  processing_proofing: Mark Mahaffey, Phil Silverman
+  edition_printing: Stanley Baden, Mark Mahaffey
+  edition_production: null
+fabrication_notes: null
+remarks: Cancellation was documented with CO89-1208.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0053/00531002.jpg
+  count: 1
 source:
   pdf_index: page 51
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1508

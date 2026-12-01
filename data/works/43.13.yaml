@@ -1,11 +1,41 @@
 catnum: "43.13"
-status: draft-pdf
+status: draft-archive
 sort: 1847
 artist_no: 43
 artist: James Rosenquist
+series: The Glass Wishes
 title: Paper Head on a Nuclear Pillow
 dates:
+  start: "1982"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: JR82-3045
+  sequence_number: "1021"
+nga_accession:
+- "1988.74.131"
+specifications: 5-color aquatint
+colors_or_sequence: (copper) 1. prussian blue, 2. concentrated blue, 3. thalo blue, 4. thalo blue, 5.
+  blue-green
+dimensions: 85.1 x 67.3 cm (33 1/2 x 26 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: St. Cuthberts Somerset Satin
+edition: 59 plus 12 AP, RTP, PP II, 3 SP, 3 GEL, WP, 4 PP, NGA, C
+collaboration:
+  supervision: Kenneth Farley, Patrick Foye, Charles Levine
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Patrick Foye, Charles Levine
+  edition_printing: Doris Simmelink, Sarah Todd
+  edition_production: null
+fabrication_notes: null
+remarks: The working proof measures 37 1/2 x 30 in. The special proof is on 33 1/2 x 26 1/8 in.
+copyright_line: © James Rosenquist and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0066/00661013.jpg
+  count: 1
 source:
   pdf_index: page 62
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1847

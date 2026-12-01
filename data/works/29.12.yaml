@@ -1,11 +1,44 @@
 catnum: "29.12"
-status: draft-pdf
+status: draft-archive
 sort: 968
 artist_no: 29
 artist: Edward Kienholz and Nancy Reddin Kienholz
+series: null
 title: The Same Old Shoe
 dates:
+  start: "1983"
+  signature: "1984"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: EdK83-25
+  sequence_number: "1150"
+nga_accession: []
+specifications: Series of unique televisions consisting of an overnight luggage bag, a wooden shoe last,
+  light bulbs, lead sheeting, plastic knobs, a TV antenna, and a wood resin coating
+colors_or_sequence: null
+dimensions: 26.7 x 24.1 x 42.5 cm (10 1/2 x 9 1/2 x 16 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 36 unique works plus 4 P
+collaboration:
+  supervision: Richard Post, Edward Kienholz, Nancy Reddin Kienholz
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Richard Post
+fabrication_notes: The materials include a 1950s vanity case, an old wooden shoe last, light bulbs, lead
+  sheeting, plastic knobs, television antennae, and a wood resin coating. The artist created four prototypes
+  and the series of unique pieces were then created similar to the prototypes. The artist individually
+  applied polyester resin to each sculpture.
+remarks: A printed brass signature tag was numbered and attached to the back of each sculpture.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0039/00391009.jpg
+  - d0039/00391010.jpg
+  count: 1
 source:
   pdf_index: page 33
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=968

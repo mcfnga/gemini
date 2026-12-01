@@ -1,11 +1,43 @@
 catnum: "21.25"
-status: draft-pdf
+status: draft-archive
 sort: 427
 artist_no: 21
 artist: Philip Guston
+series: Eight Lithographs to Benefit the Foundation for Contemporary Performance Arts, Inc.
 title: Remains
 dates:
+  start: "1979"
+  signature: "1980"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: PG79-936
+  sequence_number: "954"
+nga_accession:
+- "1990.27.13"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - litho crayon)
+dimensions: 49.5 x 75.6 cm (19 1/2 x 29 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: HMP Koller handmade transfer
+edition: 50 plus 8 PAP, 7 AP, RTP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Anthony Zepeda
+  edition_printing: Christine Fox, Richard Garst
+  edition_production: null
+fabrication_notes: null
+remarks: Philip Guston died on June 7, 1980, which was after signing the right to print proof but prior
+  to completion of printing this edition and signing the documentation sheet. On September 16, 1981, the
+  complete edition was numbered by Gemini and embossed with an estate stamp authorized by Guston's widow,
+  Musa. The cancellation proof is on Arches 88 paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0018/00181012.jpg
+  count: 1
 source:
   pdf_index: page 15
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=427

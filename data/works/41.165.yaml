@@ -1,11 +1,48 @@
 catnum: "41.165"
-status: draft-pdf
+status: draft-archive
 sort: 1730
 artist_no: 41
 artist: Robert Rauschenberg
+series: Sling-Shots Lit
 title: 'Sling-Shots Lit #8 (Black State)'
 dates:
+  start: "1984"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RR84-1114A
+  sequence_number: "1179"
+nga_accession: []
+specifications: 12-color lithograph, screenprint, and assemblage with a sailcloth, Mylar, a wooden lightbox,
+  a fluorescent light fixture, aluminum, a moveable window shade system, and Plexiglas bars
+colors_or_sequence: 1. black (screen), 2. black (aluminum), 3. black (aluminum), 4. black (aluminum),
+  5. black (aluminum), 6. black (aluminum), 7. black (aluminum), 8. black (aluminum), 9. black (aluminum),
+  10. black (aluminum), 11. black (aluminum), 12. black (aluminum)
+dimensions: 214.6 x 142.9 x 31.8 cm (84 1/2 x 56 1/4 x 12 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: 25 plus 7 AP, RTP, PP II, 3 GEL, SP, CI, C
+collaboration:
+  supervision: Peter Carlson, Ronald McPherson, William Paiden, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Mari Andrews, Alan Chung, Kenneth Farley, Alan Holoubek, Kevin Kennedy, Serge Lozingot,
+    Ronald McPherson, William Paiden, James Reid, Rachael Smookler, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Kenneth Farley, Krystine Graziano, Alan Holoubek, Ronald McPherson, James Reid, Chris
+    Sukimoto, Anthony Zepeda
+  edition_production: null
+fabrication_notes: The screen and all of the aluminum plates were photo-sensitized. Colors 1 through 4
+  are on the sailcloth panel. Colors 5 through 8 are on Mylar panel 1. Colors 9 through 12 are on Mylar
+  panel 2.
+remarks: This work can be arranged in variable positions. The assemblers were Mari Andrews, John Blee,
+  Robert Hollister, Larry Mantello, Octavio Molina, and William Paiden. The cancellation proof is on Arches
+  Cover paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0063/00631011.jpg
+  count: 1
 source:
   pdf_index: page 58
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1730

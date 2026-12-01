@@ -1,11 +1,43 @@
 catnum: "38.26"
-status: draft-pdf
+status: draft-archive
 sort: 1488
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Geometric Mouse -- Scale D
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: CO71-2011A
+  sequence_number: "295"
+nga_accession: []
+specifications: Edition sculpture composed of die-cut laminated photo-offset lithograph printed paper,
+  stainless steel wire and chains, and nickel-plated fasteners
+colors_or_sequence: null
+dimensions: 44.5 x 35.6 cm (17 1/2 x 14 in.)
+notes_on_dimensions: The ears measure 6 in. in diameter.
+weight: null
+support: null
+edition: Unlimited
+collaboration:
+  supervision: Jeffrey Sanders, Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Jeffrey Sanders, Kenneth Tyler assited by John Coy, Norm Haussmann, Carl Tyler
+  edition_printing: null
+  edition_production: null
+fabrication_notes: The die-cut paper version of the Geometric Mouse is a 2/3 reduction of the artist's
+  original drawing construction, Geometric Mouse--Scale C. The paper Geometric Mouse and Base has improvised
+  stainless steel wire hinges, bead chains, and is printed with reproductions of the artist's notations
+  and signature. The drawing on the base designates the correct positioning of the paper Geometric Mouse.
+remarks: The signature, copyright, and chop are on the face of object.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0052/00521003.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1488

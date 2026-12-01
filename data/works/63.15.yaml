@@ -1,11 +1,42 @@
 catnum: "63.15"
-status: draft-pdf
+status: draft-archive
 sort: 2311
 artist_no: 63
 artist: Brice Marden
+series: null
 title: Celadon Muse
 dates:
+  start: "1999"
+  signature: "2003"
   publication: "2003"
+  notes: 2/45, 4/45, 6/45, 8/45, 10/45, 12/45, 14/45, 16/45, 18/45, 20/45, 22/45, 24/45, 26/45, 28/45,
+    30/45, 32/45, 34/45, 36/45, 38/45, 40/45, 42/45, 44/45, AP6/10 through AP10/10, RTP, PPII, and 2 GEL
+    were signed in 2002.
+gemini:
+  work_number: BM99-1459
+  sequence_number: "1879"
+nga_accession: []
+specifications: 3-color etching and lithograph
+colors_or_sequence: 1. gray (copper), 2. red (copper), 3. green (aluminum)
+dimensions: 55.9 x 76.2 cm (22 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Somerset Satin white
+edition: 45 plus 10 AP, 3 TP, 11 CTP, RTP, PP II, 2 GEL, 5 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Matthew Jackson, Richard Kaz, James Reid, Amy Robinson, Maureen M.
+    Staley, Jennifer Turner
+  edition_printing: Maureen Staley, Jennifer Turner
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not been pulled.
+copyright_line: © 2011 Brice Marden / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 78
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2311

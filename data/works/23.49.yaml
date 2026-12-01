@@ -1,11 +1,40 @@
 catnum: "23.49"
-status: draft-pdf
+status: draft-archive
 sort: 506
 artist_no: 23
 artist: David Hockney
+series: null
 title: A Lot More of Ann Combing her Hair
 dates:
+  start: "1979"
+  signature: "1979"
   publication: "1979"
+  notes: null
+gemini:
+  work_number: DH79-883
+  sequence_number: "828"
+nga_accession:
+- "1981.5.111"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - litho crayon, tusche)
+dimensions: 124.5 x 91.4 cm (49 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Japanese Toyoshi 50
+edition: 67 plus 15 AP, 3 TP, RTP, PPII, 3 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Anthony Zepeda
+  edition_printing: Serge Lozingot, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Toyoshi 80 paper.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0023/00231003.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=506

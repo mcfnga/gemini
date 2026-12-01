@@ -1,11 +1,44 @@
 catnum: "35.33.10"
-status: draft-pdf
+status: draft-archive
 sort: 1353
 artist_no: 35
 artist: Elizabeth Murray
+series: Rooftops with Flying Geese
 title: Red house
 dates:
+  start: "2003"
+  signature: "2003"
   publication: "2003"
+  notes: The artist signed each piece as the work was completed.
+gemini:
+  work_number: EM03-215
+  sequence_number: "1964"
+nga_accession: []
+specifications: Hand-colored paper construction with collage
+colors_or_sequence: null
+dimensions: 73.7 x 73.7 x 7.6 cm (29 x 29 x 3 in.)
+notes_on_dimensions: null
+weight: null
+support: Combination of Lanaquarelle 640 gram, Rives BFK white 300 gram, and 3 mil frosted Mylar
+edition: 13 unique works, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, Richard Kaz, James Reid, Amy Robinson, Carmen Schilaci, Maureen Staley
+  edition_printing: Xavier Fumat, Richard Kaz, James Reid, Amy Robinson, Carmen Schilaci, Maureen Staley
+  edition_production: null
+fabrication_notes: Each element was printed in lithograph and silkscreen and then cut out by the artist
+  and assembled using any combination of Duramount “R,” hot glue, and staples. After assembly, each construction
+  was hand colored by the artist using Lyra aquacolor water-soluable crayons, Winsor & Newton designer
+  gouache, Sennelier extra fine watercolor pencils, and Tombo felt-tip pens. Signature location varies
+  from piece to piece. Each work is mounted on a 4-ply ragboard panel and presented in a framed Plexiglas
+  box.
+remarks: The cancellation proof is on Rives BFK white paper.
+copyright_line: © 2011 Elizabeth Murray / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 0
 source:
   pdf_index: page 46
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1353

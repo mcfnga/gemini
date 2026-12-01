@@ -1,11 +1,39 @@
 catnum: "38.58"
-status: draft-pdf
+status: draft-archive
 sort: 1520
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Sneaker Lace in Landscape - Line State
 dates:
+  start: "1989"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: CO89-1234
+  sequence_number: "1520"
+nga_accession: []
+specifications: 2-color lithograph
+colors_or_sequence: (aluminum) 1. gray, 2. black
+dimensions: 144.8 x 108.0 cm (57 x 42 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 55 plus 14 AP, 3 TP, RTP, PP II, 3 GEL, 4 SP
+collaboration:
+  supervision: James Reid, Claudio Stickar
+  experimentation_development: null
+  processing_proofing: James Baughman, Mark Mahaffey, Mark Schultz, Claudio Stickar
+  edition_printing: James Baughman, Carmen Schilaci, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proof II is on Arches Cover paper. Cancellation was documented with CO89-1212.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0053/00531014.jpg
+  count: 1
 source:
   pdf_index: page 51
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1520

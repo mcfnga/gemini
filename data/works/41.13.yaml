@@ -1,11 +1,40 @@
 catnum: "41.13"
-status: draft-pdf
+status: draft-archive
 sort: 1578
 artist_no: 41
 artist: Robert Rauschenberg
+series: Reels (B+C)
 title: Love Zone
 dates:
+  start: "1968"
+  signature: "1968"
   publication: "1968"
+  notes: null
+gemini:
+  work_number: RR68-174
+  sequence_number: "101"
+nga_accession:
+- "1976.56.143"
+specifications: 3-color lithograph
+colors_or_sequence: 1. vermilion red (aluminum), 2. green black (aluminum), 3. gloss black (stone)
+dimensions: 68.6 x 58.4 cm (27 x 23 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 60 plus 8 AP, 3 TP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Charles Ritt
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0056/00561003.jpg
+  count: 1
 source:
   pdf_index: page 53
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1578

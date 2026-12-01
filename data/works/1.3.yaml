@@ -1,11 +1,41 @@
 catnum: "1.3"
-status: draft-pdf
+status: draft-archive
 sort: 2
 artist_no: 1
 artist: Anni Albers
+series: null
 title: TR III
 dates:
+  start: "1969"
+  signature: "1970"
   publication: "1970"
+  notes: null
+gemini:
+  work_number: AA69-305
+  sequence_number: "260"
+nga_accession:
+- "1985.47.1"
+specifications: 1-color zinc embossed screenprint
+colors_or_sequence: 1. gold (screen), 2. embossing (zinc)
+dimensions: 41.9 x 47.0 cm (16 1/2 x 18 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper Technologies, Inc. Waterleaf
+edition: 60 plus 6 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: George Page assisted by Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 The Josef and Anni Albers Foundation / Artists Rights Society (ARS), New York;
+  © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0001/00011003.jpg
+  count: 1
 source:
   pdf_index: page 1
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2

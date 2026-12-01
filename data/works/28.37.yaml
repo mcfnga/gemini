@@ -1,11 +1,41 @@
 catnum: "28.37"
-status: draft-pdf
+status: draft-archive
 sort: 711
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Blue 2
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: EK73-643
+  sequence_number: "585"
+nga_accession:
+- "1983.71.19"
+specifications: 1-color lithograph with embossing
+colors_or_sequence: 1. blue (aluminum - from hand-cut negative), 2. embossing (hand-cut plastic die -
+  hand-burnished)
+dimensions: 101.0 x 99.1 cm (39 3/4 x 39 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 24 plus 11 AP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Ronald McPherson, Barbara Thomason, James Webb
+  edition_printing: 'Barbara Thomason assisted by James Webb; Embossing: Edward Henderson'
+  edition_production: null
+fabrication_notes: null
+remarks: Cancellation was documented with EK73-642. The same element was used for that edition.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0031/00311012.jpg
+  count: 1
 source:
   pdf_index: page 24
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=711

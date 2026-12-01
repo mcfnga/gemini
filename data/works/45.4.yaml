@@ -1,11 +1,41 @@
 catnum: "45.4"
-status: draft-pdf
+status: draft-archive
 sort: 1887
 artist_no: 45
 artist: Ed Ruscha
+series: Tropical Fish Series
 title: Closed
 dates:
+  start: "1974"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: ER74-5094
+  sequence_number: "580"
+nga_accession:
+- "1985.47.183"
+specifications: 4-color screenprint with lacquer overprint
+colors_or_sequence: 1. yellow (screen), 2. magenta (screen), 3. blue (screen), 4. black (screen), 5. lacquer
+  (hand-cut stencil)
+dimensions: 63.5 x 83.8 cm (25 x 33 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 53 plus 11 AP, RTP, PPII, 3 GEL, 2 SP, C
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: John Roberts
+  edition_printing: John Roberts assisted by Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: Colors 1 through 5 are 4-color process with 65 line halftone photo screens.
+remarks: Original photographs were taken by by Malcolm Lubliner under the direction of the artist.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0067/00671005.jpg
+  count: 1
 source:
   pdf_index: page 63
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1887

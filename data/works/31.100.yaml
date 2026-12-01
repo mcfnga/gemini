@@ -1,11 +1,49 @@
 catnum: "31.100"
-status: draft-pdf
+status: draft-archive
 sort: 1073
 artist_no: 31
 artist: Roy Lichtenstein
+series: null
 title: Yellow Brushstroke
 dates:
+  start: "1989"
+  signature: "1990"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RL89-2157
+  sequence_number: "1507"
+nga_accession: []
+specifications: Cast bronze edition sculpture with patina and enamel paint
+colors_or_sequence: null
+dimensions: 29.2 x 33.0 x 12.1 cm (11 1/2 x 13 x 4 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: null
+edition: Undetermined
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Michael Cascadden, Dwight Hackett (Art Foundry)
+fabrication_notes: A flexible rubber mold was made from an original wood carving furnished by the artist.
+  Wax copies, identical to the original wood carving, were cast from the rubber mold. Each wax copy was
+  encased with a ceramic material and then removed from this ceramic shell through a steam melting process.
+  After removing the wax, the impression cavity left in the ceramic shell became the solid core into which
+  molten bronze was poured. After the metal solidified, the ceramic shell was removed from the casting.
+  The bronze casting then received a black patina. The brushstroke area of the sculpture was spray-painted
+  with yellow automotive enamel paint. Upon completion, the piece was wax-coated.
+remarks: 'The artist''s signature is located on the side edge of the base and is part of the casting.
+  The edition number is stamped on the bottom of the base. The work was commissioned by the Frederick
+  R. Weisman Art Foundation. Cancellation is not applicable. The edition size is indefinite with 19 pieces
+  made as of 1995: 13 edition pieces plus 6 lettered A-F. As of January 23, 1996 the Weisman Foundation
+  has not determined if additional castings will be made.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0092/00921013.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1073

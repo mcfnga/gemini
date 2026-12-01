@@ -1,11 +1,46 @@
 catnum: "29.16"
-status: draft-pdf
+status: draft-archive
 sort: 972
 artist_no: 29
 artist: Edward Kienholz and Nancy Reddin Kienholz
+series: Bound Duck Series
 title: One Duck Hung Low
 dates:
+  start: "1989"
+  signature: "1990"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: EdK89-2155
+  sequence_number: "1485"
+nga_accession: []
+specifications: Edition wall sculpture, including a lithograph on Rives BFK paper, screenprint on Plexiglas,
+  with resin hand-applied by the artists, and an attached cast aluminum object
+colors_or_sequence: 1. silver (aluminum - on Rives BFK paper), 2. black (screen - on Rives BFK paper),
+  3. chine collé (oriental paper), 4. black (screen - on chine collé), 5. black (screen - on plexiglas),
+  6. brown (screen - on aluminum insert), 7. brown (screen - on aluminum insert), 8. embossing (texture
+  - on aluminum insert)
+dimensions: 106.7 x 104.1 x 7.6 cm (42 x 41 x 3 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 50 plus 10 AP, RTP, PPII, 3 GEL, 5 SP
+collaboration:
+  supervision: Noah Kienholz, James Reid, Claudio Stickar
+  experimentation_development: Mary Kenneally, Mark Mahaffey, James Reid, Phil Silverman, Claudio Stickar
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Stanley Baden, Mardee Carter, Frank Grasso, Edward Kienholz, Nancy Reddin Kienholz,
+    Noah Kienholz, Kyle Militzer, Carlos Moreno, James Reid, Carmen Schilaci
+fabrication_notes: The duck and wire were cast in a lost wax mold with poured aluminum. The frame was
+  fabricated and assembled. Resin was hand-applied by the artists.
+remarks: A signature tag was attached under the shelf. The cancellation proof of the screenprint image
+  has not yet been pulled.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0039/00391015.jpg
+  count: 1
 source:
   pdf_index: page 33
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=972

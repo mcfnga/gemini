@@ -1,11 +1,42 @@
 catnum: "41.154"
-status: draft-pdf
+status: draft-archive
 sort: 1719
 artist_no: 41
 artist: Robert Rauschenberg
+series: L.A. Flakes
 title: L.A. Flakes -- 22,469', Still
 dates:
+  start: "1982"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: RR82-3072
+  sequence_number: "1047"
+nga_accession:
+- "1988.74.126"
+specifications: 7-color etching from copper with embossing
+colors_or_sequence: (copper) 1. red (photoetching - line plate), 2. dark olive green (photoetching), 3.
+  blue black (photoetching), 4. burnt umber (photoetching), 5. orange (photoetching), 6. transparent gray
+  brown (photoetching - top roll), 7. embossing (top roll plate)
+dimensions: 77.5 x 58.4 cm (30 1/2 x 23 in.)
+notes_on_dimensions: null
+weight: null
+support: Georges Duchêne, Moulin de Larroque Colombe
+edition: 44 plus 11 AP, RTP, PP II, 3 GEL, CI, NGA, C
+collaboration:
+  supervision: Donald Saff, Patrick Foye
+  experimentation_development: null
+  processing_proofing: Patrick Foye, Kenneth Farley, Doris Simmelink, Sarah Todd
+  edition_printing: Kenneth Farley, Patrick Foye
+  edition_production: null
+fabrication_notes: This print was created in 4 runs. Colors 2 through 5 were printed from the same plate.
+remarks: The cancellation proof is on Rives Lightweight paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0062/00621018.jpg
+  count: 1
 source:
   pdf_index: page 58
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1719

@@ -1,11 +1,40 @@
 catnum: "13.13"
-status: draft-pdf
+status: draft-archive
 sort: 225
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Black Vent Beam
 dates:
+  start: "1974"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: RD74-685
+  sequence_number: "667"
+nga_accession:
+- "1985.47.38"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone - transfer drawing)
+dimensions: 63.5 x 91.4 cm (25 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff
+edition: 23 plus 7 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Daniel Freeman
+  experimentation_development: null
+  processing_proofing: Daniel Freeman, Anthony Zepeda
+  edition_printing: Anthony Zepeda assisted by Daniel Freeman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0009/00091006.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=225

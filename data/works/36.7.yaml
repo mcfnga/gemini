@@ -1,11 +1,41 @@
 catnum: "36.7"
-status: draft-pdf
+status: draft-archive
 sort: 1388
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: Vision
 dates:
+  start: "1972"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: BN72-494
+  sequence_number: "436"
+nga_accession:
+- "1985.47.139"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 63.5 x 84.0 cm (25 x 33 1/16 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 40 plus 9 AP, RTP, PP II, 3 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: George Page
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0047/00471019.jpg
+  count: 1
 source:
   pdf_index: page 47
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1388

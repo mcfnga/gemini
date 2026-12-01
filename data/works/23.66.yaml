@@ -1,11 +1,41 @@
 catnum: "23.66"
-status: draft-pdf
+status: draft-archive
 sort: 523
 artist_no: 23
 artist: David Hockney
+series: null
 title: Celia in a Polka Dot Skirt
 dates:
+  start: "1980"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: DH80-950
+  sequence_number: "917"
+nga_accession:
+- "1988.74.57"
+specifications: 3-color lithograph and screenprint
+colors_or_sequence: 1. black (aluminum - litho crayon, tusche), 2. black (aluminum - litho crayon, tusche),
+  3. black (screen - polyester)
+dimensions: 106.7 x 96.5 cm (42 x 38 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 100 plus 20 AP, TP, RTP, PPII, 2 SP, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Chris Sukimoto, Anthony Zepeda
+  edition_printing: Richard Garst, Charles Ritt, Chris Sukimoto
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0023/00231020.jpg
+  count: 1
 source:
   pdf_index: page 18
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=523

@@ -1,11 +1,43 @@
 catnum: "7.2"
-status: draft-pdf
+status: draft-archive
 sort: 75
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Self-Portrait
 dates:
+  start: "1982"
+  signature: "1982"
   publication: "1984"
+  notes: null
+gemini:
+  work_number: JB82-1049
+  sequence_number: "1028"
+nga_accession:
+- "1988.74.5"
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. pink (flat), 2. gray (photo transfer from newspaper, line shot), 3.
+  black (photo transfer from crayon drawing on Mylar)
+dimensions: 101.6 x 76.2 cm (40 x 30 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 23 plus 5 AP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, James Reid, Chris Sukimoto
+  edition_printing: Alan Holoubek, James Reid
+  edition_production: null
+fabrication_notes: null
+remarks: In addition to the signature and edition number, each print was numbered consecutively with a
+  7-digit "Borofsky number," conceived by the artist and utilized in many of his Gemini works. Borofsky
+  numbers 2783682 through 2783714 are associated with this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0003/00031012.jpg
+  count: 1
 source:
   pdf_index: page 3
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=75

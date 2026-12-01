@@ -1,11 +1,49 @@
 catnum: "31.91"
-status: draft-pdf
+status: draft-archive
 sort: 1064
 artist_no: 31
 artist: Roy Lichtenstein
+series: Landscapes
 title: Sunshine Through the Clouds
 dates:
+  start: "1985"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RL85-1122
+  sequence_number: "1258"
+nga_accession:
+- "1989.55.49"
+specifications: 36-color lithograph, woodblock, and screenprint
+colors_or_sequence: 1. light yellow (aluminum), 2. yellow/salmon (aluminum), 3. blue/blue/light orange/medium
+  green (aluminum), 4. dark blue (aluminum), 5. dark blue (aluminum), 6. blue/blue/medium green/orange/medium
+  red (woodblock), 7. gray/blue (woodblock), 8. black/light orange/salmon/red (screen), 10. red (screen),
+  11. gray (screen), 12. transparent copper (screen), 13. bright copper (screen), 14. transparent copper
+  (screen), 15. bright copper (screen), 16. transparent silver (screen), 17. bright silver (screen), 18.
+  bright silver (screen), 19. transparent black (screen), 20. black (screen), 21. transparent black (screen),
+  22. black (screen), 23. silver (screen)
+dimensions: 141.0 x 101.6 cm (55 1/2 x 40 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, 3 GEL, 5 SP, C
+collaboration:
+  supervision: Alan Holoubek, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Margot Andrew, Totti D'Angelo, Kenneth Farley, Krystine Graziano, Alan Holoubek,
+    Serge Lozingot, Ronald McPherson, James McGowan, James Reid, Hope Weiss, Anthony Zepeda
+  edition_printing: Totti D'Angelo, Kenneth Farley, Krystine Graziano, Serge Lozingot, Ronald McPherson
+  edition_production: null
+fabrication_notes: Both the aluminum plates and the screens were created using powdered pigment with magna
+  medium applied to vellum, exposed in direct contact to positive photo plates and photo-sensitive screens.
+  The woodblocks were 5/8 in. 12-ply Finnish Birch.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0044/00441002.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1064

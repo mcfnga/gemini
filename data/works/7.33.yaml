@@ -1,11 +1,48 @@
 catnum: "7.33"
-status: draft-pdf
+status: draft-archive
 sort: 106
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Dancing Clown at No. 29647**
 dates:
+  start: "1986"
+  signature: "1986"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: JB86-47, JB86-48, JB86-49, JB86-50, JB86-51, JB86-52, JB86-53, JB86-54, JB86-55, JB86-56,
+    JB86-57, JB86-58, JB86-59, JB86-60, JB86-61, JB86-62, JB86-63, JB86-64, JB86-65, JB86-66, JB86-67,
+    JB86-68, JB86-69, JB86-70, JB86-71, JB86-72, JB86-73, JB86-74, JB86-75, JB86-76, JB86-77, JB86-78,
+    JB86-79, JB86-80, JB86-81, JB86-82
+  sequence_number: "1261"
+nga_accession:
+- "1991.74.10"
+specifications: Series of 36 unique screenprints with hand-painting and collage foils
+colors_or_sequence: null
+dimensions: 238.8 x 165.1 cm (94 x 65 in.)
+notes_on_dimensions: null
+weight: null
+support: Inveresk Exeter cover
+edition: 36 unique prints
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Ronald McPherson, Thomas Stubbs, Dirk Walters, Hope Weiss
+  edition_printing: Ronald McPherson, Thomas Stubbs, Dirk Walters, Hope Weiss
+  edition_production: null
+fabrication_notes: null
+remarks: Each work also includes a hand-painted acrylic ring, cord, and motor that enables the ring to
+  bob up-and-down. In addition to the signature and edition number, each print was numbered consecutively
+  with a 7-digit "Borofsky number" conceived by the artist and utilized in many of his Gemini works. Borofsky
+  numbers 2964771 through 2964806 are associated with this edition. *Numbers in the title change with
+  each unique work. The screen was washed out at completion of edition printing.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0005/00051001.jpg
+  - d0005/00051002.jpg
+  count: 2
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=106

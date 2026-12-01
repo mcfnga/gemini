@@ -1,11 +1,41 @@
 catnum: "13.46"
-status: draft-pdf
+status: draft-archive
 sort: 258
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Disc Slab
 dates:
+  start: "1982"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: RD82-1063
+  sequence_number: "1118"
+nga_accession:
+- "1988.74.21"
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. turquoise (tusche wash, transfer drawing), 2. purple (tusche wash, transfer
+  drawing), 3. burnt orange (tusche wash, transfer drawing)
+dimensions: 81.3 x 111.8 cm (32 x 44 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 40 plus 10 AP, CTP, RTP, PPII, 3 GEL, NGA, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Alan Holoubek, Serge Lozingot
+  edition_printing: James Reid, Serge Lozingot
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0010/00101010.jpg
+  count: 1
 source:
   pdf_index: page 9
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=258

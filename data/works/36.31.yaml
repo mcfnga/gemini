@@ -1,11 +1,41 @@
 catnum: "36.31"
-status: draft-pdf
+status: draft-archive
 sort: 1412
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: House Divided
 dates:
+  start: "1983"
+  signature: "1983"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: BN83-3086
+  sequence_number: "1240"
+nga_accession:
+- "1988.74.104"
+specifications: 1-color drypoint and softground etching
+colors_or_sequence: 1. black (copper)
+dimensions: 71.1 x 99.4 cm (28 x 39 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Rosapina white
+edition: 23 plus 7 AP, RTP, PP II, 2 GEL, NGA, C
+collaboration:
+  supervision: Kenneth Farley
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Patrick Foye
+  edition_printing: Doris Simmelink
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches Cover paper.
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0049/00491001.jpg
+  count: 1
 source:
   pdf_index: page 48
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1412

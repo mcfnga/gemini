@@ -1,11 +1,41 @@
 catnum: "49.17"
-status: draft-pdf
+status: draft-archive
 sort: 2136
 artist_no: 49
 artist: Keith Sonnier
+series: Wax-Wan '78
 title: Orbit II
 dates:
+  start: "1977"
+  signature: "1978"
   publication: "1978"
+  notes: null
+gemini:
+  work_number: KS77-852A
+  sequence_number: "788"
+nga_accession:
+- "1985.47.198"
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum - magic marker) 1. yellow, 2. red, 3. blue, 4. light gray
+dimensions: 106.7 x 96.5 cm (42 x 38 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover black
+edition: 15 plus 6 AP, RTP, PP II, 3 GEL
+collaboration:
+  supervision: Serge Lozingot, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Serge Lozingot, Mark Stock
+  edition_printing: Edward Henderson assisted by Serge Lozingot, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: Cancellation was documented with KS77-852. The same elements were used for that edition.
+copyright_line: © 2011 Keith Sonnier / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0073/00731005.jpg
+  count: 1
 source:
   pdf_index: page 72
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2136

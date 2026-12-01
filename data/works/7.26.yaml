@@ -1,11 +1,45 @@
 catnum: "7.26"
-status: draft-pdf
+status: draft-archive
 sort: 99
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Berlin Dream (Closeup) at No. 29478**
 dates:
+  start: "1985"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: JB85-26, JB85-27, JB85-28, JB85-29, JB85-30, JB85-31, JB85-32, JB85-33, JB85-34, JB85-35,
+    JB85-36, JB85-37, JB85-38, JB85-39, JB85-40, JB85-41, JB85-42, JB85-43, JB85-44, JB85-45, JB84-46
+  sequence_number: "1251"
+nga_accession:
+- "1991.74.11"
+specifications: Series of 21 unique screenprints with hand-painting by the artist
+colors_or_sequence: null
+dimensions: 202.9 x 249.2 cm (79 7/8 x 98 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Inveresk Exeter cover
+edition: 21 unique prints
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Margot Andrew, James McGowan, Ronald McPherson, J.R. Mendez
+  edition_printing: Margot Andrew, James McGowan, Ronald McPherson, J.R. Mendez
+  edition_production: null
+fabrication_notes: null
+remarks: Each print was numbered consecutively with a 7-digit "Borofsky number," conceived by the artist
+  and utilized in many of his Gemini works. Borofsky numbers 2947836 through 2947855 are associated with
+  this edition. *Numbers in the title change with each unique work. The screen was washed out at completion
+  of edition printing.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0004/00041015.jpg
+  - d0004/00041016.jpg
+  count: 2
 source:
   pdf_index: page 4
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=99

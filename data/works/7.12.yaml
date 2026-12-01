@@ -1,13 +1,49 @@
 catnum: "7.12"
-status: draft-pdf
+status: draft-archive
 sort: 85
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: I dreamed I was having my photograph taken with a group of people. Suddenly I began to rise up
   and fly around the room. Half way around I tried to get out the door. When I couldn't get out I continued
   to fly around the room until I landed and sat down next to my mother who said I had done a good job!
 dates:
+  start: "1982"
+  signature: "1983"
   publication: "1983"
+  notes: null
+gemini:
+  work_number: JB82-5147A
+  sequence_number: "1099"
+nga_accession:
+- "1988.74.7"
+specifications: Series of 10 4-color screenprints with unique drawing in airbrush
+colors_or_sequence: 1. black, (screen A - enlarged artist's drawing transferred to photo-sensitized screen);
+  2. yellow, (screen B - photo-sensitized; hand-drawn film positive); 2. red (screen A - enlarged artist's
+  drawing transferred to photo-sensitized screen); 3. gray (screen C - enlarged artist's drawing transferred
+  to photo-sensitized screen)
+dimensions: 197.8 x 249.2 cm (77 7/8 x 98 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Inveresk Exeter cover
+edition: 10 plus 1 TP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Ronald McPherson
+  edition_printing: Ronald McPherson
+  edition_production: null
+fabrication_notes: The artist drew in airbrush on each impression after printing.
+remarks: The image shown is one from a series of 10 unique works. The same elements were used in JB82-5147
+  and JB82-5147B. In addition to the signature and edition number, each print was numbered with a 7-digit
+  "Borofsky number," conceived by the artist and utilized in many of his Gemini works. Borofsky number
+  2556838 is associated with this edition. No cancellation proof exists. The screen was washed out at
+  completion of printing.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0004/00041001.jpg
+  count: 1
 source:
   pdf_index: page 3
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=85

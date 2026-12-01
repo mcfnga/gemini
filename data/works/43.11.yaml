@@ -1,11 +1,40 @@
 catnum: "43.11"
-status: draft-pdf
+status: draft-archive
 sort: 1845
 artist_no: 43
 artist: James Rosenquist
+series: The Glass Wishes
 title: Appearance
 dates:
+  start: "1980"
+  signature: "1982"
   publication: "1982"
+  notes: null
+gemini:
+  work_number: JR80-3043
+  sequence_number: "1019"
+nga_accession:
+- "1988.74.134"
+specifications: 2-color aquatint, drypoint, and etching
+colors_or_sequence: (copper) 1. yellow, 2. green
+dimensions: 85.1 x 67.3 cm (33 1/2 x 26 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: St. Cuthberts Somerset Satin
+edition: 59 plus 8 AP, CTP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Jacob Samuel, Charles Levine, Patrick Lenhart
+  experimentation_development: null
+  processing_proofing: Donald Saff, Jacob Samuel, Patrick Lenhart, Charles Levine
+  edition_printing: Kenneth Farley, Sarah Todd
+  edition_production: null
+fabrication_notes: null
+remarks: The color trial proof measures 30 x 22 in.
+copyright_line: © James Rosenquist and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0066/00661011.jpg
+  count: 1
 source:
   pdf_index: page 62
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1845

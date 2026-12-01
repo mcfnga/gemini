@@ -1,11 +1,43 @@
 catnum: "7.59"
-status: draft-pdf
+status: draft-archive
 sort: 132
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Deer Dream
 dates:
+  start: "1989"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: JB89-1200
+  sequence_number: "1475"
+nga_accession:
+- "2000.177.7"
+specifications: 4-color screenprint
+colors_or_sequence: (screen) 1. white, 2. black (black on white), 3. black (border), 4. black (characters)
+dimensions: 137.2 x 101.9 cm (54 x 40 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff
+edition: 33 plus 8 AP, RTP, PPII, 2 GEL, 1 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Baughman, Kenneth Farley, James Reid, Mark Schultz, Claudio Stickar
+  edition_printing: Stanley Baden, James Baughman, Kenneth Farley, Kyle Militzer, James Reid, Carmen Schilaci,
+    Mark Schultz
+  edition_production: null
+fabrication_notes: null
+remarks: Each print was numbered with a 7-digit "Borofsky number," conceived by the artist and utilized
+  in many of his Gemini works. "Borofsky number" 2991773 is associated with this edition. The cancellation
+  proof is on Arches Cover buff.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0006/00061009.jpg
+  count: 1
 source:
   pdf_index: page 5
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=132

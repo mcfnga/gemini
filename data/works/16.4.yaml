@@ -1,11 +1,45 @@
 catnum: "16.4"
-status: draft-pdf
+status: draft-archive
 sort: 294
 artist_no: 16
 artist: Mark di Suvero
+series: null
 title: Moon Dog
 dates:
+  start: "1979"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: MdS80-2055
+  sequence_number: "933"
+nga_accession: []
+specifications: 5-piece edition sculpture of nickel-plated aluminum
+colors_or_sequence: null
+dimensions: 48.3 x 40.6 x 1.6 cm (19 x 16 x 5/8 in.)
+notes_on_dimensions: The configuration of the edition sculpture is variable and many sizes are possible.
+  The listed dimensions represent the sculpture in its most compact arrangement, fit together like a puzzle.
+weight: null
+support: null
+edition: 75 plus 11 AC, 5 SP, 3 GEL, NGA, P
+collaboration:
+  supervision: Peter Carlson, Stanley Grinstein, Nancy Jones
+  experimentation_development: Peter Carlson, Stanley Grinstein
+  processing_proofing: null
+  edition_printing: null
+  edition_production: John Carlson, John Diniakos, Nancy Jones
+fabrication_notes: The 5 pieces of each sculpture were cut from an aluminum plate on a 20 in. band saw
+  using a 3/16 in. blade with 4 teeth per inch. The burring of cut edges was done with a 9 carbide-cutter
+  and die-grinder. The surface of the 5/8 in. aluminum was buffed prior to being nickel-plated.
+remarks: The artist's signature was inscribed by hand on the face of one of the 5 sculpture pieces. Gemini
+  documentation information was stamped on the edge. The prototype has a rough steel finish and the trial
+  proof is unplated aluminum. Cancellation is not applicable.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0012/00121007.jpg
+  - d0012/00121008.jpg
+  count: 2
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=294

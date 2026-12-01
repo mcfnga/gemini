@@ -1,11 +1,40 @@
 catnum: "38.17"
-status: draft-pdf
+status: draft-archive
 sort: 1479
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Sort of a Commercial for an Ice Bag
 dates:
+  start: "1970"
+  signature: null
   publication: "1970"
+  notes: Unsigned
+gemini:
+  work_number: No Gemini Number
+  sequence_number: "181"
+nga_accession: []
+specifications: 16 mm color sound film
+colors_or_sequence: null
+dimensions: null
+notes_on_dimensions: null
+weight: null
+support: null
+edition: unlimited
+collaboration:
+  supervision: null
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: null
+fabrication_notes: null
+remarks: 'Producer: Gemini G.E.L.; Director: Michel Hugo; Cinematographer: Eric Saarinen; Editor: John
+  Hoffman; Sound: Howard Chesley'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0092/00921016.jpg
+  count: 1
 source:
   pdf_index: page 50
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1479

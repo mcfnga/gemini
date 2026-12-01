@@ -1,11 +1,40 @@
 catnum: "23.48"
-status: draft-pdf
+status: draft-archive
 sort: 505
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Gregory Thinking of Henry
 dates:
+  start: "1977"
+  signature: "1977"
   publication: "1977"
+  notes: null
+gemini:
+  work_number: DH77-817
+  sequence_number: "774"
+nga_accession:
+- "1991.74.66"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum - tusche wash)
+dimensions: 92.7 x 59.7 cm (36 1/2 x 23 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK newsprint gray
+edition: 30 plus 7 AP, RTP, PPII, 2 SP, 3 GEL, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Edward Henderson, Anthony Zepeda
+  edition_printing: Edward Henderson, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0023/00231002.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=505

@@ -1,11 +1,45 @@
 catnum: "26.52"
-status: draft-pdf
+status: draft-archive
 sort: 611
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Zone
 dates:
+  start: "1971"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: JJ71-429
+  sequence_number: "347"
+nga_accession:
+- "1991.74.92"
+specifications: 9-color lithograph printed from stone and aluminum
+colors_or_sequence: 1. light gray flat (aluminum), 2. opaque white flat (aluminum), 3. tan flat (aluminum),
+  4. opaque gray (stone), 5. light gray flat (aluminum), 6. light violet flat (aluminum), 7. opaque blue
+  and opaque white (aluminum - 2 colors printed from one plate), 8. dark gray (aluminum), 9. light gray
+  (aluminum)
+dimensions: 111.8 x 73.7 cm (44 x 29 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 65 plus 9 AP, 7 TP, RTP, PPII, 3 GEL, 23 OP
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: George Page assisted by Richard Ewen, CharlesDeLong, James Webb,
+  edition_production: null
+fabrication_notes: null
+remarks: The same stones and plates were also used for the edition printing of JJ71-429A. Among the 23
+  other proofs are 2 black impressions of each printing element pulled on Special Arjomari paper and 5
+  working proofs printed on Italia, Copperplate, and Angoumois a la Main papers.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0027/00271013.jpg
+  count: 1
 source:
   pdf_index: page 21
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=611

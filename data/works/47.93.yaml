@@ -1,11 +1,41 @@
 catnum: "47.93"
-status: draft-pdf
+status: draft-archive
 sort: 2011
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Allée
 dates:
+  start: "1995"
+  signature: "1995"
   publication: "1996"
+  notes: null
+gemini:
+  work_number: RS95-3254
+  sequence_number: "1695"
+nga_accession:
+- "2000.177.65"
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper), 2. transparent 5103 (sprayed onto entire surface)
+dimensions: 93.0 x 114.6 cm (36 5/8 x 45 1/8 in.)
+notes_on_dimensions: null
+weight: null
+support: Pasquale de Ponte, Mexico Goitia watercolor cream (Goitia Ivory)
+edition: 25 plus 8 AP, RTP, PPII, 2 GEL, SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Eric Donato, James Hirahara, Robert Meyer, Claudio Stickar
+  edition_printing: Eric Donato
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0082/00821012.jpg
+  count: 1
 source:
   pdf_index: page 68
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2011

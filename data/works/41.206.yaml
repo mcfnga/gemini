@@ -1,11 +1,42 @@
 catnum: "41.206"
-status: draft-pdf
+status: draft-archive
 sort: 1771
 artist_no: 41
 artist: Robert Rauschenberg
+series: Double Feature
 title: Lounge Fence
 dates:
+  start: "1992"
+  signature: "1993"
   publication: "1993"
+  notes: null
+gemini:
+  work_number: RR92-1325
+  sequence_number: "1587"
+nga_accession: []
+specifications: 8-color lithograph
+colors_or_sequence: (aluminum) 1. white (photo plate), 2. pearlescent and silver (wash plate), 3. purple
+  and blue (drawing plate), 4. yellow (drawing plate), 5. orange (drawing plate), 6. blue (drawing plate),
+  7. brown (photo plate)
+dimensions: 105.4 x 80.0 cm (41 1/2 x 31 1/2 in.)
+notes_on_dimensions: Size is approximate due to the irregular edges of the paper.
+weight: null
+support: HMP Koller handmade gray
+edition: 45 plus 10 AP, 2 TP, 3 CTP, RTP, PPII, 3 GEL, C, 7 SP, 2 EB
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, Darryl Pottorf, James Reid, Carmen Schilaci
+  edition_printing: Claudio Stickar assisted by Jennifer Azzarone
+  edition_production: null
+fabrication_notes: Pearlescent and silver are counted as a single color.
+remarks: The cancellation proof is on Arches 88 paper. The 2 Elements in black are on Rives BFK paper
+  and measure 37 3/4 x 30 1/2 in.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0065/00651013.jpg
+  count: 1
 source:
   pdf_index: page 60
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1771

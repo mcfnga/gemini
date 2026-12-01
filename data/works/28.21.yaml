@@ -1,11 +1,44 @@
 catnum: "28.21"
-status: draft-pdf
+status: draft-archive
 sort: 695
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Mirrored Concorde
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: EK71-2007
+  sequence_number: "283"
+nga_accession:
+- "1981.5.279"
+specifications: Edition sculpture in chrome-plated steel with oak wood base
+colors_or_sequence: null
+dimensions: 57.8 x 74.9 x 25.4 cm (22 3/4 x 29 1/2 x 10 in.)
+notes_on_dimensions: null
+weight: "250"
+support: null
+edition: 12 plus 2 AC, 2 PC
+collaboration:
+  supervision: Kenneth Tyler, Jeff Sanders
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Kenneth Tyler, Jeff Sanders assisted by Lucius Hudson
+fabrication_notes: Mirrored Concorde was first rough-cut to shape with a torch from a pickled 1-in. thick
+  cold-rolled steel plate. The profiled plates were then blanchard ground on all surfaces and edges. The
+  edges were lapped and polished. The surfaces were mechanically lapped and polished for flatness. The
+  polished pieces were nickel- and chrome-plated, then assembled.
+remarks: Signature, edition number, chop,and copyright are on a plate on the base. All jigs and fixtures
+  were destroyed as cancellation.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0030/00301019.jpg
+  count: 1
 source:
   pdf_index: page 24
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=695

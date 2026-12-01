@@ -1,11 +1,45 @@
 catnum: "13.15"
-status: draft-pdf
+status: draft-archive
 sort: 227
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Framed Block
 dates:
+  start: "1973"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RD74-5072
+  sequence_number: "538"
+nga_accession:
+- "1981.5.138"
+specifications: 22-color screenprint
+colors_or_sequence: (screen) 1. pink, 2. orange, 3. violet, 4. blue, 5. red-brown, 6. bright pink, 7.
+  mud gray, 8. wood gray, 9. light middle blue, 10. light middle blue, 11. bright middle blue, 12. medium
+  middle blue, 13. dark middle blue, 14. medium turquoise, 15. dark turquoise, 16. light turquoise, 17.
+  light turquoise, 18. light pink, 19. rose, 20. red, 21. middle red, 22. light green, 23. middle green,
+  24. dark green, 25. bright green, 26. bright green, 27. light green, 28. light green, 29. middle green,
+  30. dark green, 31. bright green, 32. overprint varnish
+dimensions: 40.6 x 106.7 cm (16 x 42 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 40 plus 10 AP, RTP, PPII, 3 GEL, C
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Robert Knisel
+  edition_printing: Robert Knisel
+  edition_production: null
+fabrication_notes: All screens were made from hand-cut stencils.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0009/00091008.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=227

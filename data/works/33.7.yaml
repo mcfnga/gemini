@@ -1,11 +1,48 @@
 catnum: "33.7"
-status: draft-pdf
+status: draft-archive
 sort: 1107
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Black Rainbow Over Oedipus at Thebes I
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: MM87-1164
+  sequence_number: "1390"
+nga_accession:
+- "1991.74.160"
+specifications: 16-color lithograph and screenprint
+colors_or_sequence: 1. stone yellow (screen), 2. stone yellow (screen), 3. mauve (aluminum - tusche wash
+  on Mylar - photo plate), 4. olive (aluminum - tusche wash on Mylar - photo plate), 5. magenta (aluminum
+  - tusche wash on Mylar - photo plate), 6. yellow (aluminum - tusche wash on Mylar - photo plate), 7.
+  blue (aluminum - tusche wash on Mylar - photo plate), 8. violet (aluminum - tusche wash on Mylar - photo
+  plate), 9. purple (aluminum - Xerox on Mylar - photo plate), 10. red (aluminum - Xerox on Mylar - photo
+  plate), 11. orange (aluminum - Xerox on Mylar - photo plate), 12. yellow (aluminum - Xerox on Mylar
+  - photo plate), 13. (aluminum - Xerox on Mylar - photo plate), 14. blue (aluminum - Xerox on Mylar -
+  photo plate), 15. purple (aluminum - tusche wash on Mylar - photo plate), 16. red (aluminum - crayon
+  on Mylar - photo plate)
+dimensions: 119.4 x 146.1 cm (47 x 57 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 32 plus 8 AP, CTP, RTP, PP II, 3 GEL, 3 SP, C
+collaboration:
+  supervision: null
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: Kenneth Farley, Serge Lozingot, Ryu Okabayashi, Maggie Parr, James Reid, Claudio Stickar
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0045/00451010.jpg
+  count: 1
 source:
   pdf_index: page 37
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1107

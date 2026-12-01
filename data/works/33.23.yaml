@@ -1,11 +1,41 @@
 catnum: "33.23"
-status: draft-pdf
+status: draft-archive
 sort: 1123
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Erotic Fruitos State A
 dates:
+  start: "1989"
+  signature: "2002"
   publication: "2003"
+  notes: null
+gemini:
+  work_number: MM89-3149A
+  sequence_number: "1935"
+nga_accession: []
+specifications: 8-color intaglio
+colors_or_sequence: (copper) 1. yellow, ochre (liftground with spitbite), 2. napthol red, vermillion red
+  (liftground with spitbite), 3. transparent ultramarine blue (spitbite), purple (spitbite), magenta (liftground
+  with spitbite), 4. black (spitbite)
+dimensions: 119.4 x 87.6 cm (47 x 34 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK white
+edition: 35 plus 8 AP, RTP, PP II, 2 GEL, 6 SP
+collaboration:
+  supervision: Kenneth Farley, James Reid
+  experimentation_development: null
+  processing_proofing: Kenneth Farley, Kyle Militzer, James Reid, Jennifer Turner
+  edition_printing: James Reid, Jennifer Turner, Kenneth Farley
+  edition_production: null
+fabrication_notes: null
+remarks: The black line from MM89-3149A and black line from MM89-3149B, the black state, were both printed
+  from the same copper plate. One cancellation proof serves both editions.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 38
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1123

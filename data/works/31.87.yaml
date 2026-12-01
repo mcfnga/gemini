@@ -1,11 +1,53 @@
 catnum: "31.87"
-status: draft-pdf
+status: draft-archive
 sort: 1060
 artist_no: 31
 artist: Roy Lichtenstein
+series: Landscapes
 title: Moonscape
 dates:
+  start: "1985"
+  signature: "1985"
   publication: "1985"
+  notes: null
+gemini:
+  work_number: RL85-1118
+  sequence_number: "1254"
+nga_accession:
+- "1991.74.155"
+specifications: 45-color lithograph, woodblock,and screenprint
+colors_or_sequence: 1. sand (aluminum), 2. light orange (aluminum), 3. yellow/medium green/light green/light
+  yellow (aluminum), 4. transparent blue (aluminum), 5. blue (aluminum), 6. transparent Bocour blue (aluminum),
+  7. Bocour blue (aluminum), 8. red/medium green/blue/light blue (woodblock), 9. blue/brown (woodblock),
+  10. green/bocour blue (woodblock), 11. black/gray (woodblock), 12. light blue (screen), 13. red (screen),
+  14. transparent brown (screen), 15. gray (screen), 16. red (screen), 17. brown (screen), 18. white (screen),
+  19. white (screen), 20. transparent orange (screen), 21. orange (screen), 22. gray (screen), 23. light
+  blue (screen), 24. green (screen), 25. transparent orange (screen), 26, orange (screen), 27. green (screen),
+  28. transparent light Cerulean blue (screen), 29. Cerulean blue (screen), 30. black (screen), 31. black
+  (screen), 32. green (screen), 33. green (screen), 34. yellow (screen), 35. light yellow (screen), 36.
+  brown (screen)
+dimensions: 94.5 x 140.3 cm (37 3/16 x 55 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 60 plus 11 AP, RTP, PP II, 3 GEL, 3 SP, C
+collaboration:
+  supervision: Alan Holoubek, Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Margot Andrew, Totti D'Angelo, Kenneth Farley, Krystine Graziano, Michael Harrigan,
+    Alan Holoubek, Kevin Kennedy, Serge Lozingot, James McGowan, Ronald McPherson, James Reid, Chris Sukimoto,
+    Hope Weis
+  edition_printing: Totti D'Angelo, Ronald McPherson, James Reid, Chris Sukimoto
+  edition_production: null
+fabrication_notes: Both the aluminum plates and the screens were created using powdered pigment with magna
+  medium applied to vellum, exposed in direct contact to positive photo plates and photo-sensitive screens.
+  The woodblocks were 5/8 in. 12-ply Finnish Birch.
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0043/00431018.jpg
+  count: 1
 source:
   pdf_index: page 36
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1060

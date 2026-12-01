@@ -1,11 +1,47 @@
 catnum: "51.91"
-status: draft-pdf
+status: draft-archive
 sort: 2241
 artist_no: 51
 artist: Frank Stella
+series: null
 title: Furg
 dates:
+  start: "1974"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: FS74-5122
+  sequence_number: "583"
+nga_accession:
+- "1991.74.229"
+specifications: 11-color offset lithograph and screenprint
+colors_or_sequence: 1. gray (aluminum - photo offset), 2. black (aluminum - photo offset), 3. red (aluminum
+  - photo offset), 4. blue (aluminum - photo offset), 5. yellow (aluminum - photo offset), 6. transparent
+  yellow (photo screen - hand drawn positive), 7. transparent red (photo screen - hand-drawn positive),
+  8. transparent green (photo screen - hand-drawn positive), 9. transparent blue (photo screen - hand-drawn
+  positive), 10. transparent orange (photo screen - hand-drawn positive), 11. transparent purple (photo
+  screen - hand-drawn positive)
+dimensions: 43.2 x 55.9 cm (17 x 22 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 300 gram
+edition: 100 plus 30 AP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Ronald McPherson, Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Offset lithography by Graphic Press. Screenprinting by John Roberts, Robert Knisel.
+  edition_printing: Offset lithography by Graphic Press. Screenprinting by John Roberts, Robert Knisel.
+  edition_production: null
+fabrication_notes: The photo offset was printed using Sinclair and Valentine inks.
+remarks: This work was made to benefit the Merce Cunningham Foundation. No cancellation proof was pulled.
+  The screen was reserved for further experimentation.
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0091/00911002.jpg
+  count: 1
 source:
   pdf_index: page 75
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2241

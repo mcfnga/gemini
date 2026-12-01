@@ -1,11 +1,41 @@
 catnum: "45.18"
-status: draft-pdf
+status: draft-archive
 sort: 1901
 artist_no: 45
 artist: Ed Ruscha
+series: Harvey Gantt Portfolio
 title: Main Street
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: ER90-1244
+  sequence_number: "1453"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: (stone) 1. black
+dimensions: 21.0 x 26.0 cm (8 1/4 x 10 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK gray
+edition: 250 plus 50 AP, 8 TP, RTP, PPII, 3 GEL, SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Reid assisted by James Baughman
+  edition_printing: Carmen Schilaci assisted by Maia Terzian
+  edition_production: null
+fabrication_notes: null
+remarks: This work was published to benefit the campaign of Harvey Gantt, who ran for a U.S. Senate seat
+  in North Carolina in 1990. Trial proofs 1 and 2 are on Arches 88 paper, 3 and 4 are on Rives paper,
+  and 7 and 8 are on Arches Cover paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0067/00671019.jpg
+  count: 1
 source:
   pdf_index: page 64
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1901

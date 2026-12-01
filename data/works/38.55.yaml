@@ -1,11 +1,40 @@
 catnum: "38.55"
-status: draft-pdf
+status: draft-archive
 sort: 1517
 artist_no: 38
 artist: Claes Oldenburg
+series: null
 title: Sneaker Lace in Landscape - Blue
 dates:
+  start: "1989"
+  signature: "1990"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: CO89-1212
+  sequence_number: "1495"
+nga_accession:
+- "2000.177.58"
+specifications: 4-color lithograph
+colors_or_sequence: (aluminum) 1. blue (wash), 2. gray (wash), 3. ivory (ribbon), 4. blue (flat line)
+dimensions: 144.8 x 108.0 cm (57 x 42 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: 55 plus 12 AP, 2 CTP, RTP, PP II, 3 GEL, C, 2 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: James Baughman, Mark Mahaffey, Margaret Parr, James Reid
+  edition_printing: Kenneth Farley, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: The same cancellation was used for CO89-1206, CO89-1213, CO89-1214, and CO89-1234.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0053/00531011.jpg
+  count: 1
 source:
   pdf_index: page 51
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1517

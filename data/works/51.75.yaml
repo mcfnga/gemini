@@ -1,11 +1,48 @@
 catnum: "51.75"
-status: draft-pdf
+status: draft-archive
 sort: 2225
 artist_no: 51
 artist: Frank Stella
+series: null
 title: York Factory I
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: FS71-5015
+  sequence_number: "303"
+nga_accession:
+- "1991.74.212"
+specifications: 43-color screenprint
+colors_or_sequence: (screen) 1. yellow, 2. dark brown, 3. ochre, 4. cerise, 5. light purple, 6. medium
+  red, 7. dark blue, 8. light blue, 9. light green, 10. bright yellow, 11. gray, 12. transparent brown,
+  13. bright orange, 14. turquoise blue, 15. light orange, 16. transparent orange, 17. gray blue, 18.
+  orange, 19. brown, 20. red, 21. light ochre, 22. bright purple, 23. yellow green, 24. blue gray, 25.
+  white (brush strokes), 26. gray purple, 27. peach, 28. pink, 29. lemon yellow, 30. blue purple, 31.
+  white raw umber, 32. off-white, 33. yellow, 34. light blue, 35. light orange, 36. gray pink, 37.brown
+  pink, 38. light white blue, 39 lavender, 40. white pink, 41. gray, 42. blue, 43. transparent white
+dimensions: 43.8 x 113.0 cm (17 1/4 x 44 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arjomari
+edition: 100 plus 25 AP, RTP, PPII, 3 GEL, 4 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Jeffrey Wasserman assisted by Robert Dressen
+  edition_production: null
+fabrication_notes: In elements 1 through 24, color lines and brush strokes were printed from a photo screenprint.
+  Flat transparent white was printed from a hand-cut lacquer film screen.
+remarks: null
+copyright_line: © 2011 Frank Stella / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0091/00911001.jpg
+  count: 1
 source:
   pdf_index: page 75
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2225

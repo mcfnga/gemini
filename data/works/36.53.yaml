@@ -1,11 +1,40 @@
 catnum: "36.53"
-status: draft-pdf
+status: draft-archive
 sort: 1434
 artist_no: 36
 artist: Bruce Nauman
+series: null
 title: Partial Truth
 dates:
+  start: "1998"
+  signature: "1999"
   publication: "1999"
+  notes: null
+gemini:
+  work_number: BN98-3293
+  sequence_number: "1791"
+nga_accession:
+- "2000.177.47"
+specifications: Embossing
+colors_or_sequence: 1. embossing (granite tablet from BN97-2181)
+dimensions: 48.6 x 62.2 cm (19 1/8 x 24 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: German Etching
+edition: 60 plus 10 AP, RTP, PP II, 2 GEL, 8 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Richard Kaz, James Reid, Maureen M. Staley
+  edition_printing: Richard Kaz, James Reid, Maureen M. Staley
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof has not yet been pulled.
+copyright_line: © 2011 Bruce Nauman / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 48
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1434

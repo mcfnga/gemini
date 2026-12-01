@@ -1,11 +1,46 @@
 catnum: "41.89"
-status: draft-pdf
+status: draft-archive
 sort: 1654
 artist_no: 41
 artist: Robert Rauschenberg
+series: Hoarfrost Editions
 title: Ringer State
 dates:
+  start: "1974"
+  signature: "1974"
   publication: "1974"
+  notes: null
+gemini:
+  work_number: RR74-686A
+  sequence_number: "570"
+nga_accession:
+- "1990.71.11"
+specifications: Offset lithograph and screenprint transferred to collage of paper bag and fabric
+colors_or_sequence: null
+dimensions: 177.8 x 91.4 cm (70 x 36 in.)
+notes_on_dimensions: null
+weight: null
+support: Paper bag, cheesecloth, China silk, silk, and satin
+edition: 15 plus CI
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Robert Bigelow
+  edition_printing: Robert Bigelow assisted by Barbara Thomason
+  edition_production: null
+fabrication_notes: 1. An image of mounds of pigment printed in offset was transferred to cheesecloth,
+  2. An image of a bull printed in offset and screenprint and an image of a shell printed in offset were
+  transferred to satin, cheescloth, and China silk, 3. Satin, cheesecloth, China silk, and a paper bag
+  were glued with acrylic polymer matte medium; newspaper imagery was transferred to layers of fabric
+  including cheesecloth and China silk, 4. Comics imagery was transferred to cheesecloth, satin, and China
+  silk. 5. Newspaper imagery was transferred to cheesecloth, satin, and China silk. The two holes at the
+  top right and top left were machine-stitched to accommodate nails for hanging.
+remarks: Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0059/00591010.jpg
+  count: 1
 source:
   pdf_index: page 56
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1654

@@ -1,11 +1,42 @@
 catnum: "48.1"
-status: draft-pdf
+status: draft-archive
 sort: 2083
 artist_no: 48
 artist: Ben Shahn
+series: null
 title: Levana
 dates:
+  start: "1966"
+  signature: "1966"
   publication: "1966"
+  notes: null
+gemini:
+  work_number: BS66-1197
+  sequence_number: "23"
+nga_accession:
+- "1991.74.197"
+specifications: 1-color lithograph with stamping
+colors_or_sequence: 1. black (stone), 2. red (stamp)
+dimensions: 76.2 x 55.9 cm (30 x 22 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 125 plus 10 AP, 5 TP, RTP, PP II, 2 GEL, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler, James Webb
+  edition_printing: James Webb
+  edition_production: null
+fabrication_notes: The inscription is stamped on the upper left of the sheet.
+remarks: The 10 artist's proofs and 5 trial proofs are on Japanese paper. This print was titled "Lavina"
+  on the original Gemini documentation sheet. However, Shahn's catalogue raisonné of prints recognizes
+  this work as "Levana" and further research suggests that the Gemini documentation sheet is in error.
+copyright_line: © Estate of Ben Shahn and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0072/00721010.jpg
+  count: 1
 source:
   pdf_index: page 70
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2083

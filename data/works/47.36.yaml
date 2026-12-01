@@ -1,11 +1,41 @@
 catnum: "47.36"
-status: draft-pdf
+status: draft-archive
 sort: 1954
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Clara Clara I
 dates:
+  start: "1984"
+  signature: "1984"
   publication: "1985"
+  notes: One group of prints was signed in 1984 and another in 1986.
+gemini:
+  work_number: RS84-5158
+  sequence_number: "1218"
+nga_accession:
+- "1989.55.71"
+specifications: 3-color screenprint and Paintstik on coated paper
+colors_or_sequence: 1. black (flat), 2. black (Paintstik), 3. black (Paintstik)
+dimensions: 94.0 x 182.9 cm (37 x 72 in.)
+notes_on_dimensions: null
+weight: null
+support: 'Japanese Kizuki Hanga Dosa #43'
+edition: 28 plus 7 AP, RTP, PP II, 3 GEL, 2 SP
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: James McGowan, Ronald McPherson, Raul Mendez
+  edition_printing: James McGowan, Ronald McPherson, Raul Mendez
+  edition_production: null
+fabrication_notes: The paper was coated with a clear catalyzed urethane prior to printing.
+remarks: No cancellation proof exists. The screen was washed out at the completion of edition printing.
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0070/00701003.jpg
+  count: 1
 source:
   pdf_index: page 66
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1954

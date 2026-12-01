@@ -1,11 +1,39 @@
 catnum: "26.34"
-status: draft-pdf
+status: draft-archive
 sort: 593
 artist_no: 26
 artist: Jasper Johns
+series: Fragment-According to What
 title: Blue
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: JJ71-376A
+  sequence_number: "292"
+nga_accession: []
+specifications: 2-color lithograph
+colors_or_sequence: 1. black (stone), 2. transparent black (aluminum)
+dimensions: 79.1 x 54.0 cm (31 1/8 x 21 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Barcham Green Crisbrook
+edition: 10 plus 8 TP, RTP
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Kenneth Tyler assisted by Charles Ritt
+  edition_production: null
+fabrication_notes: null
+remarks: The stone was revised for edition printing JJ71-376.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0026/00261016.jpg
+  count: 1
 source:
   pdf_index: page 20
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=593

@@ -1,11 +1,40 @@
 catnum: "28.174"
-status: draft-pdf
+status: draft-archive
 sort: 850
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Untitled (Purple State I)
 dates:
+  start: "1987"
+  signature: "1988"
   publication: "1988"
+  notes: null
+gemini:
+  work_number: EK87-1171A
+  sequence_number: "1375"
+nga_accession:
+- "1991.74.124"
+specifications: 1-color lithograph
+colors_or_sequence: 1. purple (aluminum - texture)
+dimensions: 129.5 x 116.8 cm (51 x 46 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 18 plus 6 AP, TP, RTP, PP II, 3 GEL, 3 SP
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Diedre Austin, Kenneth Farley, Diana Kingsley, James Reid, Andrew Rubin
+  edition_printing: Diedre Austin, Robert Hollister, Andrew Rubin
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was documented with EK87-1171. The same element was used for that edition.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0036/00361019.jpg
+  count: 1
 source:
   pdf_index: page 29
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=850

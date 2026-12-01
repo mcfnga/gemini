@@ -1,11 +1,42 @@
 catnum: "28.70"
-status: draft-pdf
+status: draft-archive
 sort: 744
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Black Variation 3
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: EK74-678
+  sequence_number: "591"
+nga_accession:
+- "1985.47.83"
+specifications: 1-color lithograph and intaglio with debossing
+colors_or_sequence: 1. black (aluminum - from hand-cut negative) 2. light gray tone (intaglio - printed
+  from ball-grained aluminum) 3. debossing (hand-cut plastic die - hand-burnished)
+dimensions: 101.0 x 99.1 cm (39 3/4 x 39 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 25 plus 11 AP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Ronald McPherson, Charles Ritt, Anthony Zepeda,
+  edition_printing: Daniel Freeman assisted by Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: Cancellation was documented with EK73-645 and EK74-678. Printing element 1 was also used for
+  EK73-645 and EK74-678. Printing element 2 was also used for EK73-651.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0032/00321007.jpg
+  count: 1
 source:
   pdf_index: page 25
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=744

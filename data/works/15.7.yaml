@@ -1,11 +1,42 @@
 catnum: "15.7"
-status: draft-pdf
+status: draft-archive
 sort: 276
 artist_no: 15
 artist: Richard Diebenkorn
+series: null
 title: Black and Grey
 dates:
+  start: "1984"
+  signature: "1985"
   publication: "1986"
+  notes: null
+gemini:
+  work_number: RiDi84-1106
+  sequence_number: "1197"
+nga_accession:
+- "1989.55.19"
+specifications: 3-color lithograph
+colors_or_sequence: 1. light gray (aluminum - tusche), 2. dark blue gray (aluminum - tusche), 3. blue
+  black (stone - transfer)
+dimensions: 89.2 x 66.0 cm (35 1/8 x 26 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Watercolor
+edition: 42 plus 8 AP, 3 TP, RTP, PPII, 3 GEL, SP, C
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Alan Holoubek, Kevin Kennedy, Serge Lozingot, Anthony Zepeda
+  edition_printing: James Reid, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: Trial proofs 1 and 2 were printed on Arches 88 paper. Trial proof 3 was printed on John Koller
+  paper.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0011/00111008.jpg
+  count: 1
 source:
   pdf_index: page 10
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=276

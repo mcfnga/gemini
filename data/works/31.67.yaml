@@ -1,11 +1,40 @@
 catnum: "31.67"
-status: draft-pdf
+status: draft-archive
 sort: 1040
 artist_no: 31
 artist: Roy Lichtenstein
+series: Expressionist Woodcuts
 title: Nude in the Woods (Black State)
 dates:
+  start: "1980"
+  signature: "1981"
   publication: "1980"
+  notes: null
+gemini:
+  work_number: RL80-940A
+  sequence_number: "889"
+nga_accession:
+- "1996.56.104"
+specifications: 2-color woodcut
+colors_or_sequence: (wood block) 1. black, 2. black
+dimensions: 101.0 x 90.8 cm (39 3/4 x 35 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover
+edition: "8"
+collaboration:
+  supervision: Serge Lozingot
+  experimentation_development: null
+  processing_proofing: Larry Krueger, Serge Lozingot, James Reid, Anthony Zepeda
+  edition_printing: Chris Sukimoto, Anthony Zepeda
+  edition_production: null
+fabrication_notes: All wood blocks were 9-ply Baltic Birch.
+remarks: Cancellation was documented with RL80-940. The same elements were used for that edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0042/00421018.jpg
+  count: 1
 source:
   pdf_index: page 35
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1040

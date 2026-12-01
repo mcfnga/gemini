@@ -1,11 +1,41 @@
 catnum: "2.19"
-status: draft-pdf
+status: draft-archive
 sort: 21
 artist_no: 2
 artist: Josef Albers
+series: Embossed Linear Constructions
 title: Embossed Linear Construction 1-B
 dates:
+  start: "1969"
+  signature: "1969"
   publication: "1969"
+  notes: null
+gemini:
+  work_number: JA69-253
+  sequence_number: "135"
+nga_accession:
+- "1976.69.2"
+specifications: Embossing
+colors_or_sequence: 1. embossing (aluminum - engraved)
+dimensions: 51.0 x 66.3 cm (20 1/16 x 26 3/32 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Watercolor 300 gram
+edition: 100 plus 10 AP, RTP, PPII, 3 GEL, NC, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Daniel Gualdoni
+  edition_production: null
+fabrication_notes: null
+remarks: Embossing was done by a hydraulic forming machine.
+copyright_line: © 2011 The Josef and Anni Albers Foundation / Artists Rights Society (ARS), New York;
+  © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0002/00021001.jpg
+  count: 1
 source:
   pdf_index: page 1
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=21

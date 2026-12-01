@@ -1,11 +1,44 @@
 catnum: "41.120"
-status: draft-pdf
+status: draft-archive
 sort: 1685
 artist_no: 41
 artist: Robert Rauschenberg
-title: PUBLICON --STATION V
+series: PUBLICONS
+title: PUBLICON--STATION V
 dates:
+  start: "1978"
+  signature: "1978"
   publication: "1978"
+  notes: null
+gemini:
+  work_number: RR78-2045
+  sequence_number: "818"
+nga_accession:
+- "1981.5.271"
+specifications: Edition sculpture constructed of wood with 1/8 in. aluminum coated with nitrocellulose
+  lacquer, collaged silk and cotton fabrics, brick, baked epoxy enamel over polished aluminum, Plexiglas,
+  and a light bulb.
+colors_or_sequence: null
+dimensions: 45.7 x 91.4 x 20.3 cm (18 x 36 x 8 in.)
+notes_on_dimensions: The above dimensions are for the closed piece. 18 x 59 1/2 x 8 in. open.
+weight: null
+support: null
+edition: 30 plus 10 AP, 3 GEL, CI, P
+collaboration:
+  supervision: Peter Carlson
+  experimentation_development: null
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Peter Carlson, Julie McPherson, Ronald McPherson, Timothy Pharr, Peter Wirth, Anthony
+    Zepeda
+fabrication_notes: null
+remarks: Cancellation is not applicable.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0061/00611004.jpg
+  - d0061/00611003.jpg
+  count: 2
 source:
   pdf_index: page 57
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1685

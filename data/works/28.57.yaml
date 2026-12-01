@@ -1,11 +1,42 @@
 catnum: "28.57"
-status: draft-pdf
+status: draft-archive
 sort: 731
 artist_no: 28
 artist: Ellsworth Kelly
+series: Third Curve Series
 title: St. Savin
 dates:
+  start: "1973"
+  signature: "1975"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: EK73-668
+  sequence_number: "688"
+nga_accession:
+- "1985.47.97"
+specifications: 1-color lithograph and intaglio with debossing
+colors_or_sequence: 1. black (aluminum - from hand-cut negative), 2. light gray tone (intaglio - printed
+  from ball-grained aluminum), 3. debossing (hand-cut plastic die - hand-burnished)
+dimensions: 86.4 x 104.1 cm (34 x 41 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives
+edition: 16 plus 9 AP, RTP, PPII, 3 GEL
+collaboration:
+  supervision: Ronald McPherson
+  experimentation_development: null
+  processing_proofing: Daniel Freeman, Anthony Zepeda
+  edition_printing: Daniel Freeman, Barbara Thomason, James Webb, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: The same element was used for EK73-653, EK73-656, EK73-657, EK73-659, EK73-662, EK73-663, EK73-665,
+  and EK73-669. Cancellation was documented with EK73-653.
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive:
+  - d0087/00871015.jpg
+  count: 1
 source:
   pdf_index: page 25
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=731

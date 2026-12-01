@@ -1,11 +1,43 @@
 catnum: "13.24"
-status: draft-pdf
+status: draft-archive
 sort: 236
 artist_no: 13
 artist: Ronald Davis
+series: null
 title: Drypoint Eta
 dates:
+  start: "1980"
+  signature: "1980"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: RD80-3017
+  sequence_number: "907"
+nga_accession:
+- "1981.5.159"
+specifications: 1-color drypoint
+colors_or_sequence: 1. black (copper)
+dimensions: 34.3 x 22.9 cm (13 1/2 x 9 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover white
+edition: 25 plus 6 AP, 3 TP, RTP, SP, 3 GEL, TC, 4 C
+collaboration:
+  supervision: Jacob Samuel
+  experimentation_development: null
+  processing_proofing: Jacob Samuel
+  edition_printing: Jacob Samuel
+  edition_production: null
+fabrication_notes: null
+remarks: 'There are 2 cancellation proofs that measure 13 1/2 x 9 in. In addition, 2 cancellation proofs
+  and a trial cancellation proof measuring 21 1/2 x 23 in. exist that include this edition''s cancelled
+  image along with cancellations of the following 9 other editions: RD80-3019, RD80-3021, RD80-3022, RD80-3023,
+  RD80-3024, RD80-3025, RD80-3029, RD80-3030, and RD80-3031.'
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0009/00091010.jpg
+  count: 1
 source:
   pdf_index: page 8
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=236

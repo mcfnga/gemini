@@ -1,11 +1,66 @@
 catnum: "49.5"
-status: draft-pdf
+status: draft-archive
 sort: 2088
 artist_no: 49
 artist: Keith Sonnier
+series: Video Still Series
 title: Video Still Screen V
 dates:
+  start: "1973"
+  signature: "1973"
   publication: "1973"
+  notes: null
+gemini:
+  work_number: KS73-5064
+  sequence_number: "487"
+nga_accession:
+- "1985.47.194"
+specifications: 3-color screenprint
+colors_or_sequence: (photo screen) 1. silver black, 2. red, 3. green
+dimensions: 91.4 x 70.5 cm (36 x 27 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Polyester film and Arjomari
+edition: 50 plus 9 AP, RTP, PP II, 3 GEL, WP, CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Robert Knisel assisted by Gary Reams
+  edition_production: null
+fabrication_notes: null
+remarks: 'Each print in this edition was a composite of three separately screened video images, each of
+  which was printed on a sheet of clear polyester film, with a backing sheet of Arjomari paper. Using
+  the Gemini I impression as the original position (pictured), there were 64 variations in placement.
+  The following listing is a key to the proper positioning of each print using the following variable
+  symbols: I = a vertical line denotes the original position of Gemini I; - = a horizontal line denotes
+  the sheet is turned left to right from the original position (as a book page is turned); / = a diagonal
+  line denotes the sheet is flipped top to bottom from the original position (as a tablet is flipped);
+  X = denotes the sheet is turned left to right and flipped top to bottom from the original position.
+  Within the first group of 16 prints, represented within the parenthesis, the red positive sheet is first,
+  the black positive sheet is second, and the green negative is third: Gemini I (I,I,I), AP IV (-,I,I),
+  AP VII (/,I,I), 2/50 (X,I,I), PP II (I,I,-), 9/50 (I,I,/), 13/50 (I,I,X), 17/50 (-,I,-), 21/50 (-,I,/),
+  25/50 (-,I,X), 29/50 (/,I,-), 33/50 (/,I,/), 38/50 (/,I,X), 40/50 (X,I,-), 43/50 (X,I,/), 48/50 (X,I,X).
+  Within the next group of 16 works, within the parenthesis, the green positive sheet is first, the black
+  positive sheet is second, and the red negative sheet is third: Gemini III (I,I,I), AP I (-,I,I), AP
+  V (/,I,I), 1/50 (X,I,I), 4/50 (I,I,-), 11/50 (I,I,X), 15/50 (-,I,-), 19/50 (-,I,/), 23/50 (-,I,X), 28/50
+  (/,I,-), 32/50 (/,I,/), 36/50 (/,I,,X), 42/50 (X,I,-), 45/50 (X,I,/), 50/50 (X,I,X). Within the next
+  group of 16 works, within the parenthesis, the red positive sheet is first, the black negative sheet
+  is second, and the green negative sheet is third: Gemini II (I,I,I), AP III (-,I,I), AP VIII (/,I,I),
+  3/50 (X,I,I), 6/50 (I,I,-), 10/50 (I,I,/), 14/50 (I,I,X), 18/50 (-,I,-), 22/50 (-,I,/), 26/50 (-,I,X),
+  30/50 (/,I,-), 34/50 (/,I,/), 35/50 (/,I,X), 39/50 (X,I,-), 46/50 (X,I,/), 47/50 (X,I,X). Within the
+  next group of 16 works, within the parenthesis, the green positive sheet is first, the black negative
+  sheet is second, and the red negative sheet is third: RTP (I,I,I), AP II (-,I,I), AP VI, (/,I,I), AP
+  IX (X,I,I), 5/50 (I,I,-), 8/50 (I,I,/), 12/50 (I,I,X), 16/50 (-,I,-), 20/50 (-I,/), 24/50 (-,I,X), 28/50
+  (/,I,-), 31/50 (/,I,I), 37/50 (/,I,X), 41/50 (X,I,-), 44/50 (X,I,/), 49/50 (X,I,X). When the small perforations
+  in the lower right corner of the sheet were matched on all three sheets, the print was in its correct
+  position for framing.'
+copyright_line: © 2011 Keith Sonnier / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0072/00721015.jpg
+  count: 1
 source:
   pdf_index: page 70
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=2088

@@ -1,11 +1,39 @@
 catnum: "29.4"
-status: draft-pdf
+status: draft-archive
 sort: 949
 artist_no: 29
 artist: Edward Kienholz
+series: null
 title: Untitled
 dates:
+  start: "1971"
+  signature: "1971"
   publication: "1971"
+  notes: null
+gemini:
+  work_number: EK71-2024C
+  sequence_number: "563"
+nga_accession: []
+specifications: 1-color screenprint
+colors_or_sequence: 1. black (polyester screen - flat, photo stencil)
+dimensions: 34.3 x 83.2 cm (13 1/2 x 32 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Moulin du Verger du Puymoyen handmade (Angoumois à la main)
+edition: 11 plus RTP, SP, C
+collaboration:
+  supervision: Jeffrey Wasserman
+  experimentation_development: null
+  processing_proofing: Jeffrey Wasserman
+  edition_printing: Jeffrey Wasserman
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0038/00381020.jpg
+  count: 1
 source:
   pdf_index: page 32
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=949

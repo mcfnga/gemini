@@ -1,11 +1,40 @@
 catnum: "23.33"
-status: draft-pdf
+status: draft-archive
 sort: 490
 artist_no: 23
 artist: David Hockney
+series: Friends
 title: Don Cribb
 dates:
+  start: "1976"
+  signature: "1976"
   publication: "1976"
+  notes: null
+gemini:
+  work_number: DH76-770
+  sequence_number: "720"
+nga_accession:
+- "1984.34.3"
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (stone - litho crayon)
+dimensions: 43.2 x 27.9 cm (17 x 11 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches Cover buff
+edition: 59 plus 16 AP, RTP, PPII, 6 SP, 4 GEL
+collaboration:
+  supervision: James Webb
+  experimentation_development: null
+  processing_proofing: Ronald McPherson, James Webb
+  edition_printing: Ronald McPherson
+  edition_production: null
+fabrication_notes: null
+remarks: No cancellation proof has been documented yet.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0022/00221009.jpg
+  count: 1
 source:
   pdf_index: page 17
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=490

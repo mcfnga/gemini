@@ -1,11 +1,40 @@
 catnum: "33.13"
-status: draft-pdf
+status: draft-archive
 sort: 1113
 artist_no: 33
 artist: Malcolm Morley
+series: null
 title: Eve Born of Adam (State)
 dates:
+  start: "1987"
+  signature: "1987"
   publication: "1987"
+  notes: null
+gemini:
+  work_number: MM87-3147A
+  sequence_number: "1343"
+nga_accession:
+- "1990.27.42"
+specifications: 1-color intaglio
+colors_or_sequence: 1. black (copper - photoengraving)
+dimensions: 56.5 x 66.0 cm (22 1/4 x 26 in.)
+notes_on_dimensions: null
+weight: null
+support: Barcham Green Crisbrook
+edition: 19 plus 6 AP, TP, RTP, PP II, 2 GEL, SP
+collaboration:
+  supervision: Kenneth Farley, Diana Kingsley
+  experimentation_development: null
+  processing_proofing: Kenneth Farley
+  edition_printing: Diana Kingsley
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof was documented with MM87-3147.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0045/00451016.jpg
+  count: 1
 source:
   pdf_index: page 38
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1113

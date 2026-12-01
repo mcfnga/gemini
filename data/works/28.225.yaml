@@ -1,11 +1,38 @@
 catnum: "28.225"
-status: draft-pdf
+status: draft-archive
 sort: 901
 artist_no: 28
 artist: Ellsworth Kelly
+series: null
 title: Red/Yellow/Blue
 dates:
+  start: "1999"
+  signature: "2000"
   publication: "2000"
+  notes: null
+gemini:
+  work_number: EK99-1448
+  sequence_number: "1807"
+nga_accession: []
+specifications: 3-color lithograph
+colors_or_sequence: (aluminum) 1. yellow, 2. red, 3. blue
+dimensions: 78.7 x 77.5 cm (31 x 30 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK
+edition: 40 plus 8 AP, TP, 5 CTP, RTP, PP II, 2 GEL, 8 SP, 2 C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Xavier Fumat, James Reid, Maureen M. Staley, Jennifer Turner
+  edition_printing: Xavier Fumat, Carmen Schilaci
+  edition_production: null
+fabrication_notes: null
+remarks: null
+copyright_line: © Gemini G.E.L. and Ellsworth Kelly
+images:
+  archive: []
+  count: 1
 source:
   pdf_index: page 31
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=901

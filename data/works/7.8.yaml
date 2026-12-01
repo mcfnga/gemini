@@ -1,11 +1,44 @@
 catnum: "7.8"
-status: draft-pdf
+status: draft-archive
 sort: 81
 artist_no: 7
 artist: Jonathan Borofsky
+series: null
 title: Molecule Men
 dates:
+  start: "1983"
+  signature: null
   publication: "1983"
+  notes: Works in this edition were signed as fabricated.
+gemini:
+  work_number: JB82-2081
+  sequence_number: "1108"
+nga_accession: []
+specifications: Aluminum edition sculpture shot-peened and sandblasted
+colors_or_sequence: null
+dimensions: 221.9 x 176.5 x 21.6 cm (87 3/8 x 69 1/2 x 8 1/2 in.)
+notes_on_dimensions: Aluminum is 1/4 in. thick.
+weight: null
+support: null
+edition: 15 plus 8 AC, SC, 2 GEL, NGA
+collaboration:
+  supervision: Ronald McPherson, Peter Carlson
+  experimentation_development: Ronald McPherson
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Casey Brennan, John Carlson, Ronald McPherson
+fabrication_notes: Following a template, the holes were routed out first. The aluminum was rolled, shot-peened
+  and glass-beaded. The area surrounding the image was masked off and the image area was then sandblasted
+  on both sides. The metal was chemically etched and primed for a urethane coating that was applied to
+  prevent oxidation. Metal footings were attached for installation.
+remarks: In addition to the signature and edition number, each sculpture was numbered consecutively with
+  a 7-digit "Borofsky number," conceived by the artist and utilized in many of his Gemini works. "Borofsky
+  numbers" 2815362 through 2815384 are associated with this edition.
+copyright_line: © Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0003/00031018.jpg
+  count: 1
 source:
   pdf_index: page 3
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=81

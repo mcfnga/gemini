@@ -1,11 +1,50 @@
 catnum: "23.92"
-status: draft-pdf
+status: draft-archive
 sort: 549
 artist_no: 23
 artist: David Hockney
+series: Some More New Prints
 title: Above and Beyond
 dates:
+  start: "1993"
+  signature: "1994"
   publication: "1994"
+  notes: null
+gemini:
+  work_number: DH93-1357
+  sequence_number: "1625"
+nga_accession: []
+specifications: 35-color screenprint
+colors_or_sequence: '(screen) 1. blue, 2. blue transparent (flat), 3. purple, 4. black transparent, 5.
+  green transparent, 6. green gray (texture), 7. red, 8. black, 9. red (same color as #7), 10. red (same
+  color as #7), 11. red (same color as #7), 12. black, 13. magenta, 14. orange, 15. black (same color
+  as #12), 16. black (same color as #12), 17. yellow transparent, 18. blue black transparent, 19. yellow
+  transparent (same color as #17), 20. gray transparent, 21. black (same color as #12), 22. tan, 23. blue,
+  24. red yellow transparent, 25. green, 26. purple transparent, 27. purple transparent (same color as
+  #26), 28. black, gloss/flat mix, 29. blue (same color as #1), 30. yellow transparent mix, 31. light
+  green, 32. purple transparent, 33. purple transparent (same color as #32), 34. black flat/gloss mix,
+  35. blue (same color as #1), 36. orange, 37. black medium transparent, 38. orange transparent, 39. gloss
+  black (same color as #12), 40. gloss black (same color as #34), 41. black (same color as #12), 42. pink,
+  43. red transparent, 44. tan, 45. bright green, 46. dirty brown, 47. olive, 48. yellow transparent,
+  49. green, 50. blue green'
+dimensions: 62.2 x 85.1 cm (24 1/2 x 33 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 68 plus 14 AP, CTP, RTP, PPII, 3 GEL, OP, 12 SP, C
+collaboration:
+  supervision: James Reid
+  experimentation_development: null
+  processing_proofing: Stanley Baden, James Hirahara, Carmen Schilaci, Mark Schultz, Stephanie Wagner
+  edition_printing: Stanley Baden, James Hirahara, Stephanie Wagner
+  edition_production: null
+fabrication_notes: null
+remarks: The color trial proof and the other proof have collage.
+copyright_line: © David Hockney and Gemini G.E.L.
+images:
+  archive:
+  - d0025/00251004.jpg
+  count: 1
 source:
   pdf_index: page 19
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=549

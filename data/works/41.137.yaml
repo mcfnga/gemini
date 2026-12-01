@@ -1,11 +1,42 @@
 catnum: "41.137"
-status: draft-pdf
+status: draft-archive
 sort: 1702
 artist_no: 41
 artist: Robert Rauschenberg
+series: American Pewter with Burroughs
 title: American Pewter with Burroughs V
 dates:
+  start: "1981"
+  signature: "1981"
   publication: "1981"
+  notes: null
+gemini:
+  work_number: RR81-1013
+  sequence_number: "950"
+nga_accession:
+- "1988.74.108"
+specifications: 4-color lithograph with embossing
+colors_or_sequence: 1. silver green (stone), 2. silver gray (aluminum), 3. pink (aluminum), 4. silver
+  purple (aluminum), 5. embossing (magnesium - photoengraved)
+dimensions: 80.6 x 59.1 cm (31 3/4 x 23 1/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Rives BFK tan
+edition: 48 plus 11 AP, TP, RTP, PP II, 3 GEL, NGA, C
+collaboration:
+  supervision: Christine Fox, Anthony Zepeda
+  experimentation_development: null
+  processing_proofing: Christine Fox, Richard Garst, Alan Holoubek, Serge Lozingot, Ronald McPherson,
+    James Reid, Chris Sukimoto, Anthony Zepeda
+  edition_printing: Krystine Graziano, Alan Holoubek, Anthony Zepeda
+  edition_production: null
+fabrication_notes: null
+remarks: The cancellation proof is on Arches 88 paper.
+copyright_line: © Robert Rauschenberg and Gemini G.E.L./ VAGA, New York, NY
+images:
+  archive:
+  - d0062/00621001.jpg
+  count: 1
 source:
   pdf_index: page 57
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1702

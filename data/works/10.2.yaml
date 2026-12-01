@@ -1,11 +1,45 @@
 catnum: "10.2"
-status: draft-pdf
+status: draft-archive
 sort: 191
 artist_no: 10
 artist: John Chamberlain
+series: null
 title: Straits of Muse
 dates:
+  start: "2004"
+  signature: null
   publication: "2007"
+  notes: null
+gemini:
+  work_number: JC04-2211
+  sequence_number: "2055"
+nga_accession: []
+specifications: Chrome-plated bronze
+colors_or_sequence: null
+dimensions: 39.7 x 35.6 x 31.8 cm (15 5/8 x 14 x 12 1/2 in.)
+notes_on_dimensions: null
+weight: 56 lbs.
+support: null
+edition: 9, 2 AC, GEL 1
+collaboration:
+  supervision: James Reid
+  experimentation_development: Bob Lyman, Kristan Marvell, James Reid, Martin Zamora
+  processing_proofing: null
+  edition_printing: null
+  edition_production: Kristan Marvell, James Reid, Martin Zamora
+fabrication_notes: 'The artist cut the sculpture out of polyfoam while working at Gemini in September
+  2004.The surface of the sculpture was then sealed with a thin coat of plaster in order to prepare it
+  for the taking of a latex mold to be used in the lost wax process. Wax impressions of the sculpture
+  were cast from the latex mold, one for each piece to be editioned. These wax sculptures were cast in
+  bronze using the lost wax process. The cavity of each of the bronze sculptures was machined in the area
+  of the base, where an identification tag with title and printed signature was to be affixed. The sculptures
+  were then polished and plated with metal layers in the following sequence: copper, nickel, chrome.'
+remarks: The mold was destroyed.
+copyright_line: © 2011 John Chamberlain / Artists Rights Society (ARS), New York; © Gemini G.E.L. and
+  the Artist
+images:
+  archive: []
+  count: 2
 source:
   pdf_index: page 7
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=191

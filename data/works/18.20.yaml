@@ -1,11 +1,42 @@
 catnum: "18.20"
-status: draft-pdf
+status: draft-archive
 sort: 328
 artist_no: 18
 artist: Sam Francis
+series: null
 title: Spun for James Kirsch
 dates:
+  start: "1972"
+  signature: "1972"
   publication: "1972"
+  notes: null
+gemini:
+  work_number: SF72-5050
+  sequence_number: "411"
+nga_accession:
+- "1991.74.23"
+specifications: 7-color screenprint
+colors_or_sequence: (screen) 1. cerulean blue, 2. magenta, 3. yellow, 4. blue, 5. pink, 6. orange, 7.
+  purple
+dimensions: 76.2 x 57.1 cm (30 x 22 1/2 in.)
+notes_on_dimensions: null
+weight: null
+support: Arches 88
+edition: 100 plus 10 AP, RTP, PPII, 3 GEL, 7 CTP, C
+collaboration:
+  supervision: Kenneth Tyler
+  experimentation_development: null
+  processing_proofing: Kenneth Tyler
+  edition_printing: Robert Knisel assisted by Gary Reams
+  edition_production: null
+fabrication_notes: Tusche screens were hand-drawn by the artist.
+remarks: null
+copyright_line: © 2011 Sam Francis Foundation, California / Artists Rights Society (ARS), New York; ©
+  Gemini G.E.L. and the Artist
+images:
+  archive:
+  - d0014/00141005.jpg
+  count: 1
 source:
   pdf_index: page 11
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=328

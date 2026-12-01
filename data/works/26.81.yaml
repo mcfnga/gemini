@@ -1,11 +1,41 @@
 catnum: "26.81"
-status: draft-pdf
+status: draft-archive
 sort: 646
 artist_no: 26
 artist: Jasper Johns
+series: null
 title: Ale Cans
 dates:
+  start: "1975"
+  signature: "1975"
   publication: "1975"
+  notes: null
+gemini:
+  work_number: JJ75-709
+  sequence_number: "634"
+nga_accession: []
+specifications: 1-color lithograph
+colors_or_sequence: 1. black (aluminum)
+dimensions: 63.5 x 63.5 cm (25 x 25 in.)
+notes_on_dimensions: null
+weight: null
+support: Jeff Goodman handmade buff
+edition: 4 TP, WP
+collaboration:
+  supervision: James Webb, Charles Ritt
+  experimentation_development: null
+  processing_proofing: Daniel Freeman assisted by Anthony Zepeda
+  edition_printing: null
+  edition_production: null
+fabrication_notes: null
+remarks: 2 trial proofs are on Rives Roll paper. The other 2 trial proofs measure 22 1/2 x 20 in. and
+  are on Jeff Goodman Buff paper. The working proof measures 19 x 25 in. and is on newsprint paper. No
+  edition was printed.
+copyright_line: © Jasper Johns and Gemini G.E.L./VAGA, New York, NY
+images:
+  archive:
+  - d0028/00281016.jpg
+  count: 1
 source:
   pdf_index: page 22
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=646

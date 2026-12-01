@@ -1,11 +1,41 @@
 catnum: "47.75"
-status: draft-pdf
+status: draft-archive
 sort: 1993
 artist_no: 47
 artist: Richard Serra
+series: null
 title: Eidid I
 dates:
+  start: "1990"
+  signature: "1991"
   publication: "1991"
+  notes: null
+gemini:
+  work_number: RS91-3184
+  sequence_number: "1556"
+nga_accession: []
+specifications: 1-color etching
+colors_or_sequence: 1. black (copper - crayon lift, flat bite, aquatint)
+dimensions: 63.5 x 78.1 cm (25 x 30 3/4 in.)
+notes_on_dimensions: null
+weight: null
+support: Fabriano Murillo
+edition: 50 plus 10 AP, 4 TP, RTP, PP II, 3 GEL, 2 C, SP
+collaboration:
+  supervision: James Reid, Claudio Stickar
+  experimentation_development: null
+  processing_proofing: Mark Mahaffey, Claudio Stickar
+  edition_printing: Mark Mahaffey
+  edition_production: null
+fabrication_notes: null
+remarks: 'The trial proofs vary as follows: TP 1/4 and 2/4 measure 23 3/4 x 29 7/8 in.; TP 3/4 is on Twinrocker
+  Double XX paper and measures 24 3/8 x 29 3/4 in.'
+copyright_line: © 2011 Richard Serra / Artists Rights Society (ARS), New York; © Gemini G.E.L. and the
+  Artist
+images:
+  archive:
+  - d0072/00721002.jpg
+  count: 1
 source:
   pdf_index: page 67
   archive_url: https://wayback.archive-it.org/22902/2024/https://www.nga.gov/fcgi-bin/gemini.pl?view=record&limit=30&sort=2&skip=1993
