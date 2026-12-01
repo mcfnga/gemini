@@ -4,8 +4,6 @@ source: https://www.nga.gov/gemini/guide.htm
 status: needs-review
 ---
 
-Guide
-
 In its present form, the Gemini G.E.L. online catalogue raisonné represents the works published by Gemini G.E.L. from 1966, the year it was established, through 2005. Because numerous works have been published by this thriving, energetic workshop since 2005, the catalogue should be seen as a work in progress, with further images and catalogue entries to be added as they are compiled.
 
 The catalogue has a number of features and characteristics relevant to its organization that should be kept in mind. First, the images shown online are not always the impression held in the National Gallery's Gemini G.E.L. Archive but may be an equivalent proof. Secondly, Gemini compiles documentation sheets that correspond to each published edition. These records, which have been kept since the workshop was founded, have been the primary information source for all catalogue raisonné entries.

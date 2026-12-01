@@ -85,7 +85,8 @@ export default function () {
     })
     .sort((a, b) => catSort(a.catnum, b.catnum));
 
-  works.forEach((w, i) => { w.prev = works[i - 1]?.catnum || null; w.next = works[i + 1]?.catnum || null; });
+  const neighbour = (w) => (w ? { catnum: w.catnum, title: w.title, url: w.url } : null);
+  works.forEach((w, i) => { w.prev = neighbour(works[i - 1]); w.next = neighbour(works[i + 1]); });
 
   // Known data problems, worked out at every build so a flag disappears as soon as the data is fixed.
   const accUses = new Map();
@@ -174,5 +175,15 @@ export default function () {
     lastYear: years.filter((y) => y.year !== "undated").slice(-1)[0]?.year,
   };
 
-  return { works, artists, years, candidates, texts, textGroups, stats };
+  // Old addresses that moved (e.g. the seven glossary pages merged into one): data/redirects.yaml
+  const rpath = path.join(ROOT, "data/redirects.yaml");
+  const redirects = fs.existsSync(rpath)
+    ? Object.entries(loadYaml(fs.readFileSync(rpath, "utf8")) || {}).map(([from, to]) => {
+        // relative target, so forwarding works under any PATH_PREFIX
+        const depth = from.split("/").filter(Boolean).length;
+        return { from, to, relative: "../".repeat(depth) + to.replace(/^\//, "") };
+      })
+    : [];
+
+  return { works, artists, years, candidates, texts, textGroups, redirects, stats };
 }

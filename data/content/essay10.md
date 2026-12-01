@@ -4,11 +4,6 @@ source: https://www.nga.gov/gemini/essay10.htm
 status: needs-review
 ---
 
-Essay
-
-**Gemini G.E.L.: A Catalogue Raisonné, 1966–2005  
-The 1980s**
-
 During the 1980s, Gemini G.E.L. remained one of the most active print and sculpture workshops in operation, and the publisher responded to some of the most current art ideas. Sculpture became a particular focus at Gemini as the workshop published its first porcelain pieces (20.9–20.19) with Robert Graham. [Isamu Noguchi](/texts/223fs/) completed 28 sculpture editions (37.1–37.23), all but two of them in galvanized steel, an industrial medium not previously employed by the artist. Collaborations in the 1980s also included the first work with Dorothea Rockburne, a project that produced four lithographs on Transpagra, (42.1–42.4), a translucent paper made by layering Mylar between two sheets of imitation vellum. Color was printed on the sheets, which were then carefully trimmed and folded into compositions based on the ancient design concept of the Golden Rectangle. The color printed on this translucent paper glowed richly as it was viewed in layers through the folded-paper relief compositions.
 
 In her premier works at Gemini, [Vija Celmins](/texts/030fs/) employed intaglio processes that artists have used for hundreds of years. Examples included drypoint, which she manipulated in subtle layers in *Drypoint—Ocean Surface* (9.1), and mezzotint, which she cultivated for tonal contrast in *Strata* (9.2). These methods, which do not require the use of acid, are the most direct of the intaglio processes. Next came her Concentric Bearings prints (9.6–9.9), composed of juxtaposed plates containing images of stars, a monoplane, and an optical device invented by Marcel Duchamp. *Concentric Bearings A* (9.6) utilized other intaglio processes such as aquatint and photogravure, a process that photographically transferred some of the image to the intaglio plate before extensive reworking by the artist.

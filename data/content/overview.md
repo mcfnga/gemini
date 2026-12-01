@@ -4,8 +4,6 @@ source: https://www.nga.gov/gemini/overview.htm
 status: needs-review
 ---
 
-Overview
-
 [Note to the Reader / Second Edition](/texts/overview2/)
 
 <span class="photo-pending" data-src="images/pic.jpg">Photograph: Home Page Photographs</span>

@@ -19,6 +19,7 @@ import json
 import re
 from pathlib import Path
 
+import yaml
 from bs4 import BeautifulSoup
 from markdownify import markdownify
 
@@ -107,6 +108,69 @@ def tidy_markdown(md):
     return re.sub(r"\n{3,}", "\n\n", md)
 
 
+def strip_repeated_heading(md, title):
+    """Drop the old page header that repeats the page title: a first line with the section
+    name ("Essay", "Guide" ...), the essays' bold "Gemini G.E.L.: A Catalogue Raisonné, ..."
+    block, and a title graphic left as a photo placeholder."""
+    section = title.split(":")[0].strip().lower()
+    lines = md.lstrip("\n").split("\n")
+    if lines and lines[0].strip().lower() in {section, title.strip().lower()}:
+        lines = lines[1:]
+    md = "\n".join(lines).lstrip("\n")
+    md = re.sub(r"^\*\*Gemini G\.E\.L\.: A Catalogue Raisonn[ée][^*]*\*\*\s*", "", md)
+    md = re.sub(r'^<span class="photo-pending"[^>]*>Photograph: ' + re.escape(title) + r"</span>\s*", "",
+                md, flags=re.I)
+    return md
+
+
+def term_id(term):
+    """Anchor id for a glossary term: 'printing element' -> 'printing-element', 'PP II' -> 'pp-ii'."""
+    return re.sub(r"[^a-z0-9]+", "-", term.lower()).strip("-")
+
+
+def merge_glossary(content_dir):
+    """Merge glossary.md ... glossary7.md (the old A-C ... T-Z pages) into one glossary.md with
+    an A-Z menu, a heading per letter and an anchor on every term. Returns the old page names,
+    which the site redirects to the right letter (data/redirects.yaml)."""
+    content_dir = Path(content_dir)
+    parts = sorted(content_dir.glob("glossary*.md"), key=lambda f: int(re.sub(r"\D", "", f.stem) or 1))
+    parts = [f for f in parts if re.fullmatch(r"glossary\d*", f.stem)]
+    if len(parts) < 2:
+        return {}
+    first_letter, body = {}, []
+    for f in parts:
+        text = f.read_text("utf-8").split("\n---\n", 1)[1]
+        for line in text.split("\n"):
+            s = line.rstrip()
+            if re.match(r"^\[?A-C\]?.*\[?T-Z\]?", s) or "Copyright ©" in s or s.startswith("National Gallery of Art, Washington D.C.*]"):
+                continue                                               # per-page menu and footer
+            m = re.fullmatch(r"([A-Z])\s*", s)
+            if m:
+                first_letter.setdefault(f.stem, m.group(1))
+                body += ["", f'<h2 id="{m.group(1).lower()}" class="az-letter">{m.group(1)}</h2>', ""]
+                continue
+            m = re.fullmatch(r"\*\*([^*]+)\*\*\s*", s)
+            if m:
+                body.append(f'<a id="{term_id(m.group(1))}"></a>**{m.group(1)}**  ')
+                continue
+            body.append(line)
+    md = "\n".join(body)
+    # cross-references to the old pages -> anchors on the merged page
+    md = re.sub(r"\(/texts/glossary\d*/#([^)]+)\)", lambda m: f"(#{term_id(m.group(1))})", md)
+    md = re.sub(r"\]\(#([^)]+)\)", lambda m: f"](#{term_id(m.group(1))})", md)       # in-page links
+    md = re.sub(r"\(/texts/glossary(\d*)/\)", lambda m: f"(#{first_letter.get('glossary' + m.group(1), 'a').lower()})", md)
+    md = re.sub(r"\n{3,}", "\n\n", md).strip()
+    letters = sorted(set(re.findall(r'<h2 id="[a-z]" class="az-letter">([A-Z])</h2>', md)))
+    menu = " ".join(f"[{l}](#{l.lower()})" for l in letters)
+    front = ('---\ntitle: "Glossary"\nsource: https://www.nga.gov/gemini/glossary.htm\n'
+             "status: needs-review\n---\n\n")
+    (content_dir / "glossary.md").write_text(front + f'<nav class="az" aria-label="Glossary letters">\n\n{menu}\n\n</nav>\n\n' + md + "\n", "utf-8")
+    for f in parts:
+        if f.stem != "glossary":
+            f.unlink()
+    return {f"/texts/{stem}/": f"/texts/glossary/#{letter.lower()}" for stem, letter in first_letter.items() if stem != "glossary"}
+
+
 def parse_static(html, name):
     soup = BeautifulSoup(html, "lxml")
     title = soup.title.get_text(strip=True) if soup.title else name
@@ -133,7 +197,7 @@ def parse_static(html, name):
     md = markdownify(str(body), heading_style="ATX")
     md = re.sub(r"Copyright ©.*National Gallery of Art.*", "", md)
     md = re.sub(r"^[\s|]+$", "", md, flags=re.M)
-    md = tidy_markdown(re.sub(r"\n{3,}", "\n\n", md)).strip()
+    md = strip_repeated_heading(tidy_markdown(re.sub(r"\n{3,}", "\n\n", md)), title).strip()
     front = (f"---\ntitle: {json.dumps(title)}\nsource: https://www.nga.gov/gemini/{name}.htm\n"
              f"status: needs-review\n---\n\n")
     return front + md + "\n"
@@ -163,6 +227,13 @@ def main():
         target.write_text(parse_static(p.read_text("utf-8", "replace"), p.stem), encoding="utf-8")
         n += 1
     print(f"{n} static pages -> {out}/ (status: needs-review)")
+    if (out / "glossary2.md").exists() and "status: needs-review" in (out / "glossary.md").read_text("utf-8")[:400]:
+        redirects = merge_glossary(out)
+        rpath = Path("data/redirects.yaml")
+        existing = yaml.safe_load(rpath.read_text()) if rpath.exists() else {}
+        existing.update(redirects)
+        rpath.write_text(yaml.safe_dump(existing, sort_keys=True, allow_unicode=True), "utf-8")
+        print(f"merged the glossary pages into glossary.md; {len(redirects)} old addresses redirect")
 
 
 if __name__ == "__main__":

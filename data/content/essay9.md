@@ -4,11 +4,6 @@ source: https://www.nga.gov/gemini/essay9.htm
 status: needs-review
 ---
 
-Essay
-
-**Gemini G.E.L.: A Catalogue Raisonné, 1966–2005  
-Roy Lichtenstein**
-
 From his first collaboration with Gemini in 1969, [Lichtenstein](/texts/190fs/) generally
 worked in series there, exploring variations on a single theme such
 as in his Cathedral Series (31.1–31.8). Sources for both his prints

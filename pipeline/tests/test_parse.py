@@ -50,3 +50,27 @@ def test_tidy_markdown():
                        "![We are a support system.](images/quote.gif)")
     assert "title.gif" not in md and "← previous" in md
     assert md.count("photo-pending") == 2 and "> We are a support system." in md
+
+
+def test_strip_repeated_heading():
+    from parse_archive import strip_repeated_heading
+    md = "Essay\n\n**Gemini G.E.L.: A Catalogue Raisonné, 1966–2005  \nThe 1960s**\n\nThe original mission"
+    assert strip_repeated_heading(md, "Essay: The 1960s") == "The original mission"
+    assert strip_repeated_heading("Guide\n\nIn its present form", "Guide") == "In its present form"
+    pic = '<span class="photo-pending" data-src="x.gif">Photograph: GLOSSARY OF IMPRESSIONS</span>\n\n[A-D](#A-D)'
+    assert strip_repeated_heading(pic, "Glossary of Impressions") == "[A-D](#A-D)"
+    assert strip_repeated_heading("Overview of the text", "Overview").startswith("Overview of")
+
+
+def test_merge_glossary(tmp_path):
+    from parse_archive import merge_glossary
+    head = '---\ntitle: "Glossary: {t}"\nsource: x\nstatus: needs-review\n---\n\n'
+    menu = "[A-C](/texts/glossary/) [D-F](/texts/glossary2/) T-Z\n\n"
+    (tmp_path / "glossary.md").write_text(head.format(t="A-C") + menu + "A  \n**AC**  \nArtist's copy. See [SP.](/texts/glossary2/#SP)\n")
+    (tmp_path / "glossary2.md").write_text(head.format(t="D-F") + menu + "D\n\n**SP**  \nSpecial proof. See [AC](#AC)\n")
+    redirects = merge_glossary(tmp_path)
+    md = (tmp_path / "glossary.md").read_text()
+    assert not (tmp_path / "glossary2.md").exists()
+    assert redirects == {"/texts/glossary2/": "/texts/glossary/#d"}
+    assert '<h2 id="d" class="az-letter">D</h2>' in md and '<a id="sp"></a>**SP**' in md
+    assert "](#sp)" in md and "](#ac)" in md and "[A](#a) [D](#d)" in md and "A-C" not in md

@@ -29,7 +29,8 @@ eleventyComputed:
     {% else %}
       <div class="no-image">
         <span class="catnum-large">{{ w.catnum }}</span>
-        {% if w.nga.primary %}<a href="{{ w.nga.primary.nga_url }}">View image and collection record on nga.gov</a>{% else %}<span>No NGA collection record linked</span>{% endif %}
+        {% if config.images == "nga-iiif" %}<span class="no-image-label">Image not available</span>{% endif %}
+        {% if w.nga.primary %}<a href="{{ w.nga.primary.nga_url }}">{{ "View collection record on nga.gov" if config.images == "nga-iiif" else "View image and collection record on nga.gov" }}</a>{% else %}<span class="muted small">No NGA collection record linked</span>{% endif %}
       </div>
     {% endif %}
   </div>
@@ -90,7 +91,13 @@ eleventyComputed:
   <p class="muted small">Record file: <code>{{ w._file }}</code>{% if config.repo %} · <a href="{{ config.repo }}/blob/main/{{ w._file }}">view</a> · <a href="{{ config.repo }}/commits/main/{{ w._file }}">history</a>{% endif %}{% if w.source.archive_url %} · <a href="{{ w.source.archive_url }}">archived 2024 page</a>{% endif %}</p>
 </section>
 
-<nav class="pager" aria-label="Catalogue order">
-  {% if w.prev %}<a href="/works/{{ w.prev }}/" rel="prev">← {{ w.prev }}</a>{% else %}<span></span>{% endif %}
-  {% if w.next %}<a href="/works/{{ w.next }}/" rel="next">{{ w.next }} →</a>{% endif %}
+<nav class="pager" aria-label="Previous and next entries in catalogue order">
+  {% if w.prev %}<a class="pager-btn prev" href="{{ w.prev.url }}" rel="prev">
+    <span class="pager-dir"><span aria-hidden="true">←</span> Previous</span>
+    <span class="pager-item"><span class="pager-num">{{ w.prev.catnum }}</span> {{ w.prev.title }}</span>
+  </a>{% else %}<span></span>{% endif %}
+  {% if w.next %}<a class="pager-btn next" href="{{ w.next.url }}" rel="next">
+    <span class="pager-dir">Next <span aria-hidden="true">→</span></span>
+    <span class="pager-item"><span class="pager-num">{{ w.next.catnum }}</span> {{ w.next.title }}</span>
+  </a>{% endif %}
 </nav>
