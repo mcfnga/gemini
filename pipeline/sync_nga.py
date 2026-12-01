@@ -3,7 +3,7 @@
     python pipeline/sync_nga.py /path/to/opendata/data
 
 Writes data/nga/objects.json (generated; never edit by hand) and prints a
-change summary versus the previous file. Run nightly by .github/workflows/sync-nga.yml.
+change summary versus the previous file. Run weekly by .github/workflows/sync-nga.yml.
 
 An object is included if any of these hold:
   * its bibliography cites the Gemini G.E.L. Online Catalogue Raisonné

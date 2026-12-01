@@ -1,23 +1,31 @@
 name: Sync NGA open data
-# Pulls the latest NGA collection data and opens a pull request if any Gemini
-# object changed. Curated catalogue fields in data/works/*.yaml are never modified
-# (seed_works.py only adds new candidate files).
+# Weekly: pulls NGA's open data and, if any Gemini object changed, opens (or updates) one
+# pull request for a person to merge. Curated catalogue fields in data/works/*.yaml are never
+# modified; only data/nga/, new candidates and reports change.
+# Needs: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
 on:
   schedule:
-    - cron: "37 7 * * *"   # daily, 07:37 UTC
+    - cron: "37 7 * * 1"   # Mondays 07:37 UTC
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
+
+concurrency:
+  group: nga-sync
+  cancel-in-progress: true
 
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12", cache: pip }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version-file: .python-version, cache: pip, cache-dependency-path: pipeline/requirements.txt }
       - run: pip install -r pipeline/requirements.txt
       - name: Fetch NGA open data (data folder only)
         run: |
@@ -30,11 +38,20 @@ jobs:
           python pipeline/seed_works.py
           python pipeline/qa_report.py
           python pipeline/validate.py
-      - uses: peter-evans/create-pull-request@v7
-        with:
-          branch: automated/nga-sync
-          delete-branch: true
-          title: "NGA open data sync (${{ env.OPENDATA_SHA }})"
-          commit-message: "Sync NGA open data ${{ env.OPENDATA_SHA }}"
-          body-path: reports/nga_sync_summary.md
-          labels: data-sync
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: automated/nga-sync
+        run: |
+          if [ -z "$(git status --porcelain data reports)" ]; then echo "No changes in NGA data."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git add data reports
+          git commit -m "Sync NGA open data ${OPENDATA_SHA}"
+          git push --force origin "$BRANCH"
+          if [ "$(gh pr view "$BRANCH" --json state -q .state 2>/dev/null)" = "OPEN" ]; then
+            gh pr edit "$BRANCH" --title "NGA open data sync (${OPENDATA_SHA})" --body-file reports/nga_sync_summary.md
+          else
+            gh pr create --head "$BRANCH" --base main --title "NGA open data sync (${OPENDATA_SHA})" --body-file reports/nga_sync_summary.md
+          fi

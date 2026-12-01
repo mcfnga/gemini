@@ -29,6 +29,12 @@ from urllib.parse import urlparse
 
 import requests
 
+try:  # trust the operating system's certificates (e.g. NGA's network certificate on a Mac)
+    import truststore
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 COLLECTION = "22902"
 WAYBACK = f"https://wayback.archive-it.org/{COLLECTION}"
 RAW = WAYBACK + "/2024id_/{url}"

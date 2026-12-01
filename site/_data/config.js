@@ -1,6 +1,16 @@
 // Site-wide switches. Change here, commit, and the next build picks them up.
+// Everything specific to this catalogue's wording lives here, so a copy of the site for another
+// catalogue starts by editing this file (see ARCHITECTURE.md, "Replicating the site").
 export default {
   title: "Gemini G.E.L. Catalogue Raisonné",
+  brand: { kicker: "Gemini G.E.L.", name: "Catalogue Raisonné", logo: "/assets/logo.png" },
+  publisher: "National Gallery of Art, Washington",
+  banner: "Experimental edition — not an official National Gallery of Art publication yet. Data and texts are under review.",
+  footerSources: 'Catalogue data from the Gemini G.E.L. Online Catalogue Raisonné (National Gallery of Art, 2001–2024; archived by NGA Archives on Archive-It) and the <a href="https://github.com/NationalGalleryOfArt/opendata">NGA open data</a> (CC0).',
+  asPublishedLine: "Text as published in the Gemini G.E.L. Online Catalogue Raisonné (National Gallery of Art, 2001–2024); archived December 2024.",
+  citeAs: "Gemini G.E.L. Catalogue Raisonné",
+  defaultCopyright: "© the artist and Gemini G.E.L.",
+  imageCredit: "Image: National Gallery of Art, Washington",
   subtitle: "Prints and edition sculpture, 1966–2007, and later editions in the National Gallery of Art",
   edition: "Experimental edition",
 

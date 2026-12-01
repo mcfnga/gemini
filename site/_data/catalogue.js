@@ -87,6 +87,21 @@ export default function () {
 
   works.forEach((w, i) => { w.prev = works[i - 1]?.catnum || null; w.next = works[i + 1]?.catnum || null; });
 
+  // Known data problems, worked out at every build so a flag disappears as soon as the data is fixed.
+  const accUses = new Map();
+  for (const w of works) for (const a of w.nga_accession || []) accUses.set(a, [...(accUses.get(a) || []), w.catnum]);
+  for (const w of works) {
+    w.reviewFlags = [];
+    for (const a of w.nga_accession || []) {
+      const o = byAcc.get(a);
+      if (o && o.cr_numbers.length && !o.cr_numbers.includes(w.catnum)) {
+        w.reviewFlags.push(`NGA's collection record for ${a} cites it as catalogue number ${o.cr_numbers.join(", ")}, not ${w.catnum}.`);
+      }
+      const others = (accUses.get(a) || []).filter((c) => c !== w.catnum);
+      if (others.length) w.reviewFlags.push(`Accession number ${a} is also given for ${others.join(", ")}.`);
+    }
+  }
+
   // Artists, keyed by catalogue artist number
   const artistMap = new Map();
   for (const w of works) {
@@ -151,7 +166,9 @@ export default function () {
     withNga: works.filter((w) => w.nga.objects.length).length,
     ngaObjects: nga.length,
     drafts: works.filter((w) => w.isDraft).length,
-    reviewed: works.filter((w) => !w.isDraft).length,
+    asPublished: works.filter((w) => w.status === "as-published").length,
+    reviewed: works.filter((w) => ["reviewed", "published"].includes(w.status)).length,
+    flagged: works.filter((w) => w.reviewFlags.length).length,
     candidates: candidates.length,
     firstYear: years[0]?.year,
     lastYear: years.filter((y) => y.year !== "undated").slice(-1)[0]?.year,

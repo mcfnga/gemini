@@ -12,7 +12,9 @@ permalink: /data/
 <h2>Status of the data</h2>
 <table class="worklist">
   <tr><td>Catalogue entries</td><td class="num">{{ catalogue.stats.works }}</td></tr>
-  <tr><td>Reviewed</td><td class="num">{{ catalogue.stats.reviewed }}</td></tr>
-  <tr><td>Draft (awaiting import or review)</td><td class="num">{{ catalogue.stats.drafts }}</td></tr>
+  <tr><td>As published in the original catalogue</td><td class="num">{{ catalogue.stats.asPublished }}</td></tr>
+  <tr><td>Reviewed or updated since</td><td class="num">{{ catalogue.stats.reviewed }}</td></tr>
+  <tr><td>Under review (catalogue and NGA records disagree)</td><td class="num">{{ catalogue.stats.flagged }}</td></tr>
+  <tr><td>Draft</td><td class="num">{{ catalogue.stats.drafts }}</td></tr>
   <tr><td>Entries linked to NGA collection objects</td><td class="num">{{ catalogue.stats.withNga }}</td></tr>
 </table>

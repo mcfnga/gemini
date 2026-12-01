@@ -8,12 +8,15 @@ pagination:
 permalink: "/works/{{ w.catnum }}/"
 eleventyComputed:
   title: "{{ w.catnum }} {{ w.title }}"
-  description: "{{ w.artist }}, {{ w.title }}, published {{ w.year }}. Gemini G.E.L. catalogue number {{ w.catnum }}."
+  description: "{{ w.artist }}, {{ w.title }}, published {{ w.year }}. {{ config.citeAs }}, no. {{ w.catnum }}."
 ---
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/artists/">Artists</a> / <a href="{{ w.artistUrl }}">{{ w.artist }}</a> / <span>{{ w.catnum }}</span></nav>
 
 {% if w.isDraft %}
-<p class="draft-note">Draft entry ({{ w.status }}). {% if w.status == "draft-pdf" %}Only the checklist fields have been imported; the full Gemini documentation for this edition is still to be recovered from the archive.{% else %}Imported from the archived site; not yet reviewed.{% endif %}</p>
+<p class="draft-note">Draft entry. {% if w.status == "draft-pdf" %}Only the checklist fields have been imported; the full Gemini documentation for this edition is still to be recovered.{% else %}Imported from the archived site; not yet checked.{% endif %}</p>
+{% endif %}
+{% if w.reviewFlags.length %}
+<div class="draft-note" role="note"><strong>Under review.</strong> {% for f in w.reviewFlags %}{{ f }} {% endfor %}</div>
 {% endif %}
 
 <article class="entry" data-pagefind-body>
@@ -21,7 +24,7 @@ eleventyComputed:
     {% if config.images == "nga-iiif" and w.image %}
       <figure>
         <a href="{{ w.imageObject.nga_url }}"><img src="{{ w.image | iiif(config.imageMaxPixels) }}" alt="{{ w.image.alt or (w.artist + ', ' + w.title) }}" fetchpriority="high"></a>
-        <figcaption>{{ w.copyright_line or "© the artist and Gemini G.E.L." }}<br>Image: National Gallery of Art, Washington{% if w.imageObject.accessionnum not in (w.nga_accession or []) and w.imageObject.impression_type %} ({{ w.imageObject.impression_type }}, {{ w.imageObject.accessionnum }}){% endif %}</figcaption>
+        <figcaption>{{ w.copyright_line or config.defaultCopyright }}<br>{{ config.imageCredit }}{% if w.imageObject.accessionnum not in (w.nga_accession or []) and w.imageObject.impression_type %} ({{ w.imageObject.impression_type }}, {{ w.imageObject.accessionnum }}){% endif %}</figcaption>
       </figure>
     {% else %}
       <div class="no-image">
@@ -82,7 +85,8 @@ eleventyComputed:
 
 <section class="cite">
   <h2>Cite this entry</h2>
-  <p>{{ w.artist }}, <em>{{ w.title }}</em>{% if w.year %}, {{ w.year }}{% endif %}. Gemini G.E.L. Catalogue Raisonné, no. {{ w.catnum }}. National Gallery of Art, Washington, {{ config.edition | lower }}.</p>
+  <p>{{ w.artist }}, <em>{{ w.title }}</em>{% if w.year %}, {{ w.year }}{% endif %}. {{ config.citeAs }}, no. {{ w.catnum }}. {{ config.publisher }}, {{ config.edition | lower }}.</p>
+  {% if w.status == "as-published" %}<p class="muted small">{{ config.asPublishedLine }}</p>{% endif %}
   <p class="muted small">Record file: <code>{{ w._file }}</code>{% if config.repo %} · <a href="{{ config.repo }}/blob/main/{{ w._file }}">view</a> · <a href="{{ config.repo }}/commits/main/{{ w._file }}">history</a>{% endif %}{% if w.source.archive_url %} · <a href="{{ w.source.archive_url }}">archived 2024 page</a>{% endif %}</p>
 </section>
 

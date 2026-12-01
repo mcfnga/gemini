@@ -1,0 +1,16 @@
+# Monthly, grouped update proposals: one pull request per ecosystem. The Check workflow
+# builds each one; merge if it passes. Security fixes arrive as soon as they are published.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    groups: { actions: { patterns: ["*"] } }
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: monthly }
+    groups: { npm: { patterns: ["*"] } }
+  - package-ecosystem: pip
+    directory: /pipeline
+    schedule: { interval: monthly }
+    groups: { python: { patterns: ["*"] } }
