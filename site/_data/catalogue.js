@@ -85,7 +85,8 @@ export default function () {
     })
     .sort((a, b) => catSort(a.catnum, b.catnum));
 
-  works.forEach((w, i) => { w.prev = works[i - 1]?.catnum || null; w.next = works[i + 1]?.catnum || null; });
+  const neighbour = (w) => (w ? { catnum: w.catnum, title: w.title, url: w.url } : null);
+  works.forEach((w, i) => { w.prev = neighbour(works[i - 1]); w.next = neighbour(works[i + 1]); });
 
   // Known data problems, worked out at every build so a flag disappears as soon as the data is fixed.
   const accUses = new Map();

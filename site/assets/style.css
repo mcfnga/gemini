@@ -101,7 +101,14 @@ section[id^="y"] h2 { border-top: 1px solid var(--rule); padding-top: 16px; }
 .nga-objects td { border-bottom: 1px solid var(--rule); padding: 6px 10px 6px 0; vertical-align: top; }
 .cite { max-width: 60em; }
 .cite p:first-of-type { font-family: var(--serif); font-size: 1.05rem; }
-.pager { display: flex; justify-content: space-between; border-top: 1px solid var(--rule); margin-top: 36px; padding-top: 16px; font-variant-numeric: tabular-nums; }
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; border-top: 1px solid var(--rule); margin-top: 36px; padding-top: 20px; }
+.pager-btn { display: flex; flex-direction: column; gap: 4px; padding: 12px 16px; min-height: 44px; border: 1px solid #b9b4aa; background: #fff; color: var(--ink); text-decoration: none; transition: border-color .15s, background .15s; }
+.pager-btn.next { grid-column: 2; text-align: right; align-items: flex-end; }
+.pager-btn:hover { border-color: var(--accent); background: #f4f7fc; color: var(--ink); }
+.pager-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.pager-dir { font: 600 0.75rem/1.2 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+.pager-item { font: 1rem/1.35 var(--serif); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
+.pager-num { font: 0.9rem var(--sans); font-variant-numeric: tabular-nums; color: var(--muted); margin-right: 6px; }
 
 .prose { max-width: 42em; font: 1.075rem/1.7 var(--serif); }
 .prose h1, .prose h2 { font-family: var(--serif); }
@@ -128,6 +135,8 @@ section[id^="y"] h2 { border-top: 1px solid var(--rule); padding-top: 16px; }
   .record { grid-template-columns: 1fr; }
   .record dt { border-bottom: 0; padding-bottom: 0; }
   .nga-objects td:last-child, .nga-objects th:last-child { display: none; }
+  .pager { gap: 10px; }
+  .pager-btn { padding: 10px 12px; }
 }
 .photo-pending { display: block; margin: 1.2em 0; padding: 14px 16px; border: 1px dashed #b9b4aa; background: var(--panel); font: 0.9rem/1.45 var(--sans); color: var(--muted); }
 .prose blockquote { margin: 1.4em 0; padding-left: 1em; border-left: 3px solid var(--accent); font-style: italic; }
