@@ -29,7 +29,8 @@ eleventyComputed:
     {% else %}
       <div class="no-image">
         <span class="catnum-large">{{ w.catnum }}</span>
-        {% if w.nga.primary %}<a href="{{ w.nga.primary.nga_url }}">View image and collection record on nga.gov</a>{% else %}<span>No NGA collection record linked</span>{% endif %}
+        {% if config.images == "nga-iiif" %}<span class="no-image-label">Image not available</span>{% endif %}
+        {% if w.nga.primary %}<a href="{{ w.nga.primary.nga_url }}">{{ "View collection record on nga.gov" if config.images == "nga-iiif" else "View image and collection record on nga.gov" }}</a>{% else %}<span class="muted small">No NGA collection record linked</span>{% endif %}
       </div>
     {% endif %}
   </div>
