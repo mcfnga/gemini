@@ -60,3 +60,17 @@ def test_strip_repeated_heading():
     pic = '<span class="photo-pending" data-src="x.gif">Photograph: GLOSSARY OF IMPRESSIONS</span>\n\n[A-D](#A-D)'
     assert strip_repeated_heading(pic, "Glossary of Impressions") == "[A-D](#A-D)"
     assert strip_repeated_heading("Overview of the text", "Overview").startswith("Overview of")
+
+
+def test_merge_glossary(tmp_path):
+    from parse_archive import merge_glossary
+    head = '---\ntitle: "Glossary: {t}"\nsource: x\nstatus: needs-review\n---\n\n'
+    menu = "[A-C](/texts/glossary/) [D-F](/texts/glossary2/) T-Z\n\n"
+    (tmp_path / "glossary.md").write_text(head.format(t="A-C") + menu + "A  \n**AC**  \nArtist's copy. See [SP.](/texts/glossary2/#SP)\n")
+    (tmp_path / "glossary2.md").write_text(head.format(t="D-F") + menu + "D\n\n**SP**  \nSpecial proof. See [AC](#AC)\n")
+    redirects = merge_glossary(tmp_path)
+    md = (tmp_path / "glossary.md").read_text()
+    assert not (tmp_path / "glossary2.md").exists()
+    assert redirects == {"/texts/glossary2/": "/texts/glossary/#d"}
+    assert '<h2 id="d" class="az-letter">D</h2>' in md and '<a id="sp"></a>**SP**' in md
+    assert "](#sp)" in md and "](#ac)" in md and "[A](#a) [D](#d)" in md and "A-C" not in md

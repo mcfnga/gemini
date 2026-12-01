@@ -28,6 +28,7 @@ data/
   works/<catnum>.yaml        ← THE CATALOGUE. One editable file per entry.
   works/candidates/*.yaml    ← later Gemini editions found in NGA data, awaiting a curator
   content/*.md               ← essays, guide, glossary, credits (after archive import)
+  redirects.yaml             ← old addresses that moved (e.g. glossary2 → glossary/#d)
   nga/objects.json           ← generated weekly; do not edit
   source/                    ← PDF, crosswalk CSV, parsed archive data (provenance)
 pipeline/                    ← Python import, sync, QA and validation scripts
