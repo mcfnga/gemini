@@ -50,6 +50,7 @@ enforces this, so even if unexpected markup got into the data, the browser would
 | Over-powered workflow tokens | Read-only by default; only the deploy job can publish Pages, only the sync job can push a branch; checkouts don't keep credentials |
 | Unreviewed changes going live | Recommended branch protection: `main` changes only via a pull request that passes **Check** (see below) |
 | Visitor privacy | No cookies, analytics or forms; GitHub Pages serves over HTTPS |
+| Premature discovery | Every page carries `<meta name="robots" content="noindex, nofollow">` while the edition is experimental (`robots` in `site/_data/config.js`) |
 
 ### One-time repository settings (Settings in GitHub, admin only)
 
