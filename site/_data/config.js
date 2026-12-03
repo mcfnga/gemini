@@ -14,6 +14,10 @@ export default {
   subtitle: "Prints and edition sculpture, 1966–2007, and later editions in the National Gallery of Art",
   edition: "Experimental edition",
 
+  // Search engines: "noindex, nofollow" keeps every page out of search results while the edition is
+  // experimental. Set to "" (or "index, follow") when NGA is ready for it to be found.
+  robots: "noindex, nofollow",
+
   // Images: the works are in copyright (artists / ARS / Gemini G.E.L.). Gemini G.E.L. and NGA have
   // approved showing NGA's IIIF images on this site at up to 900 pixels (30 Nov 2026).
   //   "nga-iiif" – NGA's IIIF images, never larger than imageMaxPixels or NGA's own maxpixels (default)
