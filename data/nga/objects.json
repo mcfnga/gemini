@@ -89281,5 +89281,33 @@
   "subclassification": null,
   "title": "Black Series I",
   "wikidataid": "Q74069086"
+ },
+ {
+  "accessionnum": "2026.91.22",
+  "attribution": "Joel Shapiro",
+  "beginyear": 2012,
+  "classification": "Print",
+  "cr_numbers": [],
+  "creditline": "Gift of the Foundation for Art and Preservation in Embassies in honor of Agnes Gund",
+  "dimensions": "image: 75.5 × 68 cm (29 3/4 × 26 3/4 in.)\r\nsheet: 100.2 × 76.2 cm (39 7/16 × 30 in.)",
+  "displaydate": "2012",
+  "endyear": 2012,
+  "gemini_roles": [
+   "printer",
+   "publisher"
+  ],
+  "impression_type": null,
+  "inscription": "\"Joel Shapiro 2012\" lower right margin, graphite. \"26/100\" lower left margin, graphite, artist's hand.",
+  "isvirtual": 0,
+  "markings": "Gemini chop, lower right margin.",
+  "medium": "color screenprint on wove paper",
+  "nga_url": "https://www.nga.gov/accession/2026.91.22",
+  "objectid": 234526,
+  "parentid": null,
+  "portfolio": null,
+  "series": null,
+  "subclassification": null,
+  "title": "Toss-up",
+  "wikidataid": null
  }
 ]
