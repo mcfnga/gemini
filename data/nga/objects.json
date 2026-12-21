@@ -20888,13 +20888,13 @@
    "publisher"
   ],
   "image": {
-   "alt": "The image shows abstract white lines and shapes on a deep blue background. Some shapes are arranged in the outline of a room with stick figures throughout. Additional abstract lines at the top resemble waves. The image suggests movement and an imaginative space with figures in various poses.",
-   "height": 1200,
-   "iiif": "https://api.nga.gov/iiif/bcd6204e-8dc9-4317-bd2a-26150bdceb1e",
+   "alt": null,
+   "height": 14023,
+   "iiif": "https://api.nga.gov/iiif/0753cdd9-2af9-43c6-82c5-3e5fff7150e0",
    "maxpixels": 900,
    "open_access": false,
-   "thumb": "https://api.nga.gov/iiif/bcd6204e-8dc9-4317-bd2a-26150bdceb1e/full/!200,200/0/default.jpg",
-   "width": 1519
+   "thumb": "https://api.nga.gov/iiif/0753cdd9-2af9-43c6-82c5-3e5fff7150e0/full/!200,200/0/default.jpg",
+   "width": 17623
   },
   "impression_type": null,
   "inscription": "lower left in red, blue, and white pencil: NGA; lower right in blue and red pencil: Borofsky; lower right in white pencil: 2822465; lower left verso in graphite by unknown hand: JB82-5147B",
@@ -22289,6 +22289,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 14337,
+   "iiif": "https://api.nga.gov/iiif/f977a6b6-f8ec-4c6b-9368-8f36b9b46a09",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/f977a6b6-f8ec-4c6b-9368-8f36b9b46a09/full/!200,200/0/default.jpg",
+   "width": 17717
+  },
   "impression_type": null,
   "inscription": "lower left on screen: I dreamed I was having my photograph taken with / a group of people. Suddenly, I began to rise up and / fly around the room. Half way around I tried to get / out the door. When I couldn't get out, I continued to fly / around the room until I landed and... / 2556838; lower left in graphite: NGA; lower right in graphite: Borofsky / 1983 / 2808445; lower left verso in graphite by unknonw hand: JB82-5147",
   "isvirtual": 0,
@@ -38239,6 +38248,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 8490,
+   "iiif": "https://api.nga.gov/iiif/4a3cdbc3-128c-4858-ad88-da8d4e485074",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/4a3cdbc3-128c-4858-ad88-da8d4e485074/full/!200,200/0/default.jpg",
+   "width": 16807
+  },
   "impression_type": null,
   "inscription": "lower right in graphite: S.P. I  rf Lichtenstein '88; lower left verso in graphite by unknown hand: RL87-1152",
   "isvirtual": 0,
@@ -38367,6 +38385,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 10769,
+   "iiif": "https://api.nga.gov/iiif/b6ea452f-773a-4e14-afee-d276a2b32f8c",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/b6ea452f-773a-4e14-afee-d276a2b32f8c/full/!200,200/0/default.jpg",
+   "width": 17112
+  },
   "impression_type": null,
   "inscription": "lower right in graphite: S.P. I/VII  rf Lichtenstein '88; lower left verso in graphite by unknown hand: RL87-1158",
   "isvirtual": 0,
@@ -42968,6 +42995,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 13452,
+   "iiif": "https://api.nga.gov/iiif/78bcfa45-4576-4dfc-9c72-2f727bbab0b6",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/78bcfa45-4576-4dfc-9c72-2f727bbab0b6/full/!200,200/0/default.jpg",
+   "width": 18146
+  },
   "impression_type": null,
   "inscription": "upper center in black ink by unknown hand: Top; lower right in black ink by unknown hand: Working / Collage for / Lichtenstein / Imperfects. / 1987 / Gemini G.E.L. / RL87-1156",
   "isvirtual": 0,
@@ -43082,6 +43118,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 9924,
+   "iiif": "https://api.nga.gov/iiif/5da5037a-5c0e-4d8b-8c74-503490c62267",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/5da5037a-5c0e-4d8b-8c74-503490c62267/full/!200,200/0/default.jpg",
+   "width": 12316
+  },
   "impression_type": "registration mylar",
   "inscription": "upper right in graphite on masking tape by unknown hand: Mylar for Picasso / - Face Up -",
   "isvirtual": 0,
@@ -45756,6 +45801,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 8888,
+   "iiif": "https://api.nga.gov/iiif/9c280cdb-0114-4e60-84d0-26ca72e3f2a3",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/9c280cdb-0114-4e60-84d0-26ca72e3f2a3/full/!200,200/0/default.jpg",
+   "width": 20327
+  },
   "impression_type": null,
   "inscription": "lower right in black ink by unknown hand: Gemini G.E.L. Working Proof with Collage Additions RL87-1153  1987; lower left verso in graphite by unknown hand: RL87-1153",
   "isvirtual": 0,
@@ -45788,6 +45842,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 8979,
+   "iiif": "https://api.nga.gov/iiif/44e2a259-121d-44cd-97a3-968e2a3e2aed",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/44e2a259-121d-44cd-97a3-968e2a3e2aed/full/!200,200/0/default.jpg",
+   "width": 20548
+  },
   "impression_type": null,
   "inscription": "lower right in black ink by unknown hand: Gemini G.E.L. Working Collage for Lichtenstein Imperfects - 1987  RL87-1153",
   "isvirtual": 0,
@@ -50980,6 +51043,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 13899,
+   "iiif": "https://api.nga.gov/iiif/7eae77c8-cff4-4b3e-ba33-615d233d8828",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/7eae77c8-cff4-4b3e-ba33-615d233d8828/full/!200,200/0/default.jpg",
+   "width": 11524
+  },
   "impression_type": null,
   "inscription": "lower left in white pencil: Gemini I; lower right in white pencil: Borofsky 2822526; lower left verso in graphite by unknown hand: JB83-5148A",
   "isvirtual": 0,
@@ -51011,6 +51083,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 13861,
+   "iiif": "https://api.nga.gov/iiif/f487096a-82a6-4d82-86e6-ee10e326c308",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/f487096a-82a6-4d82-86e6-ee10e326c308/full/!200,200/0/default.jpg",
+   "width": 11480
+  },
   "impression_type": null,
   "inscription": "lower left in white pencil: Gemini I; lower right in white pencil: Borofsky / 2822495",
   "isvirtual": 0,
@@ -51228,6 +51309,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 14027,
+   "iiif": "https://api.nga.gov/iiif/1f132976-06de-4e6d-b4e0-9512500554e0",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/1f132976-06de-4e6d-b4e0-9512500554e0/full/!200,200/0/default.jpg",
+   "width": 10754
+  },
   "impression_type": "special proof",
   "inscription": "lower left in graphite: SP I; lower center in graphite: Jonathan Borofsky; lower left verso in graphite by unknown hand: JB89-1217",
   "isvirtual": 0,
@@ -88467,6 +88557,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 10304,
+   "iiif": "https://api.nga.gov/iiif/569f87ee-00e5-483c-8bec-ccc7aba78a44",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/569f87ee-00e5-483c-8bec-ccc7aba78a44/full/!200,200/0/default.jpg",
+   "width": 8354
+  },
   "impression_type": "mylar for yellow plate",
   "inscription": null,
   "isvirtual": 0,
@@ -88499,6 +88598,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 10294,
+   "iiif": "https://api.nga.gov/iiif/2bfa47d2-e9fd-4a5b-b7a2-66207b1240e1",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/2bfa47d2-e9fd-4a5b-b7a2-66207b1240e1/full/!200,200/0/default.jpg",
+   "width": 8328
+  },
   "impression_type": "first mylar for pink plate",
   "inscription": null,
   "isvirtual": 0,
@@ -88531,6 +88639,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 10862,
+   "iiif": "https://api.nga.gov/iiif/3333f117-5b18-4a1e-a466-3c8d534175d5",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/3333f117-5b18-4a1e-a466-3c8d534175d5/full/!200,200/0/default.jpg",
+   "width": 8349
+  },
   "impression_type": "second mylar for pink plate",
   "inscription": "lower center verso in graphite on masking tape by unknown hand: This Side / Down",
   "isvirtual": 0,
@@ -88563,6 +88680,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 10313,
+   "iiif": "https://api.nga.gov/iiif/070657fc-a273-4260-8db8-c55ccf6194f6",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/070657fc-a273-4260-8db8-c55ccf6194f6/full/!200,200/0/default.jpg",
+   "width": 8311
+  },
   "impression_type": "mylar for red plate",
   "inscription": null,
   "isvirtual": 0,
@@ -88595,6 +88721,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 10747,
+   "iiif": "https://api.nga.gov/iiif/8a593ab5-33b4-4f78-a5d0-05f1a54b85fb",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/8a593ab5-33b4-4f78-a5d0-05f1a54b85fb/full/!200,200/0/default.jpg",
+   "width": 8315
+  },
   "impression_type": "mylar for plates",
   "inscription": null,
   "isvirtual": 0,
@@ -88627,6 +88762,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 7425,
+   "iiif": "https://api.nga.gov/iiif/dc6f0a70-e8e8-4bec-be24-9e984d26dd13",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/dc6f0a70-e8e8-4bec-be24-9e984d26dd13/full/!200,200/0/default.jpg",
+   "width": 8625
+  },
   "impression_type": "upper section of mylar for blocks",
   "inscription": null,
   "isvirtual": 0,
@@ -88659,6 +88803,15 @@
    "publisher",
    "source"
   ],
+  "image": {
+   "alt": null,
+   "height": 7464,
+   "iiif": "https://api.nga.gov/iiif/e58046a7-b802-4d7e-8456-e05d6b5effae",
+   "maxpixels": 900,
+   "open_access": false,
+   "thumb": "https://api.nga.gov/iiif/e58046a7-b802-4d7e-8456-e05d6b5effae/full/!200,200/0/default.jpg",
+   "width": 8659
+  },
   "impression_type": "lower section of mylar for blocks",
   "inscription": null,
   "isvirtual": 0,
@@ -89281,5 +89434,33 @@
   "subclassification": null,
   "title": "Black Series I",
   "wikidataid": "Q74069086"
+ },
+ {
+  "accessionnum": "2026.91.22",
+  "attribution": "Joel Shapiro",
+  "beginyear": 2012,
+  "classification": "Print",
+  "cr_numbers": [],
+  "creditline": "Gift of the Foundation for Art and Preservation in Embassies in honor of Agnes Gund",
+  "dimensions": "image: 75.5 × 68 cm (29 3/4 × 26 3/4 in.)\r\nsheet: 100.2 × 76.2 cm (39 7/16 × 30 in.)",
+  "displaydate": "2012",
+  "endyear": 2012,
+  "gemini_roles": [
+   "printer",
+   "publisher"
+  ],
+  "impression_type": null,
+  "inscription": "\"Joel Shapiro 2012\" lower right margin, graphite. \"26/100\" lower left margin, graphite, artist's hand.",
+  "isvirtual": 0,
+  "markings": "Gemini chop, lower right margin.",
+  "medium": "color screenprint on wove paper",
+  "nga_url": "https://www.nga.gov/accession/2026.91.22",
+  "objectid": 234526,
+  "parentid": null,
+  "portfolio": null,
+  "series": null,
+  "subclassification": null,
+  "title": "Toss-up",
+  "wikidataid": null
  }
 ]
