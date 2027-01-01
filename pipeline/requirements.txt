@@ -1,10 +1,10 @@
 # Exact versions tested together. Dependabot proposes updates monthly (.github/dependabot.yml).
 beautifulsoup4==4.15.0
-lxml==6.2.0
+lxml==6.2.1
 markdownify==1.2.4
-pandas==3.1.1
-pypdf==7.2.0
+pandas==3.1.2
+pypdf==7.4.2
 pytest==9.2.0
-PyYAML==6.0.4
+PyYAML==6.0.5
 requests==2.34.2
 truststore==0.10.5
